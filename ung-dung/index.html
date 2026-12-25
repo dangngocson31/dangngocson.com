@@ -1,173 +1,77 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-theme="light">
 <head>
 <meta charset="utf-8">
 <title>Phố Ứng Dụng</title>
-<meta name="claude:search" content="Trang giới thiệu năm ứng dụng Việt: Nhẹ Tênh, Ghi Dấu, Cú Học Giỏi, Trong Veo, Liền Mạch. Người xem dạo dãy phố vẽ tay, bấm vào từng nhà để đọc và tải ứng dụng, đổi được bản sáng và bản tối.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Các ứng dụng nhỏ của Phố Ứng Dụng.">
+<meta name="theme-color" content="#a9dfe6">
 <link rel="canonical" href="https://dangngocson.com/ung-dung/">
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="Phố Ứng Dụng"><meta property="og:description" content="Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Các ứng dụng nhỏ của Phố Ứng Dụng.">
 <meta property="og:url" content="https://dangngocson.com/ung-dung/"><meta property="og:image" content="https://dangngocson.com/ung-dung/anh/chia-se.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="anh/bieu-tuong.svg">
-<script>
-(() => { let v; try { v = localStorage.getItem('pho-nen') } catch (e) {}
-const r = document.documentElement;
-if (v) r.dataset.theme = v; else if (!r.dataset.theme) r.dataset.theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light' })()
-</script>
-<style>
-@font-face{font-family:'Phudu';font-weight:800;font-display:swap;src:url(font/phudu-vietnamese-800-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Phudu';font-weight:800;font-display:swap;src:url(font/phudu-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Phudu';font-weight:800;font-display:swap;src:url(font/phudu-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(font/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(font/be-vietnam-pro-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(font/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(font/be-vietnam-pro-vietnamese-500-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(font/be-vietnam-pro-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(font/be-vietnam-pro-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(font/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(font/be-vietnam-pro-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(font/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:light;--troi:#a9dfe6;--troi2:#d8f0ec;--mat:#fff8e8;--he:#e9dcc0;--duong:#4a4f5c;--muc:#1d2433;--phu:#4d5566;--den:#24455c;--kinh:#d9f1f2;--may:#ffffff;--xa:#8fcbd3;--bien:#fffaf0;--nut:#c9301c;--nutchu:#ffffff;--the:#ffffff;--vien:#1d2433;--v1:#f6bd3a;--v2:#1c7f86;--v3:#e8573f;--v4:#3563c4;--v5:#f3a9a0;--chu:#1d2433;--dai:#1c7f86;--quang:none;--net:#c9301c}
-:root[data-theme=dark]{color-scheme:dark;--troi:#101a3d;--troi2:#2c2f66;--mat:#141a30;--he:#4a4560;--duong:#0b0f1f;--muc:#0b1024;--phu:#b9c0d8;--den:#8a4a2a;--kinh:#ffd06b;--may:#2a3568;--xa:#223;--bien:#e9dcc0;--nut:#ff7a5c;--nutchu:#1a0d10;--the:#1f2746;--vien:#5a668f;--v1:#a9782a;--v2:#17575f;--v3:#96382f;--v4:#2a4384;--v5:#96626a;--chu:#f4efe2;--dai:#17454f;--quang:0 0 34px rgba(255,208,107,.45);--net:#ffd06b}
-:root[data-theme=dark] .sang,:root:not([data-theme=dark]) .toi{display:none!important}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0}
-.trang{background:var(--mat);color:var(--chu);font:17px/1.55 'Be Vietnam Pro',system-ui,sans-serif;min-height:100vh;overflow-x:clip}
-a{color:inherit}a:hover,button:hover{opacity:.86}
-:focus-visible{outline:3px solid var(--net);outline-offset:3px}
-.nha{transition:transform .2s}.nha:hover{opacity:1;transform:translateY(-8px)}
-article{background:var(--the);border:3px solid var(--vien);border-radius:6px;overflow:hidden;flex:1 1 330px;min-width:0;display:flex;flex-direction:column;scroll-margin-top:20px}
-article h3{margin:0;padding:10px 14px 10px 22px;min-height:70px;font:800 28px/1.2 Phudu,sans-serif;border-bottom:3px solid var(--vien);display:flex;justify-content:space-between;align-items:center}
-.ruot{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex-grow:1}.ruot p{margin:0;color:var(--phu)}.ruot strong{color:var(--chu);font-size:18px}.ruot .may{margin-top:auto;font-size:15px}
-.nut{display:flex;flex-wrap:wrap;gap:10px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nha{transition:none}}
-</style>
+<link rel="stylesheet" href="trang.css?v=e6e21aa7">
+<script>(function(){var r=document.documentElement,v;try{v=localStorage.getItem('pho-nen')}catch(e){}
+if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';r.setAttribute('data-theme',v);
+if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MIBOX|CrKey|Viera|Roku/i.test(navigator.userAgent)&&!/Mobile Safari.*(Pixel|SM-)/.test(navigator.userAgent)||/[?&]tv/.test(location.search))r.className+=' tv'})()</script>
 </head>
-<body>
-<div class="trang">
-
-<header style="background:var(--troi);padding:20px 5% 0">
-<nav style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-weight:500">
-<a href="#dau" style="font-family:Phudu,sans-serif;font-weight:800;font-size:26px;text-decoration:none;margin-right:auto;padding:8px 0">Phố Ứng Dụng</a>
-<a href="#ung-dung" style="text-decoration:none;padding:10px 0">Ứng dụng</a>
-<a href="#cach-lam" style="text-decoration:none;padding:10px 0">Cách làm</a>
-<a href="#lien-he" style="text-decoration:none;padding:10px 0">Liên hệ</a>
-<button id="den" type="button" style="font:inherit;color:inherit;background:none;cursor:pointer;min-height:44px;text-decoration:none;padding:9px 18px;border:2px solid var(--vien);border-radius:99px"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button>
-</nav>
-</header>
-
-<section id="dau" style="background:linear-gradient(var(--troi),var(--troi2));position:relative;overflow:hidden">
-<svg aria-hidden="true" viewBox="0 0 1280 560" preserveAspectRatio="xMidYMin slice" style="position:absolute;inset:0;width:100%;height:560px">
+<body class="">
+<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="./">Phố Ứng Dụng</a>
+<a href="./#ung-dung">Ứng dụng</a><a href="./#cach-lam">Cách làm</a><a href="#lien-he">Liên hệ</a>
+<button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
+<main><section class="pho"><svg aria-hidden="true" viewBox="0 0 1280 560" preserveAspectRatio="xMidYMin slice" class="troi">
 <g class="sang"><circle cx="1130" cy="130" r="58" fill="#ffd45e"></circle></g><g class="toi"><circle cx="1130" cy="130" r="58" fill="#f7ecc4"></circle><circle cx="1108" cy="116" r="48" fill="#141d43"></circle>
 <g opacity=".75"><circle cx="10" cy="12" r="1.5" fill="#fff"></circle><circle cx="207" cy="95" r="2.2" fill="#fff"></circle><circle cx="1192" cy="180" r="1.5" fill="#fff"></circle><circle cx="129" cy="263" r="2.2" fill="#fff"></circle><circle cx="1114" cy="18" r="1.5" fill="#fff"></circle><circle cx="51" cy="101" r="2.2" fill="#fff"></circle><circle cx="248" cy="184" r="2.9" fill="#fff"></circle><circle cx="1036" cy="186" r="1.5" fill="#fff"></circle><circle cx="1233" cy="269" r="2.2" fill="#fff"></circle><circle cx="170" cy="22" r="2.9" fill="#fff"></circle><circle cx="1155" cy="107" r="2.2" fill="#fff"></circle><circle cx="92" cy="190" r="2.9" fill="#fff"></circle><circle cx="1077" cy="275" r="2.2" fill="#fff"></circle><circle cx="14" cy="28" r="2.9" fill="#fff"></circle><circle cx="211" cy="111" r="1.5" fill="#fff"></circle><circle cx="1196" cy="196" r="2.9" fill="#fff"></circle><circle cx="133" cy="279" r="1.5" fill="#fff"></circle><circle cx="1118" cy="34" r="2.9" fill="#fff"></circle><circle cx="55" cy="117" r="1.5" fill="#fff"></circle><circle cx="252" cy="200" r="2.2" fill="#fff"></circle><circle cx="1040" cy="202" r="2.9" fill="#fff"></circle><circle cx="1237" cy="285" r="1.5" fill="#fff"></circle><circle cx="174" cy="38" r="2.2" fill="#fff"></circle><circle cx="1159" cy="123" r="1.5" fill="#fff"></circle><circle cx="96" cy="206" r="2.2" fill="#fff"></circle></g></g>
 <path d="M80 96c6-26 40-30 52-10 16-14 44-4 44 16h22c14 0 14 22 0 22H68c-18 0-14-28 12-28zM1000 268c5-20 30-24 40-8 12-10 34-3 34 13h16c12 0 12 17 0 17H992c-14 0-11-22 8-22z" fill="var(--may)"></path>
 </svg>
-<div style="position:relative;max-width:1160px;margin:0 auto;padding:44px 5% 28px;box-sizing:border-box;text-align:center">
-<h1 style="margin:0 auto;max-width:900px;font-family:Phudu,sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,82px);line-height:1.12;text-wrap:balance">Ứng dụng nhỏ cho việc hằng ngày</h1>
-<p style="margin:16px auto 0;max-width:640px;font-size:19px">Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Mời bạn dạo một vòng phố.</p>
-</div>
-<div class="toi" aria-hidden="true" style="position:relative;max-width:1100px;margin:0 auto;padding:6px 5% 10px;box-sizing:border-box;display:flex;justify-content:space-between;border-top:3px solid #5a668f"><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ff6a4d;box-shadow:0 0 24px #ff6a4d"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ffd06b;box-shadow:0 0 24px #ffd06b"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ff6a4d;box-shadow:0 0 24px #ff6a4d"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ffd06b;box-shadow:0 0 24px #ffd06b"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ff6a4d;box-shadow:0 0 24px #ff6a4d"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ffd06b;box-shadow:0 0 24px #ffd06b"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ff6a4d;box-shadow:0 0 24px #ff6a4d"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ffd06b;box-shadow:0 0 24px #ffd06b"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ff6a4d;box-shadow:0 0 24px #ff6a4d"></span><span aria-hidden="true" style="flex:0 0 auto;width:26px;height:32px;border-radius:50%;background:#ffd06b;box-shadow:0 0 24px #ffd06b"></span></div>
-<div tabindex="0" role="group" aria-label="Dãy phố năm ứng dụng" style="position:relative;overflow-x:auto">
-<div style="position:relative;max-width:1200px;min-width:940px;margin:0 auto;padding:16px 20px 0;box-sizing:border-box;display:flex;align-items:flex-end;gap:0">
-
-<a class="nha" href="#nhe-tenh" style="flex:1 1 0;min-width:0;text-decoration:none;color:var(--muc);display:block">
+<div class="loi le"><h1>Ứng dụng nhỏ cho việc hằng ngày</h1><p>Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Mời bạn dạo một vòng phố.</p></div>
+<div class="den toi" aria-hidden="true"><span style="background:#ff6a4d;box-shadow:0 0 1.4rem #ff6a4d"></span><span style="background:#ffd06b;box-shadow:0 0 1.4rem #ffd06b"></span><span style="background:#ff6a4d;box-shadow:0 0 1.4rem #ff6a4d"></span><span style="background:#ffd06b;box-shadow:0 0 1.4rem #ffd06b"></span><span style="background:#ff6a4d;box-shadow:0 0 1.4rem #ff6a4d"></span><span style="background:#ffd06b;box-shadow:0 0 1.4rem #ffd06b"></span><span style="background:#ff6a4d;box-shadow:0 0 1.4rem #ff6a4d"></span><span style="background:#ffd06b;box-shadow:0 0 1.4rem #ffd06b"></span><span style="background:#ff6a4d;box-shadow:0 0 1.4rem #ff6a4d"></span><span style="background:#ffd06b;box-shadow:0 0 1.4rem #ffd06b"></span></div><p class="vuot">Vuốt ngang để dạo phố, chạm vào nhà để xem</p>
+<div class="cuon"><div class="day"><a class="nha" href="nhe-tenh/">
 <svg aria-hidden="true" viewBox="0 0 240 230" style="display:block;width:100%"><path d="M20 44h200v186H20z" fill="var(--v1)"></path><path d="M8 34h224v16H8z" fill="var(--muc)"></path><path d="M70 34V14h100v20z" fill="var(--v1)"></path><path d="M62 8h116v10H62z" fill="var(--muc)"></path><g fill="var(--kinh)" stroke="var(--muc)" stroke-width="5"><path d="M46 88h60v92H46zM134 88h60v92h-60z"></path></g><g stroke="var(--muc)" stroke-width="4"><path d="M76 88v92M164 88v92M46 118h60M134 118h60"></path></g><path d="M34 180h172v10H34z" fill="var(--muc)"></path><path d="M50 180c-10-22 8-26 10-12 4-18 20-12 12 12zM150 180c-10-22 8-26 10-12 4-18 20-12 12 12z" fill="#2f8f4e"></path></svg>
-<div style="background:#c9301c;color:#fff;margin:0 2%;box-shadow:var(--quang);padding:12px 4px;text-align:center;font-family:Phudu,sans-serif;font-weight:800;font-size:28px;line-height:1.2;border:4px solid var(--muc);position:relative">Nhẹ Tênh</div>
+<div class="bien" style="background:#c9301c;color:#fff">Nhẹ Tênh</div>
 <svg aria-hidden="true" viewBox="0 0 240 170" style="display:block;width:100%"><path d="M20 0h200v170H20z" fill="var(--v1)"></path><path d="M38 40h164v130H38z" fill="var(--den)"></path><g fill="#fff"><path d="M20 0h200v28H20z"></path></g><path d="M20 0h40v30a20 14 0 0 1-40 0zM100 0h40v30a20 14 0 0 1-40 0zM180 0h40v30a20 14 0 0 1-40 0z" fill="var(--nut)"></path><path d="M60 28h40a20 14 0 0 1-40 0zM140 28h40a20 14 0 0 1-40 0z" fill="#fff"></path><image href="anh/nhe-tenh.webp" x="68" y="54" width="104" height="104"></image></svg>
 </a>
-
-<a class="nha" href="#ghi-dau" style="flex:1 1 0;min-width:0;text-decoration:none;color:var(--muc);display:block">
+<a class="nha" href="ghi-dau/">
 <svg aria-hidden="true" viewBox="0 0 240 320" style="display:block;width:100%"><path d="M10 60h220v260H10z" fill="var(--v2)"></path><path d="M0 60L120 4l120 56z" fill="var(--muc)"></path><path d="M44 52l76-36 76 36z" fill="var(--v3)"></path><circle cx="120" cy="40" r="9" fill="#ffd45e"></circle><g fill="var(--kinh)" stroke="var(--muc)" stroke-width="5"><path d="M90 160V106a30 30 0 0 1 60 0v54zM34 280v-70h50v70zM156 280v-70h50v70z"></path><path d="M95 280v-70h50v70z"></path></g><path d="M120 78v82M59 210v70M120 210v70M181 210v70" stroke="var(--muc)" stroke-width="4"></path><path d="M10 176h220v12H10zM22 280h196v10H22z" fill="var(--bien)"></path></svg>
-<div style="background:#ffd45e;color:#1d2433;margin:0 1%;box-shadow:var(--quang);padding:12px 4px;text-align:center;font-family:Phudu,sans-serif;font-weight:800;font-size:28px;line-height:1.2;border:4px solid var(--muc)">Ghi Dấu</div>
+<div class="bien" style="background:#ffd45e;color:#1d2433">Ghi Dấu</div>
 <svg aria-hidden="true" viewBox="0 0 240 170" style="display:block;width:100%"><path d="M10 0h220v170H10z" fill="var(--v2)"></path><path d="M30 18h180v152H30z" fill="var(--den)"></path><image href="anh/ghi-dau.webp" x="68" y="42" width="104" height="104"></image></svg>
 </a>
-
-<a class="nha" href="#cu-hoc-gioi" style="flex:1.1 1 0;min-width:0;text-decoration:none;color:var(--muc);display:block">
+<a class="nha" href="cu-hoc-gioi/">
 <svg aria-hidden="true" viewBox="0 0 264 200" style="display:block;width:100%"><path d="M18 60h228v140H18z" fill="var(--v3)"></path><path d="M0 66l26-46h212l26 46z" fill="#8f2a1c"></path><path d="M26 66l14-46M66 66l8-46M106 66l4-46M158 66l-4-46M198 66l-8-46M238 66l-14-46" stroke="#5f170d" stroke-width="4"></path><g fill="var(--kinh)" stroke="var(--muc)" stroke-width="5"><circle cx="132" cy="124" r="34"></circle><path d="M36 96h44v62H36zM184 96h44v62h-44z"></path></g><path d="M132 90v68M98 124h68M58 96v62M206 96v62" stroke="var(--muc)" stroke-width="4"></path><path d="M18 176h228v10H18z" fill="var(--bien)"></path></svg>
-<div style="background:#fffaf0;color:#1d2433;margin:0 2%;box-shadow:var(--quang);padding:12px 4px;text-align:center;font-family:Phudu,sans-serif;font-weight:800;font-size:28px;line-height:1.2;border:4px solid var(--muc)">Cú Học Giỏi</div>
+<div class="bien" style="background:#fffaf0;color:#1d2433">Cú Học Giỏi</div>
 <svg aria-hidden="true" viewBox="0 0 264 187" style="display:block;width:100%"><path d="M18 0h228v187H18z" fill="var(--v3)"></path><path d="M40 18h184v169H40z" fill="var(--den)"></path><image href="anh/cu-hoc-gioi.webp" x="80" y="50" width="104" height="104"></image></svg>
 </a>
-
-<a class="nha" href="#trong-veo" style="flex:1 1 0;min-width:0;text-decoration:none;color:var(--muc);display:block">
+<a class="nha" href="trong-veo/">
 <svg aria-hidden="true" viewBox="0 0 240 290" style="display:block;width:100%"><path d="M16 34h208v256H16z" fill="var(--v4)"></path><path d="M16 34a104 30 0 0 1 208 0z" fill="var(--bien)"></path><path d="M6 32h228v12H6z" fill="var(--muc)"></path><g fill="var(--kinh)" stroke="var(--muc)" stroke-width="5"><path d="M40 72h160v66H40zM40 180h160v66H40z"></path></g><path d="M80 72v66M120 72v66M160 72v66M80 180v66M120 180v66M160 180v66" stroke="var(--muc)" stroke-width="4"></path><path d="M26 138h188v24H26zM26 246h188v24H26z" fill="var(--bien)"></path><path d="M44 138v24M68 138v24M92 138v24M116 138v24M140 138v24M164 138v24M188 138v24M44 246v24M68 246v24M92 246v24M116 246v24M140 246v24M164 246v24M188 246v24" stroke="var(--v4)" stroke-width="5"></path></svg>
-<div style="background:#a9dfe6;color:#1d2433;margin:0 1%;box-shadow:var(--quang);padding:12px 4px;text-align:center;font-family:Phudu,sans-serif;font-weight:800;font-size:28px;line-height:1.2;border:4px solid var(--muc)">Trong Veo</div>
+<div class="bien" style="background:#a9dfe6;color:#1d2433">Trong Veo</div>
 <svg aria-hidden="true" viewBox="0 0 240 170" style="display:block;width:100%"><path d="M16 0h208v170H16z" fill="var(--v4)"></path><path d="M34 18h172v152H34z" fill="var(--den)"></path><image href="anh/trong-veo.webp" x="68" y="42" width="104" height="104"></image></svg>
 </a>
-
-<a class="nha" href="#lien-mach" style="flex:1 1 0;min-width:0;text-decoration:none;color:var(--muc);display:block">
+<a class="nha" href="lien-mach/">
 <svg aria-hidden="true" viewBox="0 0 240 240" style="display:block;width:100%"><path d="M14 40h212v200H14z" fill="var(--v5)"></path><path d="M4 28h232v16H4z" fill="var(--muc)"></path><path d="M160 28V4h38v24z" fill="var(--v2)"></path><path d="M152 0h54v8h-54z" fill="var(--muc)"></path><g fill="var(--kinh)" stroke="var(--muc)" stroke-width="5"><path d="M38 86a34 24 0 0 1 68 0v90H38zM134 86a34 24 0 0 1 68 0v90h-68z"></path></g><path d="M72 62v114M168 62v114M38 116h68M134 116h68" stroke="var(--muc)" stroke-width="4"></path><path d="M26 176h188v10H26zM30 186h180v30H30z" fill="var(--v2)"></path></svg>
-<div style="background:#1c7f86;color:#fff;margin:0 1%;box-shadow:var(--quang);padding:12px 4px;text-align:center;font-family:Phudu,sans-serif;font-weight:800;font-size:28px;line-height:1.2;border:4px solid var(--muc)">Liền Mạch</div>
+<div class="bien" style="background:#1c7f86;color:#fff">Liền Mạch</div>
 <svg aria-hidden="true" viewBox="0 0 240 170" style="display:block;width:100%"><path d="M14 0h212v170H14z" fill="var(--v5)"></path><path d="M34 18h172v152H34z" fill="var(--den)"></path><image href="anh/lien-mach.webp" x="68" y="42" width="104" height="104"></image></svg>
 </a>
-</div>
-<div style="min-width:940px;height:26px;background:var(--he);border-top:5px solid var(--muc)"></div>
-<div style="min-width:940px;height:34px;background:var(--duong)"></div>
-</div>
-</section>
-
-<section id="ung-dung" style="padding:72px 5%">
-<div style="max-width:1160px;margin:0 auto">
-<h2 style="margin:0 0 32px;font-family:Phudu,sans-serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.15">Mỗi nhà một nghề</h2>
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<article id="nhe-tenh">
-<h3 style="background:#f6bd3a;color:#1d2433">Nhẹ Tênh<img src="anh/nhe-tenh.webp" alt="" width="48" height="48" loading="lazy"></h3>
-<div class="ruot"><p><strong>Dọn máy cũ cho chạy nhẹ hơn</strong></p><p>Quét xong để bạn xem trước. Chỉ xử lý những mục bạn tự tay chọn.</p><p class="may">Windows 10, 11 và Android 7 trở lên</p><div class="nut"><a id="nt-mobile" href="https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.4.0/NheTenh.apk" style="background:var(--nut);color:var(--nutchu);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:4px">Tải cho Android</a><a id="nt-pc" href="https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.2.0/NheTenhPC.zip" style="background:var(--nut);color:var(--nutchu);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:4px">Tải cho Windows</a></div></div>
-</article>
-<article id="ghi-dau">
-<h3 style="background:#1c7f86;color:#ffffff">Ghi Dấu<img src="anh/ghi-dau.webp" alt="" width="48" height="48" loading="lazy"></h3>
-<div class="ruot"><p><strong>Chụp ảnh có sẵn ngày giờ, địa điểm</strong></p><p>Ghép ảnh thành báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.</p><p class="may">Android 7 trở lên, 8 ngôn ngữ</p><div class="nut"><a  href="https://github.com/future-edu-vn/ghi-dau/releases/latest" style="background:var(--nut);color:var(--nutchu);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:4px">Tải cho Android</a></div></div>
-</article>
-<article id="cu-hoc-gioi">
-<h3 style="background:#c9301c;color:#ffffff">Cú Học Giỏi<img src="anh/cu-hoc-gioi.webp" alt="" width="48" height="48" loading="lazy"></h3>
-<div class="ruot"><p><strong>Ôn bài lớp 1 đến lớp 5</strong></p><p>Toán, Tiếng Việt, Tiếng Anh, có trò chơi vận động. Tiến độ chỉ lưu trên máy của con.</p><p class="may">Android và trình duyệt web</p><div class="nut"><a  href="https://github.com/future-edu-vn/bevuihoc/releases/latest" style="background:var(--nut);color:var(--nutchu);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:4px">Tải cho Android</a><a  href="https://future-edu-vn.github.io/bevuihoc/" style="background:var(--nut);color:var(--nutchu);text-decoration:none;font-weight:700;padding:11px 20px;border-radius:4px">Học trên web</a></div></div>
-</article>
-<article id="trong-veo">
-<h3 style="background:#3563c4;color:#ffffff">Trong Veo<img src="anh/trong-veo.webp" alt="" width="48" height="48" loading="lazy"></h3>
-<div class="ruot"><p><strong>Gom nhạc lossless về một chỗ</strong></p><p>Nghe nhạc từ ổ cứng, Drive, Telegram; xem lời bài hát, chỉnh âm, sửa ảnh bìa.</p><p class="may">Windows trước, Android sau</p><div class="nut"><span style="border:2px dashed var(--phu);font-weight:700;padding:9px 20px;border-radius:4px">Đang thử nghiệm</span></div></div>
-</article>
-<article id="lien-mach">
-<h3 style="background:#f3a9a0;color:#1d2433">Liền Mạch<img src="anh/lien-mach.webp" alt="" width="48" height="48" loading="lazy"></h3>
-<div class="ruot"><p><strong>Dựng video ngay trên máy tính</strong></p><p>Cắt ghép, hiệu ứng, chữ chuyển động, phụ đề tiếng Việt tự động, chạy trên máy của bạn.</p><p class="may">Windows</p><div class="nut"><span style="border:2px dashed var(--phu);font-weight:700;padding:9px 20px;border-radius:4px">Đang thử nghiệm</span></div></div>
-</article>
-</div>
-</div>
-</section>
-
-<section id="cach-lam" style="background:var(--dai);color:#fff;padding:64px 5%">
-<div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:32px">
-<h2 style="margin:0;font-family:Phudu,sans-serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.15">Ba điều giữ với bà con</h2>
-<div><h3 style="margin:0 0 6px;font-size:21px">Không thu tiền</h3><p style="margin:0">Nhẹ Tênh, Ghi Dấu và Cú Học Giỏi đều miễn phí.</p></div>
-<div><h3 style="margin:0 0 6px;font-size:21px">Hỏi trước khi gửi</h3><p style="margin:0">Nhẹ Tênh và Ghi Dấu chỉ gửi báo lỗi khi bạn đồng ý.</p></div>
-<div><h3 style="margin:0 0 6px;font-size:21px">Có tên người làm</h3><p style="margin:0">Đặng Ngọc Sơn phát triển, góp ý gửi thẳng qua email.</p></div>
-</div>
-</section>
-
-<footer id="lien-he" style="background:var(--duong);color:#fff;padding:36px 5%">
-<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center">
-<strong style="font-family:Phudu,sans-serif;font-size:24px">Phố Ứng Dụng</strong>
-<span style="margin-right:auto">Phát triển: Đặng Ngọc Sơn</span>
-<a href="mailto:sondn3105@gmail.com" style="padding:10px 0">sondn3105@gmail.com</a>
-<a href="https://github.com/future-edu-vn" style="padding:10px 0">github.com/future-edu-vn</a>
-</div>
-</footer>
-</div>
-<script>
-{
-const r = document.documentElement;
-document.getElementById('den').addEventListener('click', () => {
-  r.dataset.theme = r.dataset.theme === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('pho-nen', r.dataset.theme) } catch (e) {}
-});
-// Nhẹ Tênh: lấy liên kết bản mới nhất; không lấy được thì giữ liên kết ghi sẵn
-fetch('https://raw.githubusercontent.com/future-edu-vn/nhe-tenh/main/version.json').then(x => x.json()).then(v => {
-  const goc = 'https://github.com/future-edu-vn/nhe-tenh/releases/download/';
-  for (const [id, o] of [['nt-mobile', v.mobile], ['nt-pc', v.pc]]) if (o?.url?.startsWith(goc)) document.getElementById(id).href = o.url;
-}).catch(() => {});
-}
-</script>
+</div><div class="he"></div></div><div class="duong"></div></section>
+<section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="the du2 le2">
+<article class="uv" id="nhe-tenh"><h3 style="background:#f6bd3a;color:#1d2433">Nhẹ Tênh<img src="anh/nhe-tenh.webp" alt="" width="48" height="48"></h3>
+<div class="ruot"><p><strong>Dọn máy cũ cho chạy nhẹ hơn</strong></p><p>Quét xong để bạn xem trước. Chỉ xử lý những mục bạn tự tay chọn.</p><p class="may">Windows 10, 11 và Android 7 trở lên<br>Bản mới nhất: Android 0.4.0 · Windows 1.2.0</p><div class="nut"><a class="chinh" href="https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.4.0/NheTenh.apk">Tải cho Android</a><a class="chinh" href="https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.2.0/NheTenhPC.zip">Tải cho Windows</a><a class="phu" href="nhe-tenh/" aria-label="Xem thêm về Nhẹ Tênh">Xem thêm</a></div></div></article>
+<article class="uv" id="ghi-dau"><h3 style="background:#1c7f86;color:#ffffff">Ghi Dấu<img src="anh/ghi-dau.webp" alt="" width="48" height="48"></h3>
+<div class="ruot"><p><strong>Chụp ảnh có sẵn ngày giờ, địa điểm</strong></p><p>Ghép ảnh thành báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.</p><p class="may">Android 7 trở lên, 8 ngôn ngữ<br>Bản mới nhất: Android 1.0.41</p><div class="nut"><a class="chinh" href="https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.41/GhiDau-1.0.41.apk">Tải cho Android</a><a class="phu" href="ghi-dau/" aria-label="Xem thêm về Ghi Dấu">Xem thêm</a></div></div></article>
+<article class="uv" id="cu-hoc-gioi"><h3 style="background:#c9301c;color:#ffffff">Cú Học Giỏi<img src="anh/cu-hoc-gioi.webp" alt="" width="48" height="48"></h3>
+<div class="ruot"><p><strong>Ôn bài lớp 1 đến lớp 5</strong></p><p>Toán, Tiếng Việt, Tiếng Anh, có trò chơi vận động. Tiến độ chỉ lưu trên máy của con.</p><p class="may">Android, iPhone, iPad và máy tính qua trình duyệt<br>Bản mới nhất: Android 1.0.13</p><div class="nut"><a class="chinh" href="https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.13/CuHocGioi-1.0.13.apk">Tải cho Android</a><a class="phu" href="https://future-edu-vn.github.io/bevuihoc/">Học trên web</a><a class="phu" href="cu-hoc-gioi/" aria-label="Xem thêm về Cú Học Giỏi">Xem thêm</a></div></div></article>
+<article class="uv" id="trong-veo"><h3 style="background:#3563c4;color:#ffffff">Trong Veo<img src="anh/trong-veo.webp" alt="" width="48" height="48"></h3>
+<div class="ruot"><p><strong>Gom nhạc lossless về một chỗ</strong></p><p>Nghe nhạc từ ổ cứng, Drive, Telegram; xem lời bài hát, chỉnh âm, sửa ảnh bìa.</p><p class="may">Windows và Android 8 trở lên</p><div class="nut"><span class=cho>Đang thử nghiệm</span><a class="phu" href="trong-veo/" aria-label="Xem thêm về Trong Veo">Xem thêm</a></div></div></article>
+<article class="uv" id="lien-mach"><h3 style="background:#f3a9a0;color:#1d2433">Liền Mạch<img src="anh/lien-mach.webp" alt="" width="48" height="48"></h3>
+<div class="ruot"><p><strong>Dựng video ngay trên máy tính</strong></p><p>Cắt ghép, hiệu ứng, chữ chuyển động, phụ đề tiếng Việt tự động, chạy trên máy của bạn.</p><p class="may">Windows</p><div class="nut"><span class=cho>Đang thử nghiệm</span><a class="phu" href="lien-mach/" aria-label="Xem thêm về Liền Mạch">Xem thêm</a></div></div></article>
+</div></div></section>
+<section id="cach-lam" class="ba le"><div class="bo"><h2>Ba điều giữ với bà con</h2>
+<div><h3>Không thu tiền</h3><p>Nhẹ Tênh, Ghi Dấu và Cú Học Giỏi đều miễn phí.</p></div>
+<div><h3>Hỏi trước khi gửi</h3><p>Nhẹ Tênh và Ghi Dấu chỉ gửi báo lỗi khi bạn đồng ý.</p></div>
+<div><h3>Có tên người làm</h3><p>Đặng Ngọc Sơn phát triển, góp ý gửi thẳng qua email.</p></div></div></section></main>
+<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
+<a href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a href="https://github.com/future-edu-vn">github.com/future-edu-vn</a></div></footer>
+<script src="trang.js?v=e6e21aa7"></script>
 </body>
 </html>

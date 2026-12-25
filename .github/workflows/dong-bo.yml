@@ -1,0 +1,36 @@
+name: Đồng bộ ứng dụng
+on:
+  schedule: [{ cron: '23 * * * *' }]
+  workflow_dispatch:
+  push: { branches: [main], paths: ['nguon/**', 'ung-dung/trang.*', '.github/workflows/dong-bo.yml'] }
+permissions: { contents: write, pages: write, actions: write }
+concurrency: { group: dong-bo }
+jobs:
+  dong-bo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { GITHUB_TOKEN: '${{ github.token }}', GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet segno==1.6.6
+      - name: Lấy bản mới và dựng trang
+        id: dung
+        run: |
+          c=0; python3 nguon/tao-trang.py || c=$?
+          echo "ma=$c" >> "$GITHUB_OUTPUT"
+          [ "$c" = 0 ] || [ "$c" = 3 ]
+      - name: Đưa lên web nếu có thay đổi
+        run: |
+          git config user.name "Phố Ứng Dụng"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Không có gì mới"; else
+            git commit -qm "Đồng bộ ứng dụng"; git pull -q --rebase; git push -q
+            # GitHub không tự dựng lại Pages khi chính workflow đẩy mã
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+      - name: Giữ lịch chạy không bị GitHub tắt sau 60 ngày
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/dong-bo.yml/enable" --silent || true
+      - name: Báo lỗi nếu có kho khai sai
+        if: steps.dung.outputs.ma == '3'
+        run: exit 1

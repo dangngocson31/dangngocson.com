@@ -1,0 +1,85 @@
+{
+ "id": "nhe-tenh",
+ "mien_phi": true,
+ "thu_tu": 1,
+ "kho": "nhe-tenh",
+ "ten": "Nhẹ Tênh",
+ "viec": "Dọn máy cũ cho chạy nhẹ hơn",
+ "mo_ta": "Quét xong để bạn xem trước. Chỉ xử lý những mục bạn tự tay chọn.",
+ "may": "Windows 10, 11 và Android 7 trở lên",
+ "gioi_thieu": "Điện thoại và máy tính dùng lâu thường chậm vì ứng dụng rác của hãng, tệp tạm và những thứ tự chạy ngầm. Nhẹ Tênh tìm ra chúng, giải thích từng mục bằng tiếng Việt rồi để bạn quyết định.",
+ "hop_voi": [
+  "Điện thoại Android, máy Windows đã dùng vài năm",
+  "Người không rành máy, cần được chỉ từng bước",
+  "Người muốn dọn máy mà không sợ xóa nhầm"
+ ],
+ "chuc_nang": [
+  {
+   "ten": "Trên điện thoại Android",
+   "muc": [
+    "Tắt ứng dụng rác cài sẵn của hãng, bật lại được",
+    "Tìm ứng dụng lâu không dùng và hạn chế chạy nền",
+    "Xem ứng dụng nào đang tốn RAM",
+    "Giảm hiệu ứng chuyển cảnh để mở ứng dụng nhanh hơn",
+    "Dừng ứng dụng chạy nền, dọn bộ nhớ đệm"
+   ]
+  },
+  {
+   "ten": "Trên máy tính Windows",
+   "muc": [
+    "Dọn tệp tạm, nhật ký, bộ đệm trình duyệt mà không mất đăng nhập",
+    "Tắt chương trình tự khởi động cùng Windows",
+    "Gỡ ứng dụng ít dùng",
+    "Tìm bộ cài cũ và tệp lớn đang chiếm ổ C"
+   ]
+  },
+  {
+   "ten": "Cả hai bản",
+   "muc": [
+    "5 giao diện để chọn: Phiếu khám, Chữ to, Đồng hồ xe, Trò chuyện, Khối màu",
+    "13 ngôn ngữ, tự theo ngôn ngữ của máy",
+    "Tự cập nhật bản mới, tắt được"
+   ]
+  }
+ ],
+ "huong_dan": [
+  {
+   "ten": "Dùng trên điện thoại",
+   "buoc": [
+    "Mở ứng dụng, chọn giao diện bạn thích.",
+    "Chọn cách làm: Có hướng dẫn (ứng dụng mở đúng trang và chỉ chỗ bấm) hoặc Tự động (cần cài thêm Shizuku, miễn phí).",
+    "Xem kết quả khám máy và danh sách việc nên làm.",
+    "Tích những mục muốn xử lý, rồi bấm Làm từng bước hoặc Áp dụng.",
+    "Muốn trả lại như cũ, vào Hoàn tác."
+   ]
+  },
+  {
+   "ten": "Dùng trên máy tính",
+   "buoc": [
+    "Giải nén tệp vừa tải, mở \"Nhe Tenh PC.bat\" và bấm Có khi Windows hỏi quyền.",
+    "Bấm Quét máy. Bước này chỉ xem, không thay đổi gì.",
+    "Xem danh sách. Tệp rác an toàn đã tích sẵn, còn ứng dụng và mục khởi động do bạn chọn.",
+    "Bấm Dọn các mục đã tích, rồi khởi động lại máy."
+   ]
+  }
+ ],
+ "luu_y": [
+  "Tệp đã xóa và ứng dụng đã gỡ không khôi phục được. Các thay đổi khác hoàn tác được.",
+  "Chế độ Tự động trên Android phải kết nối lại Shizuku mỗi khi khởi động lại máy.",
+  "Báo lỗi chỉ gửi khi bạn đồng ý, không kèm danh sách ứng dụng, tài khoản hay vị trí."
+ ],
+ "tai": [
+  {
+   "may": "Android",
+   "the": "^mobile-v",
+   "tep": "\\.apk$"
+  },
+  {
+   "may": "Windows",
+   "the": "^pc-v",
+   "tep": "\\.zip$"
+  }
+ ],
+ "logo": "anh/nhe-tenh.webp",
+ "anh": []
+}

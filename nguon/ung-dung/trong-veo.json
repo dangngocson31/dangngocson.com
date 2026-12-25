@@ -1,0 +1,83 @@
+{
+ "id": "trong-veo",
+ "thu_tu": 4,
+ "kho": "trongveo",
+ "ten": "Trong Veo",
+ "viec": "Gom nhạc lossless về một chỗ",
+ "mo_ta": "Nghe nhạc từ ổ cứng, Drive, Telegram; xem lời bài hát, chỉnh âm, sửa ảnh bìa.",
+ "may": "Windows và Android 8 trở lên",
+ "gioi_thieu": "Nhạc chất lượng cao thường nằm rải rác trên ổ cứng, Drive, Telegram và nhiều liên kết khác nhau. Trong Veo gom tất cả về một thư viện, có ảnh bìa, có lời, tìm được cả khi gõ không dấu.",
+ "hop_voi": [
+  "Người nghe nhạc lossless, có bộ sưu tập riêng",
+  "Người hay nhận album qua liên kết hoặc nhóm Telegram",
+  "Người thích nghe radio các nước"
+ ],
+ "chuc_nang": [
+  {
+   "ten": "Nghe nhạc",
+   "muc": [
+    "Thư viện theo album, nghệ sĩ, bài hát, yêu thích",
+    "Lời bài hát chạy theo nhạc, cân âm 10 dải, hẹn giờ tắt",
+    "Radio thế giới theo quốc gia, nhạc trên NAS và thư mục Drive công khai"
+   ]
+  },
+  {
+   "ten": "Gom nhạc",
+   "muc": [
+    "Tải từ Google Drive, MediaFire, Dropbox, transfer.it và liên kết trực tiếp",
+    "Lấy album từ Telegram kèm ảnh bìa",
+    "Tự giải nén, nhớ mật khẩu, tạm dừng rồi tải tiếp"
+   ]
+  },
+  {
+   "ten": "Chỉ có trên Windows",
+   "muc": [
+    "Chuyển đổi định dạng, sửa thông tin và ảnh bìa",
+    "Tìm bài trùng, xem phổ âm để nhận biết nhạc lossless giả",
+    "Phát YouTube, trình phát thu nhỏ"
+   ]
+  }
+ ],
+ "huong_dan": [
+  {
+   "ten": "Cách dùng cơ bản",
+   "buoc": [
+    "Bấm Thêm thư mục và chọn nơi đang để nhạc. Ứng dụng tự quét và xếp theo album.",
+    "Muốn lấy nhạc từ liên kết, mở Tải về, dán liên kết rồi bấm Tải.",
+    "Chọn album, bấm Phát album. Lời bài hát, hàng đợi và cân âm nằm ở góc dưới bên phải."
+   ]
+  }
+ ],
+ "luu_y": [
+  "Để dùng Telegram, bạn cần lấy mã kết nối riêng tại my.telegram.org.",
+  "YouTube chỉ phát, không tải. Bạn chịu trách nhiệm về bản quyền của nhạc mình tải."
+ ],
+ "tai": [
+  {
+   "may": "Windows",
+   "the": "",
+   "tep": "\\.(exe|msi)$"
+  },
+  {
+   "may": "Android",
+   "the": "",
+   "tep": "\\.apk$"
+  }
+ ],
+ "logo": "anh/trong-veo.webp",
+ "ghi_chu_anh": "Tên bài và nghệ sĩ trong ảnh là minh họa.",
+ "anh": [
+  {
+   "tep": "anh/trong-veo/thu-vien.webp",
+   "ta": "Thư viện xếp theo album"
+  },
+  {
+   "tep": "anh/trong-veo/can-am.webp",
+   "ta": "Mở album và cân âm 10 dải"
+  },
+  {
+   "tep": "anh/trong-veo/tai-ve.webp",
+   "ta": "Trang tải nhạc từ liên kết"
+  }
+ ]
+}

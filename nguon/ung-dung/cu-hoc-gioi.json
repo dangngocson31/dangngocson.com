@@ -1,0 +1,104 @@
+{
+ "id": "cu-hoc-gioi",
+ "mien_phi": true,
+ "thu_tu": 3,
+ "kho": "bevuihoc",
+ "ten": "Cú Học Giỏi",
+ "viec": "Ôn bài lớp 1 đến lớp 5",
+ "mo_ta": "Toán, Tiếng Việt, Tiếng Anh, có trò chơi vận động. Tiến độ chỉ lưu trên máy của con.",
+ "may": "Android, iPhone, iPad và máy tính qua trình duyệt",
+ "gioi_thieu": "Con luyện Toán, Tiếng Việt, Tiếng Anh theo từng chủ đề của lớp mình, mỗi môn khoảng 15 phút một ngày. Không quảng cáo, không cần tài khoản, dùng được cả khi mất mạng.",
+ "hop_voi": [
+  "Học sinh lớp 1 đến lớp 5",
+  "Bố mẹ muốn con ôn đều mỗi ngày mà không phải soạn bài",
+  "Gia đình ngại ứng dụng thu thập thông tin của trẻ"
+ ],
+ "chuc_nang": [
+  {
+   "ten": "Học và ôn",
+   "muc": [
+    "Toán có hình minh họa, sai có lời giải thích, khó dần theo mức",
+    "Tiếng Việt: từ và câu, xếp câu, thành ngữ, đọc hiểu",
+    "Tiếng Anh theo từng Unit: nghe, nhìn hình, ghép chữ, xếp câu",
+    "Tự nhắc lại những câu con hay sai"
+   ]
+  },
+  {
+   "ten": "Chơi mà học",
+   "muc": [
+    "4 trò chơi vận động: câu cá, bắn bóng bay, đập chuột chũi, đua xe",
+    "Tích sao đổi nhãn dán, sưu tầm thành album",
+    "Chọn bạn đồng hành cho con"
+   ]
+  },
+  {
+   "ten": "Góc phụ huynh",
+   "muc": [
+    "Chọn lớp, đặt chỉ tiêu mỗi môn, nhắc nghỉ mắt",
+    "Xem những câu con hay sai",
+    "Sao lưu và chuyển tiến độ sang máy mới"
+   ]
+  }
+ ],
+ "huong_dan": [
+  {
+   "ten": "Bắt đầu học",
+   "buoc": [
+    "Mở ứng dụng, chọn lớp của con và bạn đồng hành.",
+    "Vào Cài đặt & giọng đọc ở trang chủ, bấm Thử giọng. Thiếu giọng nào, trang này chỉ cách cài.",
+    "Con làm Nhiệm vụ hôm nay, đủ cả ba môn sẽ được thêm sao.",
+    "Bố mẹ mở Góc phụ huynh bằng một phép nhân để chỉnh chỉ tiêu."
+   ]
+  },
+  {
+   "ten": "Cài lên iPhone, iPad",
+   "buoc": [
+    "Mở bản web bằng Safari.",
+    "Bấm nút Chia sẻ, chọn Thêm vào Màn hình chính."
+   ]
+  }
+ ],
+ "luu_y": [
+  "Tiến độ nằm trên từng máy. Nên sao lưu mỗi tháng một lần, vì gỡ ứng dụng sẽ mất tiến độ.",
+  "Ứng dụng đọc bằng giọng có sẵn của máy, cần giọng tiếng Việt và tiếng Anh.",
+  "Nội dung bám theo chương trình học nhưng không phải sản phẩm của Nhà xuất bản Giáo dục Việt Nam."
+ ],
+ "tai": [
+  {
+   "may": "Android",
+   "the": "^v",
+   "tep": "\\.apk$"
+  }
+ ],
+ "mo_web": {
+  "nhan": "Học trên web",
+  "link": "https://future-edu-vn.github.io/bevuihoc/"
+ },
+ "logo": "anh/cu-hoc-gioi.webp",
+ "anh": [
+  {
+   "tep": "anh/cu-hoc-gioi/01-home.webp",
+   "ta": "Trang chủ với nhiệm vụ mỗi ngày"
+  },
+  {
+   "tep": "anh/cu-hoc-gioi/02-toan.webp",
+   "ta": "Toán xem giờ có đồng hồ minh họa"
+  },
+  {
+   "tep": "anh/cu-hoc-gioi/03-trochoi.webp",
+   "ta": "Trò câu cá với bảng nhân"
+  },
+  {
+   "tep": "anh/cu-hoc-gioi/04-tiengviet.webp",
+   "ta": "Bài đọc hiểu Tiếng Việt"
+  },
+  {
+   "tep": "anh/cu-hoc-gioi/05-tienganh.webp",
+   "ta": "Nhìn hình chọn từ Tiếng Anh"
+  },
+  {
+   "tep": "anh/cu-hoc-gioi/06-suutap.webp",
+   "ta": "Bộ sưu tập nhãn dán"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "ghi-dau",
+ "mien_phi": true,
+ "thu_tu": 2,
+ "kho": "ghi-dau",
+ "ten": "Ghi Dấu",
+ "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
+ "mo_ta": "Ghép ảnh thành báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.",
+ "may": "Android 7 trở lên, 8 ngôn ngữ",
+ "gioi_thieu": "Máy ảnh in sẵn giờ, ngày và địa điểm lên ảnh, kèm bộ quét giấy tờ và xử lý PDF. Mọi việc làm ngay trên điện thoại, không cần tài khoản.",
+ "hop_voi": [
+  "Kỹ thuật, giám sát, bảo trì cần ảnh trước và sau khi làm",
+  "Giao nhận, bán hàng, chấm công",
+  "Bất kỳ ai cần quét, ký, ghép giấy tờ trên điện thoại"
+ ],
+ "chuc_nang": [
+  {
+   "ten": "Ảnh và video có dấu",
+   "muc": [
+    "5 mẫu dấu: Cơ bản, Công việc, Chấm công, Trước / Sau, Một dòng",
+    "Tự ghi giờ chuẩn, tọa độ, địa chỉ; thêm được ghi chú, người thực hiện, logo",
+    "Đổi phông chữ, cỡ, màu và vị trí dấu",
+    "Quay video có giờ chạy từng giây, tối đa 10 phút"
+   ]
+  },
+  {
+   "ten": "Báo cáo",
+   "muc": [
+    "Chọn nhiều ảnh, thêm chú thích, xuất một tệp PDF khổ A4",
+    "Mã xác thực giúp người nhận kiểm tra tệp có bị sửa sau khi lưu không"
+   ]
+  },
+  {
+   "ten": "Quét và PDF",
+   "muc": [
+    "Quét một trang hoặc hàng loạt, tự nhận mép giấy",
+    "Ghép thẻ hai mặt, lấy chữ trong ảnh, đọc mã QR",
+    "Ghép, sắp trang, ký tên, đóng chữ mờ, đặt mật khẩu, giảm dung lượng"
+   ]
+  }
+ ],
+ "huong_dan": [
+  {
+   "ten": "Chụp ảnh có dấu",
+   "buoc": [
+    "Mở Ghi Dấu, cho phép dùng máy ảnh và vị trí.",
+    "Vuốt hàng nút dưới khung ngắm để chọn mẫu dấu.",
+    "Bấm Sửa dấu nếu muốn thêm tên việc, ghi chú hoặc logo.",
+    "Bấm nút đỏ. Ảnh tự vào Album, chụp tiếp được ngay."
+   ]
+  },
+  {
+   "ten": "Làm báo cáo PDF",
+   "buoc": [
+    "Mở Album, bấm Báo cáo PDF.",
+    "Chạm vào ảnh theo thứ tự muốn xếp.",
+    "Thêm tên báo cáo và chú thích, rồi lưu hoặc chia sẻ."
+   ]
+  },
+  {
+   "ten": "Quét giấy tờ",
+   "buoc": [
+    "Bấm Quét & PDF, chọn Quét tài liệu.",
+    "Chọn Hàng loạt nếu có nhiều trang, chụp lần lượt rồi bấm Xong."
+   ]
+  }
+ ],
+ "luu_y": [
+  "Ngày giờ, tọa độ, địa chỉ do ứng dụng tự ghi và không sửa được.",
+  "Dấu trên ảnh giúp ghi chép, không thay chứng cứ pháp lý. Chữ ký tay trên PDF không phải chữ ký số.",
+  "Zalo, Messenger nén ảnh sẽ làm mất mã xác thực. Nên gửi dạng tệp hoặc đưa vào báo cáo PDF.",
+  "Ảnh chỉ giữ trong Album sẽ mất khi gỡ ứng dụng."
+ ],
+ "tai": [
+  {
+   "may": "Android",
+   "the": "^v",
+   "tep": "\\.apk$"
+  }
+ ],
+ "logo": "anh/ghi-dau.webp",
+ "ghi_chu_anh": "Cảnh phố và tên người trong ảnh là minh họa.",
+ "anh": [
+  {
+   "tep": "anh/ghi-dau/chup.webp",
+   "ta": "Màn hình chụp, giờ và địa điểm in ở góc dưới"
+  },
+  {
+   "tep": "anh/ghi-dau/congviec.webp",
+   "ta": "Mẫu dấu công việc"
+  },
+  {
+   "tep": "anh/ghi-dau/baocao.webp",
+   "ta": "Báo cáo PDF nhiều ảnh"
+  },
+  {
+   "tep": "anh/ghi-dau/congcu.webp",
+   "ta": "Các công cụ quét và PDF"
+  },
+  {
+   "tep": "anh/ghi-dau/album.webp",
+   "ta": "Album ảnh đã chụp"
+  }
+ ]
+}

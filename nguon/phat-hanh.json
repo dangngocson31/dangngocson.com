@@ -1,0 +1,68 @@
+{
+ "bevuihoc": [
+  {
+   "ngay": "2026-12-17T03:48:16Z",
+   "noi_dung": "## Có gì mới\n<!--moi-->\n- Toán lớp 3 có thêm chủ đề Đếm hình: tam giác, hình chữ nhật, hình vuông, hình vẽ mới mỗi lần.\n- Thông báo ngắn không còn bị tràn màn hình điện thoại; mở ứng dụng nhanh hơn.\n<!--/moi-->\n\nBản APK cho Android.",
+   "tep": [
+    {
+     "co": 3789873,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.13/CuHocGioi-1.0.13.aab",
+     "ten": "CuHocGioi-1.0.13.aab"
+    },
+    {
+     "co": 3964298,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.13/CuHocGioi-1.0.13.apk",
+     "ten": "CuHocGioi-1.0.13.apk"
+    }
+   ],
+   "the": "v1.0.13"
+  }
+ ],
+ "ghi-dau": [
+  {
+   "ngay": "2026-12-23T22:47:31Z",
+   "noi_dung": "## Có gì mới\n- Quay video có dấu: giờ chạy từng giây, vị trí cập nhật khi di chuyển, lưu MP4 vào thư viện.\n- Sửa lỗi quét tài liệu làm ảnh cháy sáng, nổi hạt khi trong khung không có giấy.\n- Sửa lỗi app có thể văng khi đóng màn hình quét ngay sau khi chụp.\n- Quét không còn cắt nhầm trang có bảng kẻ.\n- Mã xác thực cho ảnh và báo cáo PDF: kiểm tra được tệp có bị sửa sau khi lưu không, trong Quét & PDF.\n\nTải tệp `.apk`, mở trên điện thoại.\n\n- SHA-256 tệp APK: `x`",
+   "tep": [
+    {
+     "co": 21505538,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.41/GhiDau-1.0.41.aab",
+     "ten": "GhiDau-1.0.41.aab"
+    },
+    {
+     "co": 21687394,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.41/GhiDau-1.0.41.apk",
+     "ten": "GhiDau-1.0.41.apk"
+    }
+   ],
+   "the": "v1.0.41"
+  }
+ ],
+ "lien-mach": [],
+ "nhe-tenh": [
+  {
+   "ngay": "2026-12-23T01:08:13Z",
+   "noi_dung": "Có 13 ngôn ngữ. Câu chữ gọn hơn.\n\nSHA-256 `NheTenhPC.zip`: `ca`",
+   "tep": [
+    {
+     "co": 98235,
+     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.2.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.2.0"
+  },
+  {
+   "ngay": "2026-12-23T01:08:10Z",
+   "noi_dung": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn.\n\nSHA-256 `x`",
+   "tep": [
+    {
+     "co": 1282361,
+     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.4.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.0"
+  }
+ ],
+ "trongveo": []
+}
