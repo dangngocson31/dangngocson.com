@@ -129,6 +129,23 @@
  ],
  "ghi-dau": [
   {
+   "ngay": "2026-12-25T05:24:34Z",
+   "noi_dung": "## Có gì mới\n- Trang chủ mới: mở app là thấy mọi chức năng để chọn, chia theo nhóm, có ô tìm kiếm (gõ không dấu cũng được).\n- Camera chỉ bật khi chọn chụp hoặc quét. Muốn vào thẳng camera như trước: Cài đặt > Mở thẳng camera khi vào ứng dụng.\n- Chọn mẫu Công việc, Chấm công, Trước / Sau, Một dòng ngay từ trang chủ. Xem nhanh ảnh gần đây.\n- Màn hình chụp gọn hơn, có nút Trang chủ.\n- Sửa lỗi chữ trôi đè lên thanh trạng thái khi cuộn, và nhãn nút dính vào nhau.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `d093264c5850748d8ec4465ae76baf19c38d309ddbd4a446b87dfb22b495bd51`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21511833,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.43/GhiDau-1.0.43.aab",
+     "ten": "GhiDau-1.0.43.aab"
+    },
+    {
+     "co": 21691556,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.43/GhiDau-1.0.43.apk",
+     "ten": "GhiDau-1.0.43.apk"
+    }
+   ],
+   "the": "v1.0.43"
+  },
+  {
    "ngay": "2026-12-23T22:47:31Z",
    "noi_dung": "## Có gì mới\n- Quay video có dấu: giờ chạy từng giây, vị trí cập nhật khi di chuyển, lưu MP4 vào thư viện.\n- Sửa lỗi quét tài liệu làm ảnh cháy sáng, nổi hạt khi trong khung không có giấy.\n- Sửa lỗi app có thể văng khi đóng màn hình quét ngay sau khi chụp.\n- Quét không còn cắt nhầm trang có bảng kẻ.\n- Mã xác thực cho ảnh và báo cáo PDF: kiểm tra được tệp có bị sửa sau khi lưu không, trong Quét & PDF.\n- Ngày giờ, tọa độ, địa chỉ do app tự ghi, không sửa được. Chỉnh đồng hồ điện thoại không làm đổi giờ trên ảnh.\n- Múi giờ theo nơi chụp, đúng cả ở vùng biên. Ảnh ghi kèm GMT.\n- Nhận ra vị trí giả lập. Chưa có giờ chuẩn hoặc vị trí thì ảnh ghi rõ.\n- Đổi Vào ca / Ra ca, Trước / Sau ngay trên khung ngắm.\n- Chọn nhiều ảnh trong Album để chia sẻ hoặc xóa một lượt.\n- Quét tài liệu bằng camera sau, một trang hoặc hàng loạt. Xoay và xuất PDF nhanh hơn.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `c89407d50e6173754855dfeed7f755de36c01d0fd90a9f3d59e557fb2fa24b2f`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
    "tep": [
