@@ -2,7 +2,7 @@
  "bevuihoc": [
   {
    "ngay": "2026-12-17T03:48:16Z",
-   "noi_dung": "## Có gì mới\n<!--moi-->\n- Toán lớp 3 có thêm chủ đề Đếm hình: tam giác, hình chữ nhật, hình vuông, hình vẽ mới mỗi lần.\n- Thông báo ngắn không còn bị tràn màn hình điện thoại; mở ứng dụng nhanh hơn.\n<!--/moi-->\n\nBản APK cho Android.",
+   "noi_dung": "## Có gì mới\n<!--moi-->\n- Toán lớp 3 có thêm chủ đề Đếm hình: tam giác, hình chữ nhật, hình vuông, hình vẽ mới mỗi lần.\n- Khi gặp lỗi, ứng dụng mời con về trang chủ và giữ nguyên tiến độ; bố mẹ xem và gửi nhật ký lỗi trong Góc phụ huynh.\n- Thông báo ngắn không còn bị tràn màn hình điện thoại; mở ứng dụng nhanh hơn.\n<!--/moi-->\n\nBản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này. Cài đè lên bản cũ, tiến độ của con được giữ nguyên.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\n\n**Kiểm tra tệp chính chủ**\n- SHA-256 của tệp .apk: `dea017985399f3e1b27a58bf663045b6107c6109928f965a7a445e25be3eff1f`\n- SHA-256 chứng chỉ ký: `823ec837b8ff94b9f40b1756bf23de947ae19d5b1daecd11805f10cffd1152e2`\n\nHướng dẫn cài đặt và cài giọng đọc: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
    "tep": [
     {
      "co": 3789873,
@@ -16,12 +16,121 @@
     }
    ],
    "the": "v1.0.13"
+  },
+  {
+   "ngay": "2026-12-15T02:32:00Z",
+   "noi_dung": "## Có gì mới\n<!--moi-->\n- Sửa lỗi tiến độ Toán và Tiếng Việt bị mất sau khi đóng rồi mở lại ứng dụng.\n<!--/moi-->\n\nBản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này. Cài đè lên bản cũ, tiến độ của con được giữ nguyên.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\n\n**Kiểm tra tệp chính chủ**\n- SHA-256 của tệp .apk: `63d8cdf14223c8d69d3677e7444657f21734ba935eef602c92e9d60bbf61f531`\n- SHA-256 chứng chỉ ký: `823ec837b8ff94b9f40b1756bf23de947ae19d5b1daecd11805f10cffd1152e2`\n\nHướng dẫn cài đặt và cài giọng đọc: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3787089,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.12/CuHocGioi-1.0.12.aab",
+     "ten": "CuHocGioi-1.0.12.aab"
+    },
+    {
+     "co": 3960202,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.12/CuHocGioi-1.0.12.apk",
+     "ten": "CuHocGioi-1.0.12.apk"
+    }
+   ],
+   "the": "v1.0.12"
+  },
+  {
+   "ngay": "2026-12-10T01:28:30Z",
+   "noi_dung": "## Có gì mới\n<!--moi-->\n- Ứng dụng tự báo khi có bản mới và cho biết bản mới có gì thay đổi.\n- Bố mẹ bật hoặc tắt việc tự kiểm tra bản mới trong Góc phụ huynh.\n- Tăng cường bảo mật: chặn tải mã lạ, kiểm tra kỹ file sao lưu khi nhập.\n<!--/moi-->\n\nBản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này. Cài đè lên bản cũ, tiến độ của con được giữ nguyên.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\n\n**Kiểm tra tệp chính chủ**\n- SHA-256 của tệp .apk: `64c6f65a06c292198545e4a7e2627d6373be388e49b57e4a015aedc57774c2db`\n- SHA-256 chứng chỉ ký: `certificate SHA-256 digest`\n\nHướng dẫn cài đặt và cài giọng đọc: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3786462,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.10/CuHocGioi-1.0.10.aab",
+     "ten": "CuHocGioi-1.0.10.aab"
+    },
+    {
+     "co": 3960202,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.10/CuHocGioi-1.0.10.apk",
+     "ten": "CuHocGioi-1.0.10.apk"
+    }
+   ],
+   "the": "v1.0.10"
+  },
+  {
+   "ngay": "2026-12-09T10:53:36Z",
+   "noi_dung": "Bản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\nỨng dụng chạy offline, không thu thập dữ liệu.\nHướng dẫn cài đặt và cài giọng đọc tiếng Việt, tiếng Anh: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3794941,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.9/CuHocGioi-1.0.9.aab",
+     "ten": "CuHocGioi-1.0.9.aab"
+    },
+    {
+     "co": 3968323,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.9/CuHocGioi-1.0.9.apk",
+     "ten": "CuHocGioi-1.0.9.apk"
+    }
+   ],
+   "the": "v1.0.9"
+  },
+  {
+   "ngay": "2026-12-09T09:02:46Z",
+   "noi_dung": "Bản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\nỨng dụng chạy offline, không thu thập dữ liệu.\nHướng dẫn cài đặt và cài giọng đọc tiếng Việt, tiếng Anh: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3789645,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.8/BeVuiHoc-1.0.8.aab",
+     "ten": "BeVuiHoc-1.0.8.aab"
+    },
+    {
+     "co": 3964227,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.8/BeVuiHoc-1.0.8.apk",
+     "ten": "BeVuiHoc-1.0.8.apk"
+    }
+   ],
+   "the": "v1.0.8"
+  },
+  {
+   "ngay": "2026-12-09T08:23:58Z",
+   "noi_dung": "Bản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\nỨng dụng chạy offline, không thu thập dữ liệu.\nHướng dẫn cài đặt và cài giọng đọc tiếng Việt, tiếng Anh: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3695085,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.7/BeVuiHoc-1.0.7.aab",
+     "ten": "BeVuiHoc-1.0.7.aab"
+    },
+    {
+     "co": 3869526,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.7/BeVuiHoc-1.0.7.apk",
+     "ten": "BeVuiHoc-1.0.7.apk"
+    }
+   ],
+   "the": "v1.0.7"
+  },
+  {
+   "ngay": "2026-12-09T08:09:09Z",
+   "noi_dung": "Bản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này.\nỨng dụng chạy offline, không thu thập dữ liệu.\nHướng dẫn cài đặt và cài giọng đọc tiếng Việt, tiếng Anh: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3869526,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.6/BeVuiHoc-1.0.6.apk",
+     "ten": "BeVuiHoc-1.0.6.apk"
+    }
+   ],
+   "the": "v1.0.6"
+  },
+  {
+   "ngay": "2026-12-09T07:54:10Z",
+   "noi_dung": "Bản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này.\nỨng dụng chạy offline, không thu thập dữ liệu.\n",
+   "tep": [
+    {
+     "co": 3865430,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.5/BeVuiHoc-1.0.5.apk",
+     "ten": "BeVuiHoc-1.0.5.apk"
+    }
+   ],
+   "the": "v1.0.5"
   }
  ],
  "ghi-dau": [
   {
    "ngay": "2026-12-23T22:47:31Z",
-   "noi_dung": "## Có gì mới\n- Quay video có dấu: giờ chạy từng giây, vị trí cập nhật khi di chuyển, lưu MP4 vào thư viện.\n- Sửa lỗi quét tài liệu làm ảnh cháy sáng, nổi hạt khi trong khung không có giấy.\n- Sửa lỗi app có thể văng khi đóng màn hình quét ngay sau khi chụp.\n- Quét không còn cắt nhầm trang có bảng kẻ.\n- Mã xác thực cho ảnh và báo cáo PDF: kiểm tra được tệp có bị sửa sau khi lưu không, trong Quét & PDF.\n\nTải tệp `.apk`, mở trên điện thoại.\n\n- SHA-256 tệp APK: `x`",
+   "noi_dung": "## Có gì mới\n- Quay video có dấu: giờ chạy từng giây, vị trí cập nhật khi di chuyển, lưu MP4 vào thư viện.\n- Sửa lỗi quét tài liệu làm ảnh cháy sáng, nổi hạt khi trong khung không có giấy.\n- Sửa lỗi app có thể văng khi đóng màn hình quét ngay sau khi chụp.\n- Quét không còn cắt nhầm trang có bảng kẻ.\n- Mã xác thực cho ảnh và báo cáo PDF: kiểm tra được tệp có bị sửa sau khi lưu không, trong Quét & PDF.\n- Ngày giờ, tọa độ, địa chỉ do app tự ghi, không sửa được. Chỉnh đồng hồ điện thoại không làm đổi giờ trên ảnh.\n- Múi giờ theo nơi chụp, đúng cả ở vùng biên. Ảnh ghi kèm GMT.\n- Nhận ra vị trí giả lập. Chưa có giờ chuẩn hoặc vị trí thì ảnh ghi rõ.\n- Đổi Vào ca / Ra ca, Trước / Sau ngay trên khung ngắm.\n- Chọn nhiều ảnh trong Album để chia sẻ hoặc xóa một lượt.\n- Quét tài liệu bằng camera sau, một trang hoặc hàng loạt. Xoay và xuất PDF nhanh hơn.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `c89407d50e6173754855dfeed7f755de36c01d0fd90a9f3d59e557fb2fa24b2f`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
    "tep": [
     {
      "co": 21505538,
@@ -35,13 +144,81 @@
     }
    ],
    "the": "v1.0.41"
+  },
+  {
+   "ngay": "2026-12-23T09:41:16Z",
+   "noi_dung": "## Có gì mới\n- Quét tài liệu luôn mở camera sau, có viền tự nhận mép giấy khi ngắm.\n- Quét một trang rồi lưu ngay, hoặc quét hàng loạt thành một tệp PDF.\n- Xoay trang, mở và xuất PDF nhanh hơn nhiều; xoay không làm giảm chất lượng ảnh.\n- Lưu trang quét thành ảnh: mỗi trang một ảnh trong thư viện, không còn gói thành tệp zip.\n- Album nhẹ hơn khi có nhiều ảnh. Bảng xuất tệp và xem trang gọn hơn.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `4b5242acc6fa3849407354747799575d7ff0b848e03c7585ebbda76df92ebadf`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21409078,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.28/GhiDau-1.0.28.aab",
+     "ten": "GhiDau-1.0.28.aab"
+    },
+    {
+     "co": 21588809,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.28/GhiDau-1.0.28.apk",
+     "ten": "GhiDau-1.0.28.apk"
+    }
+   ],
+   "the": "v1.0.28"
+  },
+  {
+   "ngay": "2026-12-23T07:51:33Z",
+   "noi_dung": "## Có gì mới\n- Chụp liên tiếp: ảnh bay về Album, máy sẵn sàng chụp tấm sau.\n- Có thể chọn hỏi trước khi lưu, tự lưu vào thư viện hoặc chỉ giữ trong Album.\n- Nút Quét & PDF nằm ngay cạnh nút chụp, mỗi công cụ có dòng giải thích.\n- Thêm hướng dẫn sử dụng trong ứng dụng, bấm dấu ? ở góc trên.\n- Logo và tên ứng dụng mới ở góc trái.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `c540916bb74319ac7c1e8941c2ec7f748dc7e359c4718cbbb3dc6db132492e82`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21401092,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.25/GhiDau-1.0.25.aab",
+     "ten": "GhiDau-1.0.25.aab"
+    },
+    {
+     "co": 21582675,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.25/GhiDau-1.0.25.apk",
+     "ten": "GhiDau-1.0.25.apk"
+    }
+   ],
+   "the": "v1.0.25"
+  },
+  {
+   "ngay": "2026-12-23T06:48:30Z",
+   "noi_dung": "## Có gì mới\n- Khung ngắm tràn hết chiều ngang màn hình, không còn dải đen trên dưới.\n- Các nút trên khung ngắm được căn lại cho thẳng hàng.\n- Bỏ cụm \"Đường chưa đặt tên\" khỏi địa chỉ tự điền.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `e6ce24c35c1f8a689bef4bb2f4a940730431eb6f49cd5133a3f8c946832ff847`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21389525,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.23/GhiDau-1.0.23.aab",
+     "ten": "GhiDau-1.0.23.aab"
+    },
+    {
+     "co": 21574483,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.23/GhiDau-1.0.23.apk",
+     "ten": "GhiDau-1.0.23.apk"
+    }
+   ],
+   "the": "v1.0.23"
+  },
+  {
+   "ngay": "2026-12-23T04:52:22Z",
+   "noi_dung": "## Có gì mới\n- Bản đầu tiên: camera đóng dấu thời gian, vị trí; báo cáo PDF; bộ công cụ quét và xử lý PDF; 8 ngôn ngữ.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `dedbbb03f82bfafddef54a7da66893d2d33dc337608fbc80c9cbffd5493e49d9`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21389198,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.21/GhiDau-1.0.21.aab",
+     "ten": "GhiDau-1.0.21.aab"
+    },
+    {
+     "co": 21570387,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.21/GhiDau-1.0.21.apk",
+     "ten": "GhiDau-1.0.21.apk"
+    }
+   ],
+   "the": "v1.0.21"
   }
  ],
  "lien-mach": [],
  "nhe-tenh": [
   {
    "ngay": "2026-12-23T01:08:13Z",
-   "noi_dung": "Có 13 ngôn ngữ. Câu chữ gọn hơn.\n\nSHA-256 `NheTenhPC.zip`: `ca`",
+   "noi_dung": "Có 13 ngôn ngữ. Câu chữ gọn hơn.\n\nSHA-256 `NheTenhPC.zip`: `ca83ba14380df93be3170c4e2b86fbdde5e3b3a2fae8083e95ae136389c0a1ae`",
    "tep": [
     {
      "co": 98235,
@@ -52,8 +229,20 @@
    "the": "pc-v1.2.0"
   },
   {
+   "ngay": "2026-12-22T10:28:12Z",
+   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenhPC.zip`: `abc35c8a3894c4ee561e35f080dc65ab4fb9ccfd2e6e6932059670dcec4b224f`",
+   "tep": [
+    {
+     "co": 65784,
+     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.1.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.1.0"
+  },
+  {
    "ngay": "2026-12-23T01:08:10Z",
-   "noi_dung": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn.\n\nSHA-256 `x`",
+   "noi_dung": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn.\n\nSHA-256 `NheTenh.apk`: `9691b8d63b7edd20e7fe3e845420db5ac99ba62b74f873b3807de6159cec363d`",
    "tep": [
     {
      "co": 1282361,
@@ -62,6 +251,18 @@
     }
    ],
    "the": "mobile-v0.4.0"
+  },
+  {
+   "ngay": "2026-12-22T10:28:10Z",
+   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenh.apk`: `c162b81ba6405553bcc1fb896a501b2c20373a38ad1df989cf928fac7928cb50`",
+   "tep": [
+    {
+     "co": 1233677,
+     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.3.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.3.0"
   }
  ],
  "trongveo": []
