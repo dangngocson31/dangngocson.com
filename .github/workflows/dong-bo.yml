@@ -1,6 +1,6 @@
 name: Đồng bộ ứng dụng
 on:
-  schedule: [{ cron: '23 * * * *' }]
+  schedule: [{ cron: '7,22,37,52 * * * *' }]
   workflow_dispatch:
   push: { branches: [main], paths: ['nguon/**', 'ung-dung/trang.*', '.github/workflows/dong-bo.yml'] }
 permissions: { contents: write, pages: write, actions: write }

@@ -5,7 +5,7 @@
  "kho": "ghi-dau",
  "ten": "Ghi Dấu",
  "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
- "mo_ta": "Ghép ảnh thành báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.",
+ "mo_ta": "Mọi việc trên một trang chủ: chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.",
  "may": "Android 7 trở lên, 8 ngôn ngữ",
  "gioi_thieu": "Máy ảnh in sẵn giờ, ngày và địa điểm lên ảnh, kèm bộ quét giấy tờ và xử lý PDF. Mọi việc làm ngay trên điện thoại, không cần tài khoản.",
  "hop_voi": [
@@ -14,6 +14,14 @@
   "Bất kỳ ai cần quét, ký, ghép giấy tờ trên điện thoại"
  ],
  "chuc_nang": [
+  {
+   "ten": "Một trang chủ cho mọi việc",
+   "muc": [
+    "Mở ứng dụng là thấy toàn bộ chức năng, chia theo nhóm",
+    "Ô tìm kiếm, gõ không dấu cũng được",
+    "Camera chỉ bật khi bạn chọn chụp hoặc quét"
+   ]
+  },
   {
    "ten": "Ảnh và video có dấu",
    "muc": [
@@ -24,7 +32,7 @@
    ]
   },
   {
-   "ten": "Báo cáo",
+   "ten": "Báo cáo và kiểm chứng",
    "muc": [
     "Chọn nhiều ảnh, thêm chú thích, xuất một tệp PDF khổ A4",
     "Mã xác thực giúp người nhận kiểm tra tệp có bị sửa sau khi lưu không"
@@ -44,15 +52,16 @@
    "ten": "Chụp ảnh có dấu",
    "buoc": [
     "Mở Ghi Dấu, cho phép dùng máy ảnh và vị trí.",
-    "Vuốt hàng nút dưới khung ngắm để chọn mẫu dấu.",
+    "Ở trang chủ, bấm Chụp ảnh hoặc chọn một mẫu dấu.",
     "Bấm Sửa dấu nếu muốn thêm tên việc, ghi chú hoặc logo.",
-    "Bấm nút đỏ. Ảnh tự vào Album, chụp tiếp được ngay."
+    "Bấm nút đỏ. Ảnh tự vào Album, chụp tiếp được ngay.",
+    "Chụp thường xuyên thì vào Cài đặt, bật Mở thẳng camera khi vào ứng dụng."
    ]
   },
   {
    "ten": "Làm báo cáo PDF",
    "buoc": [
-    "Mở Album, bấm Báo cáo PDF.",
+    "Ở trang chủ, bấm Báo cáo PDF.",
     "Chạm vào ảnh theo thứ tự muốn xếp.",
     "Thêm tên báo cáo và chú thích, rồi lưu hoặc chia sẻ."
    ]
@@ -60,7 +69,7 @@
   {
    "ten": "Quét giấy tờ",
    "buoc": [
-    "Bấm Quét & PDF, chọn Quét tài liệu.",
+    "Ở trang chủ, chọn Quét tài liệu.",
     "Chọn Hàng loạt nếu có nhiều trang, chụp lần lượt rồi bấm Xong."
    ]
   }
@@ -81,6 +90,10 @@
  "logo": "anh/ghi-dau.webp",
  "ghi_chu_anh": "Cảnh phố và tên người trong ảnh là minh họa.",
  "anh": [
+  {
+   "tep": "anh/ghi-dau/trangchu.webp",
+   "ta": "Trang chủ có đủ chức năng và ô tìm kiếm"
+  },
   {
    "tep": "anh/ghi-dau/chup.webp",
    "ta": "Màn hình chụp, giờ và địa điểm in ở góc dưới"

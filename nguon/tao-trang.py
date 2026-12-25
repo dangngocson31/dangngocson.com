@@ -83,7 +83,7 @@ def ban_tai(a, ph):
         for r in sorted(ph.get(a.get('kho'), []), key=lambda r: r['ngay'], reverse=True):
             if not re.search(t.get('the', ''), r['the']): continue
             f = next((x for x in r['tep'] if re.search(t['tep'], x['ten'], re.I) and x['link'].startswith(f'https://github.com/{CHU}/')), None)
-            if f: kq.append(dict(may=t['may'], so=so(r['the']), ngay=ngay(r['ngay']), nang=nang(f['co']), link=f['link'], moi=co_gi_moi(r['noi_dung']))); break
+            if f: kq.append(dict(luc=r['ngay'], may=t['may'], so=so(r['the']), ngay=ngay(r['ngay']), nang=nang(f['co']), link=f['link'], moi=co_gi_moi(r['noi_dung']))); break
     return kq
 
 # ---------- dựng trang ----------
@@ -119,9 +119,10 @@ CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hi
 </html>
 '''
 def nut_tai(a, b, them=''):
-    n = ''.join(f'<a class="chinh" href="{e(x["link"])}">Tải cho {e(x["may"])}</a>' for x in b)
+    n = ''.join(f'<a class="chinh" data-may="{e(x["may"])}" data-luc="{x["luc"]}" href="{e(x["link"])}">Tải cho {e(x["may"])}</a>' for x in b)
     if a.get('mo_web'): n += f'<a class="{"chinh" if not b else "phu"}" href="{e(a["mo_web"]["link"])}">{e(a["mo_web"]["nhan"])}</a>'
-    return f'<div class="nut">{n or "<span class=cho>Đang thử nghiệm</span>"}{them}</div>'
+    d = json.dumps([[t['may'], t.get('the', ''), t['tep']] for t in a.get('tai') or MAC_DINH], ensure_ascii=False)
+    return f'<div class="nut" data-kho="{e(a.get("kho", ""))}" data-tai="{e(d)}">{n or "<span class=cho>Đang thử nghiệm</span>"}{them}</div>'
 def ds(l, the='ul'): return f'<{the}>' + ''.join(f'<li>{e(x)}</li>' for x in l) + f'</{the}>'
 def o(l, k): return f'<div class="cot c{len(l)}">' + ''.join(f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x[k], "ul" if k == "muc" else "ol")}</div>' for x in l) + '</div>'
 def muc(t, n, them=''): return f'<section class="muc le"><div class="bo"><h2>{t}</h2>{n}{them}</div></section>\n'
@@ -135,7 +136,7 @@ def chi_tiet(a, b, tat_ca, v):
     logo = f'<img src="{g}{e(a["logo"])}" alt="">' if a.get('logo') else ''
     h += f'''<main><section class="mat le"><div class="bo"><a class="lui" href="{g}#{a['id']}">‹ Về phố</a><div class="hai"><div class="tom">
 <div class="ten">{logo}<h1>{e(a['ten'])}</h1></div><p class="viec">{e(a['viec'])}</p><p>{e(a.get('gioi_thieu') or a['mo_ta'])}</p>{nut_tai(a, b)}
-<p class="ban">{e(a['may'])}{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</p></div>{qr}</div></div></section>
+<p class="ban">{e(a['may'])}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p></div>{qr}</div></div></section>
 '''
     if a.get('anh'):
         kt = [(x, kich('ung-dung/' + x['tep'])) for x in a['anh']]; ngang = sum(w > c for _, (w, c) in kt) * 2 > len(kt)
@@ -149,7 +150,7 @@ def chi_tiet(a, b, tat_ca, v):
     k = [f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x.get("muc") or x["buoc"], "ul" if "muc" in x else "ol")}</div>' for x in hop + cai + ([dict(ten='Cần biết', muc=lu)] if lu else [])]
     if k: h += muc('Trước khi tải' if b else 'Nên biết trước', f'<div class="cot c{len(k)}">' + ''.join(k) + '</div>')
     m = [dict(ten=f'{x["may"]} {x["so"]} · {x["ngay"]}', muc=x['moi']) for x in b if x['moi']]
-    if m: h += muc('Có gì mới', o(m, 'muc'))
+    if m: h += muc('Có gì mới', '<div class="moi">' + o(m, 'muc') + '</div>')
     h += muc('Ghé nhà khác', '<div class="khac">' + ''.join(f'<a href="{g}{x["id"]}/">' + (f'<img src="{g}{e(x["logo"])}" alt="">' if x.get('logo') else '') + f'{e(x["ten"])}</a>' for x in tat_ca if x is not a) + '</div>')
     return h + '</main>\n' + CUOI.format(g=g, v=v, chu=CHU)
 
@@ -178,7 +179,7 @@ def trang_chu(A, B, v):
     for i, a in enumerate(A):
         b = B[a['id']]; n, c = MAU[i % 5]; bn = ' · '.join(f'{x["may"]} {x["so"]}' for x in b)
         the += f'''<article class="uv" id="{a['id']}"><h3 style="background:{n};color:{c}">{e(a['ten'])}{f'<img src="{e(a["logo"])}" alt="" width="48" height="48">' if a.get('logo') else ''}</h3>
-<div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</p>{nut_tai(a, b, f'<a class="phu" href="{a["id"]}/" aria-label="Xem thêm về {e(a["ten"])}">Xem thêm</a>')}</div></article>
+<div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}<span class="bm">{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</span></p>{nut_tai(a, b, f'<a class="phu" href="{a["id"]}/" aria-label="Xem thêm về {e(a["ten"])}">Xem thêm</a>')}</div></article>
 '''
     mp = [a['ten'] for a in A if B[a['id']] and a.get('mien_phi')]
     lop = 'the' + {1: ' du1', 2: ' du2'}.get(len(A) % 3, '') + (' le2' if len(A) % 2 else '')

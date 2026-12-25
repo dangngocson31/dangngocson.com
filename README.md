@@ -5,7 +5,9 @@ Trang tĩnh trên GitHub Pages. Trang ứng dụng: https://dangngocson.com/ung-
 **Không sửa tay** `ung-dung/index.html` và `ung-dung/<ứng dụng>/index.html`: hai loại tệp này do `nguon/tao-trang.py` dựng ra.
 
 ## Trang tự cập nhật thế nào
-Workflow **Đồng bộ ứng dụng** chạy mỗi giờ, hoặc bấm Actions > Đồng bộ ứng dụng > Run workflow để chạy ngay.
+Workflow **Đồng bộ ứng dụng** được hẹn 15 phút một lần (GitHub có thể chạy trễ), hoặc bấm Actions > Đồng bộ ứng dụng > Run workflow để chạy ngay.
+
+Ngoài ra `trang.js` hỏi thẳng GitHub mỗi khi có người mở trang, nên nút tải, số phiên bản và "Có gì mới" đúng ngay cả khi lịch chưa chạy.
 
 | Khi | Trang tự đổi |
 |---|---|
