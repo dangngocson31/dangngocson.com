@@ -3,7 +3,7 @@
   python3 nguon/tao-trang.py              lấy dữ liệu mới rồi dựng
   python3 nguon/tao-trang.py --tai-cho    dựng từ dữ liệu đã lưu, không cần mạng
 Nội dung lấy theo thứ tự: tệp gioi-thieu.json trong kho ứng dụng, không có thì dùng tệp trong nguon/ung-dung/."""
-import datetime, glob, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import datetime, glob, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(GOC)
 CHU, WEB = 'future-edu-vn', 'https://dangngocson.com/ung-dung/'
 LUU = 'nguon/phat-hanh.json'
@@ -14,8 +14,14 @@ e = lambda s: html.escape(str(s), quote=True)
 def tai(url, toi_da=3_000_000):
     h = {'User-Agent': 'pho-ung-dung'}
     if url.startswith('https://api.github.com/') and os.environ.get('GITHUB_TOKEN'): h['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
-    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30) as r:
-        d = r.read(toi_da + 1)
+    for lan in range(4):  # GitHub thỉnh thoảng báo 5xx thoáng qua
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30) as r:
+                d = r.read(toi_da + 1)
+            break
+        except urllib.error.HTTPError as x:
+            if x.code < 500 or lan == 3: raise
+        time.sleep(5 * 3 ** lan)
     if len(d) > toi_da: raise ValueError('tệp quá lớn: ' + url)
     return d
 def tai_hoac_khong(url, **k):
