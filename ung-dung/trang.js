@@ -38,7 +38,7 @@
         if (m) kq.push(m); }
       for (i = kq.length - 1; i >= 0; i--) { cu = null; a = nut.querySelectorAll('a[data-may]'); for (n = 0; n < a.length; n++) if (a[n].getAttribute('data-may') === kq[i].may) cu = a[n];
         if (cu && luc(cu.getAttribute('data-luc')) >= luc(kq[i].luc)) continue; doi = 1;
-        if (!cu) { cu = document.createElement('a'); cu.className = 'chinh'; cu.setAttribute('data-may', kq[i].may); cu.appendChild(document.createTextNode('Tải cho ' + kq[i].may)); nut.insertBefore(cu, nut.firstChild); }
+        if (!cu) { cu = document.createElement('a'); cu.className = 'chinh'; cu.setAttribute('data-may', kq[i].may); cu.appendChild(document.createTextNode((nut.getAttribute('data-chu') || 'Tải cho ') + kq[i].may)); nut.insertBefore(cu, nut.firstChild); }
         cu.href = kq[i].link; cu.setAttribute('data-luc', kq[i].luc);
         a = document.querySelectorAll('.moi .o'); for (n = 0; n < a.length; n++) { r1 = a[n].querySelector('h3'); if (r1.textContent.indexOf(kq[i].may + ' ') !== 0 || !kq[i].moi.length) continue; r1.textContent = kq[i].may + ' ' + kq[i].so + ' · ' + ngay(kq[i].luc); r1 = a[n].querySelector('ul'); r1.innerHTML = ''; for (m = 0; m < kq[i].moi.length; m++) { cu = document.createElement('li'); cu.textContent = kq[i].moi[m]; r1.appendChild(cu); } }
       }
@@ -50,11 +50,28 @@
     });
   }
   var nut = document.querySelectorAll('.nut[data-kho]'), ii; for (ii = 0; ii < nut.length; ii++) if (nut[ii].getAttribute('data-kho')) sua(nut[ii]);
+
+  /* Ảnh màn hình: nút lật thay cho vuốt */
+  var anh = document.querySelector('.anh'), lat = document.querySelector('.lat');
+  if (anh && lat) (function () {
+    var n = lat.querySelectorAll('button');
+    function xet() { var het = anh.scrollWidth - anh.clientWidth; lat.hidden = het < 8; n[0].disabled = anh.scrollLeft < 8; n[1].disabled = anh.scrollLeft > het - 8; }
+    function lui(k) { var x = anh.scrollLeft + k * anh.clientWidth * .8, em = !(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches); if (anh.scrollBy && em) { try { anh.scrollTo({ left: x, behavior: 'smooth' }); return; } catch (e) {} } anh.scrollLeft = x; }
+    n[0].onclick = function () { lui(-1); }; n[1].onclick = function () { lui(1); };
+    anh.addEventListener('scroll', xet); window.addEventListener('resize', xet); window.addEventListener('load', xet); xet();
+  })();
+
+  /* Mục lục: gạch chân phần đang đọc */
+  var ml = document.querySelectorAll('.muc-luc a:not(.ve)');
+  if (ml.length && window.IntersectionObserver) (function () {
+    var io = new IntersectionObserver(function (l) { var i, k; for (i = 0; i < l.length; i++) for (k = 0; k < ml.length; k++) if (ml[k].getAttribute('href') === '#' + l[i].target.id) { if (l[i].isIntersecting) ml[k].setAttribute('aria-current', 'true'); else ml[k].removeAttribute('aria-current'); } }, { rootMargin: '-25% 0px -74% 0px' }), i, m;
+    for (i = 0; i < ml.length; i++) { m = document.getElementById(ml[i].getAttribute('href').slice(1)); if (m) io.observe(m); }
+  })();
   if (!/(^| )tv( |$)/.test(r.className)) return;
 
   /* Tivi: phím mũi tên trên điều khiển nhảy tới nút gần nhất theo hướng bấm */
   function ds() {
-    var a = document.querySelectorAll('a[href],button'), k = [], i, b;
+    var a = document.querySelectorAll('a[href],button,summary'), k = [], i, b;
     for (i = 0; i < a.length; i++) { b = a[i].getBoundingClientRect(); if (b.width && b.height) k.push([a[i], b]); }
     return k;
   }
