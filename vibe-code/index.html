@@ -25,18 +25,18 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 @font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(/ung-dung/font/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
 @font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(/ung-dung/font/be-vietnam-pro-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(/ung-dung/font/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:light;--troi:#a9dfe6;--mat:#fff8e8;--chu:#1d2433;--phu:#4d5566;--vien:#1d2433;--the:#fff;--nut:#c9301c;--nutchu:#fff;--duong:#4a4f5c;--dai:#1c7f86;--v1:#f6bd3a;--v2:#1c7f86;--v3:#e8573f;--v4:#3563c4;--v5:#f3a9a0;--mo:#e9dcc0;--ok:#1d7a46;--loi:#b3261e;--vn:#da251d}
-:root[data-theme=dark]{color-scheme:dark;--troi:#101a3d;--mat:#141a30;--chu:#f4efe2;--phu:#b9c0d8;--vien:#5a668f;--the:#1f2746;--nut:#ff7a5c;--nutchu:#1a0d10;--duong:#0b0f1f;--dai:#17454f;--v1:#a9782a;--v2:#17575f;--v3:#96382f;--v4:#2a4384;--v5:#96626a;--mo:#4a4560;--ok:#5fd394;--loi:#ff8a80;--vn:#ff6b5e}
+:root{color-scheme:light;--troi:#a9dfe6;--mat:#fff8e8;--chu:#1d2433;--phu:#535b6b;--vien:#1d2433;--mo:#d9d2c0;--the:#fff;--nen2:#f6efdc;--nut:#c9301c;--nutchu:#fff;--duong:#4a4f5c;--dai:#1c7f86;--vang:#f6bd3a;--ok:#1d7a46;--loi:#b3261e;--vn:#c9251d}
+:root[data-theme=dark]{color-scheme:dark;--troi:#101a3d;--mat:#141a30;--chu:#f4efe2;--phu:#b9c0d8;--vien:#5a668f;--mo:#323b5c;--the:#1c2442;--nen2:#232c4d;--nut:#ff7a5c;--nutchu:#1a0d10;--duong:#0b0f1f;--dai:#17454f;--vang:#d9a440;--ok:#5fd394;--loi:#ff8a80;--vn:#ff6b5e}
 :root[data-theme=dark] .sang,:root:not([data-theme=dark]) .toi{display:none!important}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--mat);color:var(--chu);font:1rem/1.55 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
 a{color:inherit}
 button,input,select,textarea{font:inherit;font-size:16px;color:var(--chu)}
-button,summary{cursor:pointer}
+button,summary,select{cursor:pointer}
 :focus-visible{outline:3px solid var(--nut);outline-offset:2px}
 .hieu{font-family:Phudu,'Be Vietnam Pro',sans-serif;font-weight:800;line-height:1.15;text-transform:uppercase;margin:0}
 .bo{max-width:69rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-right)) 0 max(1rem,env(safe-area-inset-left))}
-.scroll{overflow-x:auto}
+.an{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -49,23 +49,16 @@ button,summary{cursor:pointer}
 .dau nav a:not(.hieu){text-decoration:none;font-weight:500;padding:.65rem 0}
 .dau nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 #den{font:inherit;font-weight:500;color:inherit;background:none;min-height:2.7rem;padding:.4rem 1.1rem;border:2px solid currentColor;border-radius:99px}
-.mo-dau{padding:2.2rem 0 2.6rem}
-.mo-dau h1{font-size:clamp(2.1rem,6.5vw,4rem)}
-.mo-dau p{margin:.8rem 0 0;max-width:46rem;color:var(--phu);font-size:1.05rem}
-.so{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem;margin-top:1.6rem}
-.so div{background:var(--the);border:3px solid var(--vien);padding:0 0 .7rem}
-.so i{display:block;height:.7rem;background:var(--v1);border-bottom:3px solid var(--vien);margin-bottom:.6rem}
-.so div:nth-child(2) i{background:var(--v2)}.so div:nth-child(3) i{background:var(--v4)}.so div:nth-child(4) i{background:var(--v3)}.so div:nth-child(5) i{background:var(--v5)}
-.so b{display:block;font:800 clamp(1.6rem,3.5vw,2.2rem)/1.1 Phudu,'Be Vietnam Pro',sans-serif;padding:0 .8rem}
-.so span{display:block;font-size:.85rem;color:var(--phu);padding:0 .8rem;line-height:1.35}
-.cc{margin-top:1.2rem;max-width:44rem}
-.cc summary{font-weight:700;min-height:2.75rem;display:flex;align-items:center}
-#tools>div{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;gap:.5rem;align-items:center;font-size:.9rem;margin:.3rem 0}
-#tools i{display:block;height:.8rem;background:var(--nut)}
-#tools em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums}
-@media(max-width:900px){.so{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mo-dau{padding:2.4rem 0 2.6rem;max-width:46rem}
+.mo-dau h1{font-size:clamp(2rem,6vw,3.6rem);text-wrap:balance}
+.mo-dau p{margin:.7rem 0 0;color:var(--phu);font-size:1.05rem}
+.tim{display:flex;margin-top:1.4rem;background:var(--the);border:3px solid var(--vien)}
+.tim input{flex:1;border:0;background:transparent;padding:.8rem 1rem;min-height:3.25rem;font-size:1.05rem;outline:0}
+.tim:focus-within{outline:3px solid var(--nut);outline-offset:2px}
+.tim button{border:0;background:var(--nut);color:var(--nutchu);font-weight:700;padding:0 1.2rem;min-width:3.25rem}
+.so{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:1rem;font-size:.95rem;color:var(--phu)}
+.so b{color:var(--chu);font-weight:700}
 @media(max-width:760px){.dau nav::before{content:"";flex-basis:100%;height:0}.dau nav .hieu{order:-2}#den{order:-1}.dau nav{gap:0 .9rem}.dau nav a:not(.hieu){font-size:.95rem}}
-@media(max-width:560px){.so{grid-template-columns:repeat(2,minmax(0,1fr))}.so div:last-child{grid-column:1/-1}}
 </style>
 <header class="dau"><div class="bo">
 <nav aria-label="Chính"><a class="hieu" href="/ung-dung/">Phố Ứng Dụng</a>
@@ -73,142 +66,142 @@ button,summary{cursor:pointer}
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav>
 <section class="mo-dau">
 <h1 class="hieu">Vibe code trên GitHub</h1>
-<p id="meta">Ứng dụng làm bằng AI, chia theo 13 lĩnh vực, có chấm điểm chất lượng và cảnh báo rủi ro. Đang tải dữ liệu…</p>
-<div class="so" id="kpi"></div>
-<details class="cc" id="tl"><summary>Công cụ AI được dùng nhiều nhất</summary><div id="tools"></div></details>
+<p>Ứng dụng làm bằng AI, chia theo lĩnh vực, có chấm điểm và mục riêng cho tác giả Việt Nam. Cập nhật hằng ngày.</p>
+<form class="tim" id="tim" role="search"><label for="q" class="an">Tìm dự án</label><input id="q" type="search" placeholder="Tìm theo tên, công dụng, ngôn ngữ…" autocomplete="off"><button type="submit" aria-label="Tìm">Tìm</button></form>
+<div class="so" id="tong"></div>
 </section>
 </div></header>
 
 <style>
-.loc{position:sticky;top:0;z-index:5;background:var(--mat);border-bottom:3px solid var(--vien)}
-.tb{display:flex;align-items:center;gap:.4rem}
-.tb>.arr{display:none;flex:none;width:2.75rem;height:2.75rem;border:3px solid var(--vien);background:var(--the);font-size:1.2rem;font-weight:700}
-.tabs{flex:1;display:flex;gap:.4rem;padding:.6rem 0;scroll-snap-type:x mandatory;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;scroll-snap-align:start;border:3px solid var(--vien);background:var(--the);padding:.35rem .9rem;min-height:2.75rem;font-weight:700;font-size:.95rem;white-space:nowrap}
-.tabs button[aria-pressed=true]{background:var(--chu);color:var(--mat);border-color:var(--chu)}
-.tabs button.tv{border-color:var(--vn)}
-.tabs button.tv[aria-pressed=true]{background:var(--vn);border-color:var(--vn);color:#fff}
-.tabs small{opacity:.75;margin-left:.35rem;font-weight:500}
-.fb{display:none;flex:none;min-height:2.75rem;padding:0 .9rem;border:3px solid var(--vien);background:var(--the);font-weight:700}
-.fb b[hidden]{display:none}.fb b{display:inline-block;min-width:1.25rem;padding:0 .35rem;background:var(--nut);color:var(--nutchu);font-size:.75rem;margin-left:.3rem}
-.ctl{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:.6rem;padding-bottom:.7rem}
-.ctl label{display:grid;gap:.15rem;font-size:.8rem;color:var(--phu);font-weight:500}
-.ctl input,.ctl select{width:100%;min-height:2.75rem;border:2px solid var(--vien);background:var(--the);border-radius:0;padding:.3rem .6rem}
-@media(pointer:fine) and (min-width:700px){.tb>.arr{display:block}}
-@media(max-width:760px){.fb{display:block}.ctl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ctl label:first-child{grid-column:1/-1}.ctl[hidden]{display:none}}
-@media(min-width:761px){.ctl[hidden]{display:grid}}
+.loc{padding:1.4rem 0 .4rem}
+.lv{display:flex;flex-wrap:wrap;gap:.45rem}
+.lv button{border:1.5px solid var(--mo);background:var(--the);border-radius:99px;padding:.3rem .85rem;min-height:2.5rem;font-size:.92rem;font-weight:500}
+.lv button:hover{border-color:var(--vien)}
+.lv button[aria-pressed=true]{background:var(--chu);color:var(--mat);border-color:var(--chu)}
+.lv button.vn{border-color:var(--vn);color:var(--vn);font-weight:700}
+.lv button.vn[aria-pressed=true]{background:var(--vn);color:#fff}
+.lv small{opacity:.7;margin-left:.3rem}
+.lv-s{display:none}
+.hang{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;margin-top:1.1rem;padding-top:1rem;border-top:1.5px solid var(--mo)}
+.hang h2{font-size:clamp(1.3rem,3vw,1.7rem)}
+.hang h2 small{font:500 .9rem 'Be Vietnam Pro',sans-serif;color:var(--phu);text-transform:none;margin-left:.5rem}
+.chon{display:flex;flex-wrap:wrap;gap:.5rem}
+.chon label{display:flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--phu)}
+.chon select,.lv-s select{min-height:2.5rem;border:1.5px solid var(--mo);background:var(--the);border-radius:8px;padding:.2rem .5rem;font-size:.92rem}
+@media(max-width:640px){.loc>.bo>.lv{display:none}.lv-s{display:block}.lv-s select{width:100%;min-height:2.9rem;font-size:1rem;font-weight:600}.chon{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.chon label{flex-direction:column;align-items:stretch;gap:.15rem;font-size:.78rem}.chon select{width:100%;padding:.2rem .3rem;font-size:.88rem}}
 </style>
-<div class="loc"><div class="bo">
-<div class="tb">
-<button class="arr" id="pv" aria-label="Lĩnh vực trước">‹</button>
-<div class="tabs scroll" id="tabs" role="toolbar" aria-label="Lĩnh vực"></div>
-<button class="arr" id="nx" aria-label="Lĩnh vực sau">›</button>
-<button class="fb" id="fb" aria-expanded="false" aria-controls="ctl">Lọc<b id="fn" hidden></b></button>
+<section class="loc" aria-label="Bộ lọc"><div class="bo">
+<div class="lv" id="lv" role="group" aria-label="Lĩnh vực"></div>
+<label class="lv-s"><span class="an">Lĩnh vực</span><select id="lvs"></select></label>
+<div class="vnc" id="vnc"></div>
+<div class="hang">
+<h2 class="hieu" id="ttl">Tất cả lĩnh vực</h2>
+<div class="chon">
+<label>Dấu hiệu AI<select id="fv"><option value="cao">Rõ ràng</option><option value="tb">Rõ + có thể</option><option value="all">Tất cả</option></select></label>
+<label>Xếp theo<select id="so"><option value="q">Điểm cao</option><option value="s">Nhiều sao</option><option value="p">Mới cập nhật</option><option value="c">Mới tạo</option></select></label>
+<label>Sổ tay<select id="fs"><option value="">Tất cả</option><option value="none">Chưa thử</option><option value="ok">Dùng được</option><option value="err">Lỗi</option><option value="skip">Bỏ qua</option></select></label>
 </div>
-<div class="ctl" id="ctl" hidden>
-<label>Tìm kiếm<input id="q" type="search" placeholder="Tên, mô tả, ngôn ngữ lập trình…"></label>
-<label>Dấu hiệu AI<select id="fv"><option value="cao">Rõ ràng</option><option value="tb">Rõ ràng + có thể</option><option value="all">Tất cả dự án</option></select></label>
-<label>Sắp xếp theo<select id="so"><option value="q">Điểm chất lượng</option><option value="s">Số sao</option><option value="p">Mới cập nhật</option><option value="c">Mới tạo</option></select></label>
-<label>Sổ tay chạy thử<select id="fs"><option value="">Tất cả</option><option value="none">Chưa thử</option><option value="ok">Dùng được</option><option value="err">Lỗi</option><option value="skip">Bỏ qua</option></select></label>
 </div>
-</div></div>
+</div></section>
 
 <style>
-main{padding:1.4rem 0 3rem}
-.vnp{background:var(--the);border:3px solid var(--vien);margin-bottom:1.2rem}
-.vnp h2{background:var(--vn);color:#fff;font-size:1.35rem;padding:.7rem 1rem;border-bottom:3px solid var(--vien)}
-.vnp p{margin:.8rem 1rem;font-size:.95rem;color:var(--phu)}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem 1rem}
-.chips button{min-height:2.5rem;border:2px solid var(--vien);background:transparent;padding:.2rem .75rem;font-size:.9rem;font-weight:500}
-.chips button[aria-pressed=true]{background:var(--vn);border-color:var(--vn);color:#fff}
-.chips small{opacity:.75;margin-left:.25rem}
-@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips button{flex:none;white-space:nowrap}}
-.sum{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem;align-items:baseline;margin-bottom:1rem}
-.sum h2{font-size:clamp(1.4rem,3.5vw,2rem)}
-.sum span{color:var(--phu);font-size:.9rem}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.2rem}
-.c{background:var(--the);border:3px solid var(--vien);display:flex;flex-direction:column}
-.c header{display:flex;justify-content:space-between;gap:.6rem;align-items:center;padding:.55rem .9rem;border-bottom:3px solid var(--vien);background:var(--mo)}
-.c header.cao{background:var(--v1)}.c header.tb{background:var(--v5)}
-:root[data-theme=dark] .c header.cao,:root[data-theme=dark] .c header.tb{color:#fff}
-.c header span{font-size:.8rem;font-weight:700;white-space:nowrap}
-.c header b{font:800 1.15rem/1 Phudu,'Be Vietnam Pro',sans-serif}
-.c .nd{padding:.8rem .9rem .9rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
-.c h3{margin:0;font-size:1.05rem;line-height:1.3;overflow-wrap:anywhere}
+.vnc{margin-top:.9rem}
+.vnc:empty{display:none}
+.vnc p{margin:0 0 .6rem;font-size:.92rem;color:var(--phu);max-width:60rem}
+.vnc .lv button{min-height:2.2rem;font-size:.85rem;padding:.2rem .7rem}
+.vnc .lv button[aria-pressed=true]{background:var(--vn);border-color:var(--vn);color:#fff}
+@media(max-width:640px){.vnc .lv{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem}.vnc .lv button{flex:none;white-space:nowrap}}
+main{padding:.6rem 0 3rem}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:1rem;align-items:start}
+.c{background:var(--the);border:2px solid var(--vien);border-radius:10px;padding:1rem 1.1rem .3rem;display:flex;flex-direction:column;gap:.5rem}
+.c .tren{display:flex;align-items:flex-start;gap:.8rem}
+.c h3{margin:0;font-size:1.08rem;line-height:1.3;overflow-wrap:anywhere;flex:1}
 .c h3 a{text-decoration:none}.c h3 a:hover{text-decoration:underline}
-.c h3 small{display:block;font-weight:400;font-size:.8rem;color:var(--phu)}
-.c p{margin:0;font-size:.95rem}
-.c .og{font-size:.8rem;color:var(--phu)}
-.c .og summary{min-height:2rem;display:inline-flex;align-items:center}
-.row{display:flex;flex-wrap:wrap;gap:.35rem;font-size:.8rem}
-.meta{color:var(--phu);gap:.2rem .8rem}
-.tag{border:1.5px solid var(--vien);padding:0 .4rem}
-.vn{background:var(--vn);color:#fff;border-color:var(--vn)}
-.vn2{border-color:var(--vn);color:var(--vn)}
-.risk{color:var(--loi);border-color:currentColor}
-.diem{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem;align-items:center;font-size:.8rem}
-.diem i{display:block;height:.6rem;border:1.5px solid var(--vien);background:var(--mat)}
-.diem i b{display:block;height:100%;background:var(--nut)}
-.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem;margin-top:auto}
-.st button{min-height:2.75rem;border:2px solid var(--vien);background:transparent;font-size:.8rem;font-weight:700;padding:.1rem;line-height:1.2}
+.c h3 small{display:block;font-weight:400;font-size:.82rem;color:var(--phu);margin-top:.1rem}
+.diem{flex:none;display:grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:50%;border:2px solid var(--vien);font:800 1.05rem/1 Phudu,'Be Vietnam Pro',sans-serif;background:var(--nen2)}
+.diem.hi{background:var(--vang);color:#1d2433}
+.c>p{margin:0;font-size:.95rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;flex-wrap:wrap;gap:.15rem .9rem;font-size:.83rem;color:var(--phu)}
+.meta .ai{color:var(--chu);font-weight:600}
+.meta .vnt{color:var(--vn);font-weight:700}
+.meta .da{font-weight:700}.meta .da.ok{color:var(--ok)}.meta .da.err{color:var(--loi)}
+.c details{border-top:1.5px solid var(--mo);margin-top:auto}
+.c summary{list-style:none;display:flex;align-items:center;gap:.6rem;min-height:2.75rem;font-size:.88rem;font-weight:600}
+.c summary::-webkit-details-marker{display:none}
+.c summary span{color:var(--phu);font-weight:500;margin-right:auto}
+.c summary::after{content:"+";font-size:1.25rem;font-weight:400}
+.c details[open] summary::after{content:"–"}
+.ct{display:grid;gap:.7rem;padding:.2rem 0 .8rem;font-size:.88rem}
+.ct dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem .8rem;margin:0}
+.ct dt{color:var(--phu)}.ct dd{margin:0;overflow-wrap:anywhere}
+.ct .goc{color:var(--phu);font-style:italic}
+.ct .rui{color:var(--loi)}
+.ct a.mo{font-weight:600}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem}
+.st button{min-height:2.75rem;border:1.5px solid var(--mo);background:transparent;border-radius:8px;font-size:.8rem;font-weight:600;padding:.1rem;line-height:1.2}
 .st button[aria-pressed=true]{background:var(--chu);color:var(--mat);border-color:var(--chu)}
 .st button.ok[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
 .st button.err[aria-pressed=true]{background:var(--loi);border-color:var(--loi);color:#fff}
-.c textarea{width:100%;min-height:2.75rem;border:2px solid var(--vien);background:transparent;padding:.45rem .6rem;resize:vertical;border-radius:0}
-.chinh{display:block;margin:1.4rem auto 0;min-height:2.9rem;padding:.5rem 1.4rem;border:0;background:var(--nut);color:var(--nutchu);font-weight:700}
-.empty{padding:2rem;text-align:center;color:var(--phu);grid-column:1/-1;border:3px dashed var(--vien)}
+.ct textarea{width:100%;min-height:2.75rem;border:1.5px solid var(--mo);border-radius:8px;background:transparent;padding:.45rem .6rem;resize:vertical}
+.them{display:block;margin:1.6rem auto 0;min-height:2.9rem;padding:.5rem 1.6rem;border:2px solid var(--vien);border-radius:99px;background:var(--the);font-weight:700}
+.rong{grid-column:1/-1;padding:2rem 1rem;text-align:center;color:var(--phu);border:2px dashed var(--mo);border-radius:10px}
+.rong button{margin-top:.6rem;min-height:2.6rem;padding:.3rem 1rem;border:1.5px solid var(--vien);border-radius:99px;background:var(--the);font-weight:600}
 @media(max-width:380px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main><div class="bo">
-<section class="vnp" id="vnp" hidden></section>
-<div class="sum"><h2 class="hieu" id="ttl">Tất cả lĩnh vực</h2><span id="cnt"></span></div>
-<div class="list" id="list"></div>
-<button class="chinh" id="more" hidden>Xem thêm</button>
+<div class="list" id="list" aria-live="polite"></div>
+<button class="them" id="more" type="button" hidden>Xem thêm</button>
 </div></main>
 
 <style>
 .dai{background:var(--dai);color:#fff;padding:2.4rem 0}
-.dai .bo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:2rem}
-.dai h2{font-size:clamp(1.8rem,4vw,2.6rem)}
-.dai ul{margin:0;padding-left:1.2rem;font-size:.95rem}
-.dai li{margin-bottom:.55rem}
-.dai .so-tay{margin-top:1.6rem;padding-top:1.2rem;border-top:2px solid rgb(255 255 255/.35)}
-.dai h3{margin:0 0 .4rem;font-size:1.1rem}
-.dai button{min-height:2.75rem;padding:.4rem 1rem;border:2px solid #fff;background:transparent;color:#fff;font-weight:700;margin:.3rem .4rem .3rem 0}
+.dai .bo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 3rem}
+.dai h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-bottom:.8rem}
+.dai p,.dai li{font-size:.93rem}
+.dai ul{margin:.4rem 0 0;padding-left:1.1rem}
+.dai li{margin-bottom:.45rem}
+.dai details{margin-top:.6rem;border-top:1px solid rgb(255 255 255/.3)}
+.dai summary{font-weight:700;min-height:2.75rem;display:flex;align-items:center}
+.cot{display:grid;gap:.35rem;margin:.2rem 0 .6rem}
+.cot div{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.2em;gap:.5rem;align-items:center;font-size:.88rem}
+.cot i{display:block;height:.6rem;background:#fff;border-radius:3px}
+.cot em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums}
+.dai button{min-height:2.75rem;padding:.4rem 1rem;border:2px solid #fff;border-radius:99px;background:transparent;color:#fff;font-weight:700;margin:.3rem .4rem .3rem 0}
 .dai textarea{width:100%;min-height:8rem;margin-top:.5rem;border:2px solid #fff;background:rgb(0 0 0/.2);color:#fff;padding:.5rem;font-size:.8rem}
-.dai .nho{font-size:.85rem;opacity:.85}
+.nho{opacity:.85;font-size:.85rem}
 .chan{background:var(--duong);color:#fff;padding:1.8rem 0 max(1.8rem,env(safe-area-inset-bottom))}
 .chan .bo{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.8rem}
 .chan .bo>*{padding:.55rem 0;overflow-wrap:anywhere}
 .chan strong{font-size:1.4rem}
 .chan .giua{margin-right:auto}
-.len{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:6;width:3rem;height:3rem;border:3px solid var(--vien);background:var(--nut);color:var(--nutchu);font-size:1.2rem;font-weight:700}
+.len{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:6;width:3rem;height:3rem;border:2px solid var(--vien);border-radius:50%;background:var(--the);font-size:1.2rem;font-weight:700;box-shadow:0 4px 12px rgb(0 0 0/.18)}
 @media(max-width:760px){.dai .bo{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="dai"><div class="bo">
-<h2 class="hieu">Cách chấm điểm</h2>
 <div>
+<h2 class="hieu">Số liệu &amp; cách chấm</h2>
+<p id="tk">Đang tải…</p>
+<details><summary>Công cụ AI được dùng nhiều nhất</summary><div class="cot" id="tools"></div></details>
+<details><summary>Cách chấm điểm</summary>
 <ul>
-<li><b>Dấu hiệu AI rõ ràng:</b> dự án có tệp cấu hình dành cho công cụ AI (CLAUDE.md, AGENTS.md, .cursorrules, .windsurfrules, GEMINI.md, .github/copilot-instructions.md, thư mục .claude) hoặc gói lovable-tagger. <b>Có thể:</b> chỉ có phần mô tả hoặc chủ đề nhắc tới vibe coding/AI.</li>
-<li><b>Điểm chất lượng (0–100):</b> số sao (25), mức độ cập nhật gần đây (20), có bản chạy thử (15), có giấy phép sử dụng (10), có kiểm thử tự động (10), có quy trình kiểm tra tự động (10), có tệp giới thiệu (10).</li>
-<li><b>Cảnh báo:</b> thiếu giấy phép, đã ngừng phát triển, hơn 6 tháng không cập nhật, thiếu tệp giới thiệu, chưa thấy kiểm thử. Dự án để lộ tệp cấu hình bí mật chỉ được đếm chung, không nêu tên.</li>
-<li><b>Tác giả Việt Nam:</b> dựa trên địa điểm tác giả tự khai trên GitHub (từ 15 người theo dõi) và dự án gắn chủ đề Việt Nam/tiếng Việt; lấy dự án từ 10 sao. Chủ đề được gán tự động theo từ khóa.</li>
-<li><b>Phạm vi:</b> dự án tạo từ ngày <span id="since"></span>, quét lại hằng ngày. Không đưa lên trang các dự án nội dung người lớn, khai thác lỗ hổng, vượt kiểm duyệt hoặc bẻ khóa phần mềm. Một phần truy vấn có thêm từ "claude"/"cursor" nên số dự án dùng Claude có thể cao hơn thực tế. Mô tả mới chưa dịch sẽ hiện nguyên bản tiếng Anh.</li>
-<li>Trang chỉ tổng hợp thông tin công khai trên GitHub, không phải lời khuyên dùng. Hãy tự kiểm tra mã nguồn trước khi cài đặt.</li>
-</ul>
-<div class="so-tay">
-<h3>Sổ tay chạy thử của bạn</h3>
-<p class="nho" id="tcount">Chưa đánh dấu dự án nào.</p>
-<button id="cp">Sao chép bảng (CSV)</button><button id="sh">Hiện bảng</button>
-<textarea id="csv" hidden readonly aria-label="Sổ tay chạy thử dạng CSV"></textarea>
-<p class="nho">Đánh dấu và ghi chú chỉ lưu trong trình duyệt trên máy bạn, không gửi đi đâu.</p>
+<li><b>Rõ dấu hiệu AI:</b> có tệp cấu hình cho công cụ AI (CLAUDE.md, AGENTS.md, .cursorrules, .windsurfrules, GEMINI.md, copilot-instructions.md, thư mục .claude) hoặc gói lovable-tagger. <b>Có dấu hiệu:</b> chỉ phần mô tả hoặc chủ đề nhắc tới AI.</li>
+<li><b>Điểm (0–100):</b> sao 25, cập nhật gần đây 20, có bản chạy thử 15, giấy phép 10, kiểm thử 10, kiểm tra tự động 10, tệp giới thiệu 10.</li>
+<li><b>Tác giả Việt Nam:</b> theo địa điểm tự khai trên GitHub (từ 15 người theo dõi) và dự án gắn chủ đề Việt Nam/tiếng Việt, từ 10 sao.</li>
+<li><b>Phạm vi:</b> dự án tạo từ ngày <span id="since"></span>. Không đưa lên trang nội dung người lớn, khai thác lỗ hổng, vượt kiểm duyệt, bẻ khóa, phần mềm theo dõi lén, kho mạo danh. Dự án lộ tệp cấu hình bí mật chỉ được đếm chung.</li>
+<li>Trang chỉ tổng hợp thông tin công khai, không phải lời khuyên dùng. Hãy tự kiểm tra mã nguồn trước khi cài.</li>
+</ul></details>
 </div>
+<div>
+<h2 class="hieu">Sổ tay chạy thử</h2>
+<p class="nho">Mở "Chi tiết" ở mỗi thẻ để đánh dấu Dùng được, Lỗi hoặc Bỏ qua và ghi chú. Dữ liệu chỉ lưu trong trình duyệt trên máy bạn.</p>
+<p id="tcount">Chưa đánh dấu dự án nào.</p>
+<button id="cp" type="button">Sao chép bảng (CSV)</button><button id="sh" type="button">Hiện bảng</button>
+<textarea id="csv" hidden readonly aria-label="Sổ tay chạy thử dạng CSV"></textarea>
 </div>
 </div></section>
 <footer id="lien-he" class="chan"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
 <a href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a href="https://github.com/dangngocson31">github.com/dangngocson31</a></div></footer>
-<button class="len" id="top" hidden aria-label="Lên đầu trang">↑</button>
+<button class="len" id="top" type="button" hidden aria-label="Lên đầu trang">↑</button>
 
 <script src="/ung-dung/trang.js"></script>
 <script>
@@ -220,44 +213,42 @@ let notes={};try{notes=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}};
 let D=null,cat='all',limit=24,vc='';
 const ST=[['ok','Dùng được'],['err','Lỗi'],['skip','Bỏ qua'],['none','Chưa thử']];
-const VL={cao:'AI: rõ ràng',tb:'AI: có thể',thap:'AI: chưa rõ'};
-const RK={'Không có license':'Thiếu giấy phép','Đã lưu trữ (archived)':'Ngừng phát triển','Không cập nhật > 6 tháng':'Hơn 6 tháng không cập nhật','Không có README':'Thiếu tệp giới thiệu','Không thấy test':'Chưa thấy kiểm thử'};
-const TL={'Agent (AGENTS.md)':'AGENTS.md (chuẩn chung)'};
+const STL=Object.fromEntries(ST);
+const VL={cao:'Rõ dấu hiệu AI',tb:'Có dấu hiệu AI',thap:'Chưa rõ dấu hiệu AI'};
+const RK={'Không có license':'thiếu giấy phép','Đã lưu trữ (archived)':'ngừng phát triển','Không cập nhật > 6 tháng':'hơn 6 tháng không cập nhật','Không có README':'thiếu tệp giới thiệu','Không thấy test':'chưa thấy kiểm thử'};
+const TL={'Agent (AGENTS.md)':'AGENTS.md'};
 const vd=s=>s.split('-').reverse().join('/');
 const nf=n=>n.toLocaleString('vi-VN');
-const mq=matchMedia('(max-width:760px)');
 const today=new Date();today.setHours(0,0,0,0);
 const days=p=>{const [y,m,d]=p.split('-').map(Number);return Math.max(0,Math.round((today-new Date(y,m-1,d))/864e5))};
+const ago=p=>{const d=days(p);return d<=1?'hôm nay':d<30?`${d} ngày trước`:d<365?`${Math.round(d/30)} tháng trước`:`${Math.round(d/365)} năm trước`};
 const CN=()=>Object.fromEntries([...D.cats.map(c=>[c.k,c.n]),['dev','Công cụ lập trình & AI']]);
-function all(){return D.cats.flatMap(c=>c.repos.map(r=>({...r,cat:c.k,cn:c.n})))}
-function uniq(rs){const m=new Map();rs.forEach(r=>m.has(r.id)||m.set(r.id,r));return [...m.values()]}
+const all=()=>D.cats.flatMap(c=>c.repos.map(r=>({...r,cat:c.k,cn:c.n})));
+const uniq=rs=>{const m=new Map();rs.forEach(r=>m.has(r.id)||m.set(r.id,r));return [...m.values()]};
 
 function header(){
   const rs=uniq(all()),hi=rs.filter(r=>r.v==='cao');
-  $('meta').textContent=`Ứng dụng làm bằng AI trên GitHub, chia theo 13 lĩnh vực, có chấm điểm chất lượng, cảnh báo rủi ro và mục riêng cho tác giả Việt Nam. Dữ liệu cập nhật ngày ${vd(D.date)}.`;
+  $('tong').innerHTML=`<span><b>${nf(rs.length)}</b> dự án đã quét</span><span><b>${nf(hi.length)}</b> rõ dấu hiệu AI</span><span><b>${nf(D.vn.repos.length)}</b> của tác giả Việt Nam</span><span>Cập nhật ${vd(D.date)}</span>`;
   $('since').textContent=vd(D.since);
-  const k=[[nf(rs.length),'dự án đã quét'],[nf(hi.length),`có dấu hiệu AI rõ ràng (${Math.round(hi.length/rs.length*100)}%)`],[Math.round(hi.reduce((a,r)=>a+r.q,0)/(hi.length||1)),'điểm chất lượng trung bình nhóm AI'],[nf(hi.filter(r=>!r.ts).length),'dự án AI chưa thấy kiểm thử'],[nf(D.env||0),'dự án AI lộ tệp cấu hình bí mật']];
-  $('kpi').innerHTML=k.map(([n,l])=>`<div><i></i><b>${n}</b><span>${esc(l)}</span></div>`).join('');
+  $('tk').textContent=`${Math.round(hi.length/rs.length*100)}% dự án đã quét có dấu hiệu AI rõ ràng. Điểm trung bình của nhóm này là ${Math.round(hi.reduce((a,r)=>a+r.q,0)/(hi.length||1))}/100; ${nf(hi.filter(r=>!r.ts).length)} dự án chưa thấy kiểm thử tự động${D.env?`; ${nf(D.env)} dự án để lộ tệp cấu hình bí mật`:''}.`;
   const tc={};hi.forEach(r=>r.t.forEach(t=>tc[t]=(tc[t]||0)+1));
   const tt=Object.entries(tc).sort((a,b)=>b[1]-a[1]),mx=tt[0]?.[1]||1;
-  $('tools').innerHTML=tt.map(([t,n])=>`<div><span>${esc(TL[t]||t)}</span><i style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('')+'<p style="font-size:.85rem;color:var(--phu);margin:.4rem 0 0">Một dự án có thể dùng nhiều công cụ.</p>';
-  $('tl').open=!mq.matches;
+  $('tools').innerHTML=tt.map(([t,n])=>`<div><span>${esc(TL[t]||t)}</span><i style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('');
 }
 
 function tabs(){
   const rs=uniq(all());
   const items=[['all','Tất cả',rs.filter(r=>r.v==='cao').length],['vn','Tác giả Việt Nam',D.vn.repos.length],...D.cats.map(c=>[c.k,c.n,c.repos.filter(r=>r.v==='cao').length])];
-  $('tabs').innerHTML=items.map(([k,n,c])=>`<button data-k="${k}" class="${k==='vn'?'tv':''}" aria-pressed="${k===cat}">${esc(n)}<small>${c}</small></button>`).join('');
+  $('lv').innerHTML=items.map(([k,n,c])=>`<button type="button" data-k="${k}" class="${k==='vn'?'vn':''}" aria-pressed="${k===cat}">${esc(n)}<small>${c}</small></button>`).join('');
+  $('lvs').innerHTML=items.map(([k,n,c])=>`<option value="${k}"${k===cat?' selected':''}>${esc(n)} (${c})</option>`).join('');
 }
 
 function vnPanel(){
-  const p=$('vnp');p.hidden=cat!=='vn';if(p.hidden)return;
+  const p=$('vnc');if(cat!=='vn'){p.innerHTML='';return}
   const rs=D.vn.repos,cn=CN(),cnt={};rs.forEach(r=>cnt[r.cat]=(cnt[r.cat]||0)+1);
-  const ai=rs.filter(r=>r.v!=='thap').length,au=rs.filter(r=>r.vnu).length;
-  const tops=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
-  p.innerHTML=`<h2 class="hieu">Dự án nổi bật của tác giả Việt Nam</h2>
-  <p>${nf(rs.length)} dự án nhiều sao nhất, tạo từ ngày ${vd(D.since)}. Nguồn: ${nf(D.vn.users)} tài khoản GitHub ghi địa điểm tại Việt Nam (${nf(au)} dự án), cộng các dự án gắn chủ đề Việt Nam/tiếng Việt (${nf(rs.length-au)} dự án). ${nf(ai)} dự án (${Math.round(ai/rs.length*100)}%) có dấu hiệu làm bằng AI. Bấm một chủ đề để lọc.</p>
-  <div class="chips"><button data-c="" aria-pressed="${!vc}">Tất cả chủ đề<small>${rs.length}</small></button>${tops.map(([k,n])=>`<button data-c="${k}" aria-pressed="${vc===k}">${esc(cn[k]||k)}<small>${n}</small></button>`).join('')}</div>`;
+  const au=rs.filter(r=>r.vnu).length,ai=rs.filter(r=>r.v!=='thap').length;
+  p.innerHTML=`<p>${nf(rs.length)} dự án nhiều sao nhất: ${nf(au)} của tác giả ghi địa điểm tại Việt Nam, ${nf(rs.length-au)} gắn chủ đề Việt Nam. ${Math.round(ai/rs.length*100)}% có dấu hiệu làm bằng AI.</p>
+  <div class="lv" role="group" aria-label="Chủ đề"><button type="button" data-c="" aria-pressed="${!vc}">Mọi chủ đề</button>${Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<button type="button" data-c="${k}" aria-pressed="${vc===k}">${esc(cn[k]||k)}<small>${n}</small></button>`).join('')}</div>`;
 }
 
 function rows(){
@@ -271,37 +262,33 @@ function rows(){
   return rs.sort((a,b)=>f(a)-f(b)||b.s-a.s);
 }
 
-function ago(p){const d=days(p);return d<=1?'hôm nay':d<30?`${d} ngày trước`:d<365?`${Math.round(d/30)} tháng trước`:`${Math.round(d/365)} năm trước`}
-
 function card(r){
   const n=notes[r.id]||{},s=n.s||'none',[own,name]=r.id.split('/');
-  const desc=r.dv?`<p>${esc(r.dv)}</p>${r.d?`<details class="og"><summary>Mô tả gốc</summary>${esc(r.d)}</details>`:''}`:(r.d?`<p>${esc(r.d)}</p><span class="og">Mô tả gốc, chưa dịch</span>`:'<p class="og">Không có mô tả.</p>');
-  const demo=r.h?`<a href="${/^https?:/i.test(r.h)?esc(r.h):'https://'+esc(r.h)}" target="_blank" rel="noopener nofollow">Mở bản chạy thử</a>`:'';
+  const demo=r.h?`<a class="mo" href="${/^https?:/i.test(r.h)?esc(r.h):'https://'+esc(r.h)}" target="_blank" rel="noopener nofollow">Mở bản chạy thử ↗</a>`:'';
+  const rui=r.r.map(x=>RK[x]||x);
+  const tom=rui.length?`${rui.length} lưu ý`:'';
   return `<article class="c">
-  <header class="${r.v}"><span>${VL[r.v]}</span><b title="Điểm chất lượng">${r.q}</b></header>
-  <div class="nd">
-  <h3><a href="https://github.com/${esc(r.id)}" target="_blank" rel="noopener nofollow">${esc(name)}</a><small>của ${esc(own)}</small></h3>
-  ${desc}
-  <div class="row">${r.t.map(t=>`<span class="tag">${esc(TL[t]||t)}</span>`).join('')}${(cat==='all'||cat==='vn')&&r.cn?`<span class="tag">${esc(r.cn)}</span>`:''}${r.vnu?'<span class="tag vn">Tác giả Việt Nam</span>':cat==='vn'?'<span class="tag vn2">Chủ đề Việt Nam</span>':''}</div>
-  <div class="row meta"><span>★ ${nf(r.s)} sao</span><span>${esc(r.l||'Không rõ ngôn ngữ')}</span><span>Cập nhật ${ago(r.p)}</span>${demo}</div>
-  <div class="diem"><span>Chất lượng ${r.q}/100</span><i><b style="width:${r.q}%"></b></i></div>
-  ${r.r.length?`<div class="row">${r.r.map(x=>`<span class="tag risk">${esc(RK[x]||x)}</span>`).join('')}</div>`:''}
-  ${r.sg.length?`<div class="row meta">Dấu vết AI: ${esc(r.sg.join(', ').replace('mô tả/topic nhắc AI','mô tả/chủ đề nhắc AI'))}</div>`:''}
-  <div class="st" data-id="${esc(r.id)}" role="group" aria-label="Sổ tay chạy thử">${ST.map(([k,l])=>`<button class="${k}" data-s="${k}" aria-pressed="${k===s}">${l}</button>`).join('')}</div>
-  <textarea data-n="${esc(r.id)}" rows="1" placeholder="Ghi chú khi chạy thử…" aria-label="Ghi chú cho ${esc(r.id)}">${esc(n.n||'')}</textarea>
-  </div></article>`;
+  <div class="tren"><h3><a href="https://github.com/${esc(r.id)}" target="_blank" rel="noopener nofollow">${esc(name)}</a><small>${esc(own)}</small></h3><span class="diem${r.q>=80?' hi':''}" title="Điểm chất lượng ${r.q}/100"><span class="an">Điểm </span>${r.q}</span></div>
+  <p>${esc(r.dv||r.d||'Không có mô tả.')}</p>
+  <div class="meta"><span class="ai">${VL[r.v]}</span><span>★ ${nf(r.s)}</span>${r.l?`<span>${esc(r.l)}</span>`:''}<span>${ago(r.p)}</span>${r.vnu?'<span class="vnt">Tác giả Việt Nam</span>':''}${s!=='none'?`<span class="da ${s}">${STL[s]}</span>`:''}</div>
+  <details><summary>Chi tiết<span>${esc(tom)}</span></summary><div class="ct">
+  ${r.dv&&r.d?`<div class="goc">${esc(r.d)}</div>`:''}
+  <dl>${(cat==='all'||cat==='vn')&&r.cn?`<dt>Lĩnh vực</dt><dd>${esc(r.cn)}</dd>`:''}${r.t.length?`<dt>Công cụ AI</dt><dd>${esc(r.t.map(t=>TL[t]||t).join(', '))}</dd>`:''}${r.sg.length?`<dt>Dấu vết</dt><dd>${esc(r.sg.join(', ').replace('mô tả/topic nhắc AI','mô tả/chủ đề nhắc AI'))}</dd>`:''}${rui.length?`<dt>Lưu ý</dt><dd class="rui">${esc(rui.join(', '))}</dd>`:''}<dt>Điểm</dt><dd>${r.q}/100</dd></dl>
+  ${demo}
+  <div class="st" data-id="${esc(r.id)}" role="group" aria-label="Kết quả chạy thử">${ST.map(([k,l])=>`<button type="button" class="${k}" data-s="${k}" aria-pressed="${k===s}">${l}</button>`).join('')}</div>
+  <textarea data-n="${esc(r.id)}" rows="1" placeholder="Ghi chú khi chạy thử…" aria-label="Ghi chú cho ${esc(name)}">${esc(n.n||'')}</textarea>
+  </div></details></article>`;
 }
 
 function render(){
   vnPanel();
   const rs=rows();
-  $('ttl').textContent=cat==='all'?'Tất cả lĩnh vực':cat==='vn'?(vc?CN()[vc]:'Tác giả Việt Nam'):D.cats.find(c=>c.k===cat).n;
-  $('cnt').textContent=`${nf(rs.length)} dự án`;
-  $('list').innerHTML=rs.length?rs.slice(0,limit).map(card).join(''):'<div class="empty">Không có dự án nào khớp bộ lọc. Thử chọn "Tất cả dự án" ở mục Dấu hiệu AI.</div>';
+  const tt=cat==='all'?'Tất cả lĩnh vực':cat==='vn'?(vc?CN()[vc]:'Tác giả Việt Nam'):D.cats.find(c=>c.k===cat).n;
+  $('ttl').innerHTML=`${esc(tt)}<small>${nf(rs.length)} dự án</small>`;
+  const q=$('q').value.trim();
+  $('list').innerHTML=rs.length?rs.slice(0,limit).map(card).join(''):`<div class="rong">${q?`Không thấy dự án nào khớp "${esc(q)}" trong mục này.`:'Không có dự án nào khớp bộ lọc.'}<br><button type="button" id="xoa">Xem tất cả dự án</button></div>`;
   $('more').hidden=rs.length<=limit;
-  $('more').textContent=`Xem thêm (còn ${nf(Math.max(0,rs.length-limit))})`;
-  const nb=[$('q').value.trim(),$('fv').value!==(cat==='vn'?'all':'cao'),$('so').value!==(cat==='vn'?'s':'q'),$('fs').value].filter(Boolean).length;
-  $('fn').hidden=!nb;$('fn').textContent=nb;
+  $('more').textContent=`Xem thêm ${nf(Math.min(24,rs.length-limit))} dự án`;
   tested();
 }
 
@@ -309,36 +296,34 @@ function tested(){
   const ids=Object.keys(notes).filter(k=>notes[k].s&&notes[k].s!=='none'||notes[k].n);
   const by={};ids.forEach(k=>{const s=notes[k].s||'none';by[s]=(by[s]||0)+1});
   $('tcount').textContent=ids.length?`Đã đánh dấu ${ids.length} dự án: `+ST.filter(([k])=>by[k]).map(([k,l])=>`${l} ${by[k]}`).join(' · '):'Chưa đánh dấu dự án nào.';
-  const L=Object.fromEntries(ST),q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
-  $('csv').value=['du_an,trang_thai,ghi_chu,cap_nhat',...ids.map(k=>[k,L[notes[k].s||'none'],notes[k].n||'',notes[k].t||''].map(q).join(','))].join('\n');
+  const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+  $('csv').value=['du_an,trang_thai,ghi_chu,cap_nhat',...ids.map(k=>[k,STL[notes[k].s||'none'],notes[k].n||'',notes[k].t||''].map(q).join(','))].join('\n');
 }
 
-const tabsEl=$('tabs');
 function go(k){
   if(k==='vn'&&cat!=='vn'){vc='';$('fv').value='all';$('so').value='s'}
   else if(k!=='vn'&&cat==='vn'){if($('fv').value==='all')$('fv').value='cao';if($('so').value==='s')$('so').value='q'}
   cat=k;limit=24;tabs();render();
-  tabsEl.querySelector('[aria-pressed=true]')?.scrollIntoView({inline:'nearest',block:'nearest'});
 }
-$('vnp').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;vc=b.dataset.c;limit=24;render()});
-tabsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.k)});
-const step=d=>{const ks=['all','vn',...D.cats.map(c=>c.k)];go(ks[(ks.indexOf(cat)+d+ks.length)%ks.length])};
-$('pv').addEventListener('click',()=>step(-1));$('nx').addEventListener('click',()=>step(1));
-tabsEl.addEventListener('keydown',e=>{if(document.documentElement.classList.contains('tv'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1);tabsEl.querySelector('[aria-pressed=true]')?.focus()}});
-$('fb').addEventListener('click',()=>{const h=!$('ctl').hidden;$('ctl').hidden=h;$('fb').setAttribute('aria-expanded',!h)});
+$('lv').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)go(b.dataset.k)});
+$('lvs').addEventListener('change',e=>go(e.target.value));
+$('vnc').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;vc=b.dataset.c;limit=24;render()});
 ['fv','so','fs'].forEach(i=>$(i).addEventListener('change',()=>{limit=24;render()}));
 let tq;$('q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>{limit=24;render()},200)});
+$('tim').addEventListener('submit',e=>{e.preventDefault();limit=24;render();document.querySelector('.loc').scrollIntoView({behavior:'smooth',block:'start'})});
 $('more').addEventListener('click',()=>{limit+=24;render()});
-$('list').addEventListener('click',e=>{const b=e.target.closest('.st button');if(!b)return;const id=b.parentElement.dataset.id;notes[id]={...notes[id],s:b.dataset.s,t:new Date().toLocaleString('vi-VN')};save();b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));tested()});
+$('list').addEventListener('click',e=>{
+  if(e.target.id==='xoa'){$('q').value='';$('fv').value='all';$('fs').value='';vc='';go('all');return}
+  const b=e.target.closest('.st button');if(!b)return;const id=b.parentElement.dataset.id;
+  notes[id]={...notes[id],s:b.dataset.s,t:new Date().toLocaleString('vi-VN')};save();
+  b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));tested()});
 $('list').addEventListener('input',e=>{const t=e.target.closest('textarea');if(!t)return;const id=t.dataset.n;notes[id]={...notes[id],n:t.value,t:new Date().toLocaleString('vi-VN')};save();tested()});
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('csv').value);$('cp').textContent='Đã sao chép'}catch(e){$('csv').hidden=false;$('csv').select();$('cp').textContent='Hãy sao chép thủ công bên dưới'}setTimeout(()=>$('cp').textContent='Sao chép bảng (CSV)',2500)});
 $('sh').addEventListener('click',()=>{$('csv').hidden=!$('csv').hidden;$('sh').textContent=$('csv').hidden?'Hiện bảng':'Ẩn bảng'});
 $('top').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 addEventListener('scroll',()=>{$('top').hidden=scrollY<900},{passive:true});
-mq.addEventListener?.('change',()=>{$('ctl').hidden=mq.matches;$('fb').setAttribute('aria-expanded','false');if(D)$('tl').open=!mq.matches});
-$('ctl').hidden=mq.matches;
 
-fetch('du-lieu.json?v=8db8822b').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('meta').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
+fetch('du-lieu.json?v=8db8822b').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('tong').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
 }
 </script>
 </body>
