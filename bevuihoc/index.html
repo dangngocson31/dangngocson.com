@@ -1589,7 +1589,7 @@ const TOPICS = {}; let ALLW = [];
 Object.values(GRADES).flat().forEach(t => TOPICS[t.id] = t);
 
 /* ---------- state ---------- */
-const APP_VERSION = 'cd-2026.12.26c';
+const APP_VERSION = 'cd-2026.12.26d';
 const KEY = 'beVuiHocCongDong_v1';
 const DEF = { name: '', stars: 0, starsEver: 0, p: {}, recent: [], days: {}, streak: { last: '', count: 0 }, custom: '', lastBackup: 0, firstUse: 0, dEn: {}, dMa: {}, dVi: {}, balDay: '', power: 0, chests: 0, settings: { rate: 0.8, n: 8, sound: true, easy: false, voice: '', breakMin: 30, goal: 15, rotate: 'soft', grade: 3 } };
 function fresh() { return JSON.parse(JSON.stringify(DEF)); }
@@ -1950,12 +1950,12 @@ function home() {
     ${nearENHtml()}
     ${IS_IOS && !inApp() && !S.tipInstall ? `<div class="note warn" id="tipIn" style="display:flex;gap:10px;align-items:center"><span style="flex:1">📌 Để <b>không mất tiến độ</b>, bố mẹ hãy thêm app vào Màn hình chính: bấm <b>Chia sẻ ⬆</b> → <b>Thêm vào MH chính</b>, rồi mở app từ biểu tượng.</span><button class="soft small" id="tipX" aria-label="Đóng">✕</button></div>` : ''}
     <div class="sgrid">${Object.entries(SUBJECTS).map(([k, s]) => `<button class="scard" data-sub="${k}" style="--c:${s.color}">${k === nx && S.balDay !== today() ? '<span class="rib">Nên học tiếp</span>' : ''}<span class="ic">${s.icon}</span><b>${s.name}</b><small>${sub[k]}</small></button>`).join('')}</div>
-    <div class="row2"><button class="soft" id="stk">🏆 Bộ sưu tập${canBuy() ? ' <span class="dot">🎁</span>' : ''}</button><button class="soft" id="guide">📘 Hướng dẫn</button>${canFull() ? '<button class="soft" id="fsb">⛶ Toàn màn hình</button>' : ''}<button class="soft" id="setup">📲 Cài đặt & giọng đọc${!voiceOk().en || !voiceOk().vi ? ' <span class="dot">🔇</span>' : ''}</button><button class="soft" id="about">ℹ️ Giới thiệu</button><button class="soft" id="par">👨‍👩‍👦 Góc phụ huynh${needBackup() ? ' <span class="dot">🔔</span>' : ''}</button></div>`);
+    <div class="row2"><button class="soft" id="stk">🏆 Bộ sưu tập${canBuy() ? ' <span class="dot">🎁</span>' : ''}</button><button class="soft" id="guide">📘 Hướng dẫn</button>${canFull() ? '<button class="soft" id="fsb">⛶ Toàn màn hình</button>' : ''}<button class="soft" id="setup">📲 Cài đặt & giọng đọc${!voiceOk().en || !voiceOk().vi ? ' <span class="dot">🔇</span>' : ''}</button><button class="soft" id="about">ℹ️ Giới thiệu</button><button class="soft" id="pho">🏘️ Phố Ứng Dụng</button><button class="soft" id="par">👨‍👩‍👦 Góc phụ huynh${needBackup() ? ' <span class="dot">🔔</span>' : ''}</button></div>`);
   $$('[data-sub]').forEach(b => b.onclick = () => enterSubj(b.dataset.sub));
   if (!S.gradeSet && !document.querySelector('.overlay') && !/^#chuyen=/.test(location.hash)) askGrade();
   $('#stk').onclick = () => stickers(home); $('#par').onclick = parentGate; $('#buddy').onclick = () => pickBuddy(home); if ($('#fsb')) $('#fsb').onclick = toggleFull;
   if ($('#tipX')) $('#tipX').onclick = () => { S.tipInstall = 1; save(); $('#tipIn').remove(); };
-  $('#guide').onclick = guideEN; $('#about').onclick = aboutApp; $('#setup').onclick = () => setupGuide(home);
+  $('#guide').onclick = guideEN; $('#about').onclick = aboutApp; $('#pho').onclick = () => openPho(); $('#setup').onclick = () => setupGuide(home);
   onHome = true; restoreTo(SCR.home || 0); fabKid();
 }
 
@@ -4391,6 +4391,9 @@ function aboutApp() {
     <h2>🌟 Cú Học Giỏi</h2>
     <p>Ứng dụng luyện tập <b>Toán, Tiếng Việt, Tiếng Anh lớp 1–5</b> cho học sinh tiểu học. Miễn phí, không quảng cáo, không cần tài khoản.</p>
     <p>Người phát triển: <b>Đặng Ngọc Sơn</b> (phụ huynh).<br>Báo lỗi, góp ý: <a href="mailto:${CONTACT}?subject=${encodeURIComponent('Góp ý Cú Học Giỏi')}">${CONTACT}</a></p>
+    <h2>🏘️ Phố Ứng Dụng</h2>
+    <p>Cú Học Giỏi là một nhà trên <b>Phố Ứng Dụng</b> (dangngocson.com/ung-dung): các ứng dụng miễn phí khác cùng người làm, như camera đóng dấu, tối ưu máy cũ, nghe nhạc.</p>
+    <div class="row2"><button class="soft" id="aboutPho">🏘️ Dạo Phố Ứng Dụng</button></div>
     <h2>🔒 Quyền riêng tư</h2>
     <ul><li>Ứng dụng <b>không thu thập, không gửi đi</b> bất kỳ dữ liệu nào: không tài khoản, không công cụ thống kê, không quảng cáo.</li>
     <li>Tên của con, sao, nhãn dán và tiến độ học <b>chỉ lưu trên thiết bị này</b>. Bố mẹ có thể sao lưu ra file hoặc xóa trong Góc phụ huynh.</li>
@@ -4405,6 +4408,7 @@ function aboutApp() {
     <li>Không được dùng ứng dụng hoặc nội dung để bán, gắn quảng cáo, hoặc giả danh người phát triển.</li></ul>
     <p><a href="https://dangngocson.com/bevuihoc/chinh-sach-rieng-tu.html" target="_blank" rel="noopener">Chính sách quyền riêng tư (bản đầy đủ)</a></p>
     <p class="muted">Phiên bản: ${APP_VERSION}</p></div>`, home);
+  if ($('#aboutPho')) $('#aboutPho').onclick = () => openPho();
 }
 /* ---------- hướng dẫn cho con ---------- */
 function guideEN() {
@@ -4464,6 +4468,19 @@ const BreakTimer = (() => {
   return {};
 })();
 
+/* ---------- Mở Phố Ứng Dụng: qua cổng phụ huynh vì là liên kết ra ngoài app ---------- */
+const PHO_URL = 'https://dangngocson.com/ung-dung/';
+function openPho() {
+  const x = ri(6, 9), y = ri(6, 9);
+  const o = document.createElement('div'); o.className = 'overlay';
+  o.innerHTML = `<div class="box"><div class="emo">🏘️</div><h2>Dạo Phố Ứng Dụng</h2><p>Trang giới thiệu các ứng dụng miễn phí khác cùng người làm. Dành cho bố mẹ: ${x} × ${y} = ?</p><input type="text" inputmode="numeric" class="pw" id="phoA" autocomplete="off" aria-label="Kết quả phép tính"><div class="row2"><button class="primary" id="phoOk">Đi dạo phố</button><button class="soft" id="phoNo">Ở lại</button></div></div>`;
+  document.body.appendChild(o);
+  const go = () => { if (+o.querySelector('#phoA').value.replace(/\D/g, '') !== x * y) { toast('Kết quả chưa đúng', 'no'); return; } o.remove(); save(); location.href = PHO_URL + '?tu=cu-hoc-gioi'; };
+  o.querySelector('#phoNo').onclick = () => o.remove();
+  o.querySelector('#phoOk').onclick = go;
+  o.querySelector('#phoA').onkeydown = e => { if (e.key === 'Enter') go(); };
+  setTimeout(() => o.querySelector('#phoA').focus(), 50);
+}
 /* ---------- Chuyển tiến độ bằng liên kết (sang máy khác hoặc địa chỉ mới dangngocson.com/bevuihoc) ---------- */
 const NEW_HOME = 'https://dangngocson.com/bevuihoc/';
 const OLD_HOST = location.host === 'future-edu-vn.github.io';
