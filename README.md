@@ -19,6 +19,9 @@ Ngoài ra `trang.js` hỏi thẳng GitHub mỗi khi có người mở trang, nê
 Bản đánh dấu Pre-release hoặc Draft không được đưa lên trang. Kho riêng tư không đọc được.
 "Có gì mới" lấy các dòng gạch đầu dòng ở đầu phần mô tả của bản phát hành.
 
+## Thư mục `bevuihoc/`
+Bản web Cú Học Giỏi, do `core/build.py` của ứng dụng chép sang. Không sửa tay ở đây.
+
 ## Tệp `gioi-thieu.json`
 Đặt ở thư mục gốc của kho ứng dụng, nhánh mặc định. Chưa có thì trang dùng tệp cùng tên trong `nguon/ung-dung/`. Mẫu đầy đủ: `nguon/ung-dung/ghi-dau.json`.
 

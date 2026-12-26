@@ -208,7 +208,7 @@ def main():
     ph = json.load(open(LUU)); B = {a['id']: ban_tai(a, ph) for a in A}
     import hashlib; v = hashlib.sha256(open('ung-dung/trang.css', 'rb').read() + open('ung-dung/trang.js', 'rb').read()).hexdigest()[:8]
     ra = {'ung-dung/index.html': trang_chu(A, B, v), **{f'ung-dung/{a["id"]}/index.html': chi_tiet(a, B[a['id']], A, v) for a in A}}
-    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
+    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/bevuihoc/</loc></url><url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
     for p, t in ra.items(): os.makedirs(os.path.dirname(p) or '.', exist_ok=True); open(p, 'w').write(t)
     for a in A: print(a['ten'], '|', ', '.join(f'{x["may"]} {x["so"]}' for x in B[a['id']]) or 'chưa phát hành')
     if LOI: print('Có kho khai sai gioi-thieu.json: ' + ', '.join(LOI)); sys.exit(3)

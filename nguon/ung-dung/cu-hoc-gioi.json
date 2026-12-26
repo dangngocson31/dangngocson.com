@@ -53,13 +53,22 @@
   {
    "ten": "Cài lên iPhone, iPad",
    "buoc": [
-    "Mở bản web bằng Safari.",
+    "Mở dangngocson.com/bevuihoc bằng Safari.",
     "Bấm nút Chia sẻ, chọn Thêm vào Màn hình chính."
+   ]
+  },
+  {
+   "ten": "Chuyển tiến độ sang máy khác (bản web)",
+   "buoc": [
+    "Trên máy đang học, vào Góc phụ huynh, bấm Liên kết chuyển tiến độ.",
+    "Gửi liên kết sang máy mới.",
+    "Trên máy mới, mở liên kết bằng Safari hoặc Chrome rồi bấm Nhận. Tiến độ đang có trên máy mới sẽ được thay thế."
    ]
   }
  ],
  "luu_y": [
   "Tiến độ nằm trên từng máy. Nên sao lưu mỗi tháng một lần, vì gỡ ứng dụng sẽ mất tiến độ.",
+  "Bản web đã chuyển sang dangngocson.com/bevuihoc. Nếu con từng học ở địa chỉ cũ, hãy mở lại địa chỉ đó một lần và bấm Chuyển ngay để mang theo tiến độ.",
   "Ứng dụng đọc bằng giọng có sẵn của máy, cần giọng tiếng Việt và tiếng Anh.",
   "Nội dung bám theo chương trình học nhưng không phải sản phẩm của Nhà xuất bản Giáo dục Việt Nam."
  ],
