@@ -323,7 +323,7 @@ $('sh').addEventListener('click',()=>{$('csv').hidden=!$('csv').hidden;$('sh').t
 $('top').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 addEventListener('scroll',()=>{$('top').hidden=scrollY<900},{passive:true});
 
-fetch('du-lieu.json?v=8db8822b').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('tong').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
+fetch('du-lieu.json?v=5b2ead1b').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('tong').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
 }
 </script>
 </body>
