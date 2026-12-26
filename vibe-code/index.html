@@ -338,7 +338,7 @@ addEventListener('scroll',()=>{$('top').hidden=scrollY<900},{passive:true});
 mq.addEventListener?.('change',()=>{$('ctl').hidden=mq.matches;$('fb').setAttribute('aria-expanded','false');if(D)$('tl').open=!mq.matches});
 $('ctl').hidden=mq.matches;
 
-fetch('du-lieu.json?v=d42ebcb0').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('meta').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
+fetch('du-lieu.json?v=8db8822b').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('meta').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
 }
 </script>
 </body>
