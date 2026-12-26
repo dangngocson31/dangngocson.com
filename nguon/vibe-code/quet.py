@@ -20,7 +20,7 @@ if os.path.exists(os.path.expanduser('~/.ccr/ca-bundle.crt')): S.verify = os.pat
 
 DICH = json.load(open(os.path.join(GOC, 'dich.json'), encoding='utf8'))
 LOAI = set(json.load(open(os.path.join(GOC, 'loai-tru.json'), encoding='utf8')))
-CAM = re.compile(r'hentai|porn|nsfw|\bxxx\b|\bsex|onlyfans|crack(ed)?\b|keygen|bypass|exploit|\bpoc\b|cve-\d|selfbot|trial reset|\bdpi\b|jailbreak|pirac', re.I)
+CAM = re.compile(r'hentai|porn|nsfw|\bxxx\b|\bsex|onlyfans|crack(ed)?\b|keygen|bypass|exploit|\bpoc\b|cve-\d|selfbot|trial reset|\bdpi\b|jailbreak|pirac|spyware|stalkerware|shadowrocket', re.I)
 
 LINH_VUC = [
  ('bds', 'Quản lý BĐS / đô thị', ['property management', 'building management']),
