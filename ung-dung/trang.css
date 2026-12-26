@@ -106,3 +106,7 @@ article.uv{background:var(--the);border:3px solid var(--vien);border-radius:6px;
 .khac{display:flex;flex-wrap:wrap}.khac a{display:flex;align-items:center;margin:0 1rem 1rem 0;padding:.5rem 1.1rem .5rem .6rem;border:3px solid var(--vien);border-radius:6px;background:var(--the);text-decoration:none;font-weight:700}.khac img{width:2.4rem;height:2.4rem;margin-right:.7rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nha{transition:none}}
 @media print{.dau nav a,#den,.nut,.khac,.qr{display:none}}
+
+@media(min-width:761px) and (max-width:900px){.dau nav a,.dau nav button{margin-left:1rem}}
+@media(max-width:760px){.dau nav .hieu{order:-2}.dau nav button{order:-1;margin-left:0}.dau nav a{margin:0 1.2rem 0 0}.dau nav::before{content:"";flex-basis:100%;height:0}}
+@media(max-width:400px){.dau nav a{margin-right:.75rem;font-size:.9rem}}

@@ -35,3 +35,15 @@ Bản đánh dấu Pre-release hoặc Draft không được đưa lên trang. Kh
 
 ## Tên miền
 DNS ở zonedns.vn: 4 bản ghi A của `@` về 185.199.108–111.153, CNAME `www` về dangngocson31.github.io, TXT `_github-pages-challenge-dangngocson31` (giữ lại). Không xóa tệp `CNAME`.
+
+## Trang Tổng hợp vibe code
+https://dangngocson.com/vibe-code/ — tổng hợp, chấm điểm ứng dụng làm bằng AI trên GitHub, có mục tác giả Việt Nam.
+
+| Tệp | Vai trò |
+|---|---|
+| `nguon/vibe-code/quet.py` | Quét GitHub, ghi `vibe-code/du-lieu.json`. Workflow **Quét vibe code** chạy 02:41 hằng ngày (Actions > Quét vibe code > Run workflow để chạy ngay). Quét được quá ít dự án thì giữ dữ liệu cũ |
+| `nguon/vibe-code/khung.html` | Giao diện. **Không sửa tay** `vibe-code/index.html`: chạy `python3 nguon/vibe-code/dung-trang.py` để dựng lại |
+| `nguon/vibe-code/dich.json` | Bản dịch tiếng Việt của mô tả, theo `chủ/kho`. Mô tả chưa có bản dịch hiện nguyên bản |
+| `nguon/vibe-code/loai-tru.json` | Các kho không đưa lên trang. Ngoài ra `quet.py` tự loại kho có từ khóa nội dung người lớn, khai thác lỗ hổng, vượt kiểm duyệt, bẻ khóa |
+
+Trang không nêu tên kho để lộ tệp `.env`, chỉ đếm chung.

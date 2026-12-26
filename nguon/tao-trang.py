@@ -109,7 +109,7 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <body class="{lop}">
 '''
 NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="{g}">Phố Ứng Dụng</a>
-<a href="{g}#ung-dung">Ứng dụng</a><a href="{g}#cach-lam">Cách làm</a><a href="#lien-he">Liên hệ</a>
+<a href="{g}#ung-dung">Ứng dụng</a><a href="{g}#cach-lam">Cách làm</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
 CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
@@ -201,7 +201,7 @@ def main():
     ph = json.load(open(LUU)); B = {a['id']: ban_tai(a, ph) for a in A}
     import hashlib; v = hashlib.sha256(open('ung-dung/trang.css', 'rb').read() + open('ung-dung/trang.js', 'rb').read()).hexdigest()[:8]
     ra = {'ung-dung/index.html': trang_chu(A, B, v), **{f'ung-dung/{a["id"]}/index.html': chi_tiet(a, B[a['id']], A, v) for a in A}}
-    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '</urlset>\n'
+    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
     for p, t in ra.items(): os.makedirs(os.path.dirname(p) or '.', exist_ok=True); open(p, 'w').write(t)
     for a in A: print(a['ten'], '|', ', '.join(f'{x["may"]} {x["so"]}' for x in B[a['id']]) or 'chưa phát hành')
     if LOI: print('Có kho khai sai gioi-thieu.json: ' + ', '.join(LOI)); sys.exit(3)

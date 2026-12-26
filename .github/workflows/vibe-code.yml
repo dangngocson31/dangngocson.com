@@ -1,0 +1,35 @@
+name: Quét vibe code
+on:
+  schedule: [{ cron: '41 19 * * *' }]   # 02:41 giờ Việt Nam
+  workflow_dispatch:
+  push: { branches: [main], paths: ['nguon/vibe-code/**', '.github/workflows/vibe-code.yml'] }
+permissions: { contents: write, pages: write, actions: write }
+concurrency: { group: vibe-code }
+jobs:
+  quet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: { GITHUB_TOKEN: '${{ github.token }}', GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet requests==2.32.3
+      - name: Quét GitHub
+        id: quet
+        continue-on-error: true
+        run: python3 nguon/vibe-code/quet.py
+      - name: Dựng trang
+        run: python3 nguon/vibe-code/dung-trang.py
+      - name: Đưa lên web nếu có thay đổi
+        run: |
+          git config user.name "Phố Ứng Dụng"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vibe-code
+          if git diff --cached --quiet; then echo "Không có gì mới"; else
+            git commit -qm "Cập nhật dữ liệu vibe code"; git pull -q --rebase; git push -q
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+      - name: Giữ lịch chạy không bị GitHub tắt sau 60 ngày
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/vibe-code.yml/enable" --silent || true
+      - name: Báo lỗi nếu quét hỏng
+        if: steps.quet.outcome == 'failure'
+        run: exit 1
