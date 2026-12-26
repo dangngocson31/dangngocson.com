@@ -1,0 +1,26 @@
+{
+  "name": "Cú Học Giỏi",
+  "short_name": "Cú Học Giỏi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF7E8",
+  "theme_color": "#FFF7E8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "./?app=bevuihoc",
+  "description": "Luyện Toán, Tiếng Việt, Tiếng Anh lớp 1–5. Miễn phí, không quảng cáo, không thu thập dữ liệu.",
+  "lang": "vi"
+}
