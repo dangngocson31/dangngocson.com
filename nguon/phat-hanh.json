@@ -1,6 +1,23 @@
 {
  "bevuihoc": [
   {
+   "ngay": "2026-12-26T03:37:07Z",
+   "noi_dung": "## Có gì mới\n<!--moi-->\n- Giao diện mới dễ đọc hơn: màu nút đậm và rõ chữ, phông chữ tròn Nunito hiển thị đẹp tiếng Việt trên mọi máy.\n- Nút bấm và biểu tượng rõ ràng, dễ chạm hơn cho các con.\n<!--/moi-->\n\nBản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này. Cài đè lên bản cũ, tiến độ của con được giữ nguyên.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\n\n**Kiểm tra tệp chính chủ**\n- SHA-256 của tệp .apk: `cad7a3884852cf391de68c19ca6fbf553c1d4c060b1afa9233f4f8c9c76ee1a2`\n- SHA-256 chứng chỉ ký: `823ec837b8ff94b9f40b1756bf23de947ae19d5b1daecd11805f10cffd1152e2`\n\nHướng dẫn cài đặt và cài giọng đọc: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
+   "tep": [
+    {
+     "co": 3880035,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.15/CuHocGioi-1.0.15.aab",
+     "ten": "CuHocGioi-1.0.15.aab"
+    },
+    {
+     "co": 4054751,
+     "link": "https://github.com/future-edu-vn/bevuihoc/releases/download/v1.0.15/CuHocGioi-1.0.15.apk",
+     "ten": "CuHocGioi-1.0.15.apk"
+    }
+   ],
+   "the": "v1.0.15"
+  },
+  {
    "ngay": "2026-12-17T03:48:16Z",
    "noi_dung": "## Có gì mới\n<!--moi-->\n- Toán lớp 3 có thêm chủ đề Đếm hình: tam giác, hình chữ nhật, hình vuông, hình vẽ mới mỗi lần.\n- Khi gặp lỗi, ứng dụng mời con về trang chủ và giữ nguyên tiến độ; bố mẹ xem và gửi nhật ký lỗi trong Góc phụ huynh.\n- Thông báo ngắn không còn bị tràn màn hình điện thoại; mở ứng dụng nhanh hơn.\n<!--/moi-->\n\nBản APK cho Android. Tải tệp .apk bên dưới, mở trên điện thoại và cho phép cài từ nguồn này. Cài đè lên bản cũ, tiến độ của con được giữ nguyên.\n(Tệp .aab chỉ dùng để tải lên CH Play, không cài trực tiếp được.)\n\n**Kiểm tra tệp chính chủ**\n- SHA-256 của tệp .apk: `dea017985399f3e1b27a58bf663045b6107c6109928f965a7a445e25be3eff1f`\n- SHA-256 chứng chỉ ký: `823ec837b8ff94b9f40b1756bf23de947ae19d5b1daecd11805f10cffd1152e2`\n\nHướng dẫn cài đặt và cài giọng đọc: https://github.com/future-edu-vn/bevuihoc/blob/main/HUONG-DAN.md\n",
    "tep": [
@@ -128,6 +145,23 @@
   }
  ],
  "ghi-dau": [
+  {
+   "ngay": "2026-12-26T04:13:58Z",
+   "noi_dung": "## Có gì mới\n- Giao diện gọn và thống nhất hơn: trang chủ, Cài đặt chia thành từng nhóm rõ ràng.\n- Nút trong Album, xem ảnh, báo cáo có biểu tượng, xếp đều một hàng. Nút Xóa có màu riêng.\n- Bật, tắt tùy chọn bằng công tắc lớn. Vùng chạm rộng hơn, bấm có phản hồi.\n- Hiển thị tốt hơn khi điện thoại đặt cỡ chữ lớn.\n- Báo cáo PDF: nút Tạo PDF luôn ở cuối màn hình, chưa chọn ảnh thì được nhắc.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `1638f0f1fdd8fbde74ca526bb6b53951b292d8248aae2a3ab78f5e71be5b8a93`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
+   "tep": [
+    {
+     "co": 21513124,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.45/GhiDau-1.0.45.aab",
+     "ten": "GhiDau-1.0.45.aab"
+    },
+    {
+     "co": 21695652,
+     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.45/GhiDau-1.0.45.apk",
+     "ten": "GhiDau-1.0.45.apk"
+    }
+   ],
+   "the": "v1.0.45"
+  },
   {
    "ngay": "2026-12-25T05:24:34Z",
    "noi_dung": "## Có gì mới\n- Trang chủ mới: mở app là thấy mọi chức năng để chọn, chia theo nhóm, có ô tìm kiếm (gõ không dấu cũng được).\n- Camera chỉ bật khi chọn chụp hoặc quét. Muốn vào thẳng camera như trước: Cài đặt > Mở thẳng camera khi vào ứng dụng.\n- Chọn mẫu Công việc, Chấm công, Trước / Sau, Một dòng ngay từ trang chủ. Xem nhanh ảnh gần đây.\n- Màn hình chụp gọn hơn, có nút Trang chủ.\n- Sửa lỗi chữ trôi đè lên thanh trạng thái khi cuộn, và nhãn nút dính vào nhau.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `d093264c5850748d8ec4465ae76baf19c38d309ddbd4a446b87dfb22b495bd51`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
