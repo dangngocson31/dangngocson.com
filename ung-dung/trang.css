@@ -136,3 +136,14 @@ html.tv .lat{display:none}
 @media(min-width:761px) and (max-width:900px){.dau nav a,.dau nav button{margin-left:1rem}}
 @media(max-width:760px){.dau nav{padding-bottom:.2rem}.dau nav .hieu{order:-2}.dau nav button{order:-1;margin-left:0}.dau nav a{margin:0 1.2rem 0 0}.dau nav::before{content:"";flex-basis:100%;height:0}}
 @media(max-width:480px){.dau nav a:not(.hieu){margin-right:.75rem;font-size:.92rem}.dau nav a:nth-last-of-type(1){margin-right:0}}
+
+/* hướng dẫn cài có hình */
+[hidden]{display:none!important}
+.dan{max-width:46rem;margin-bottom:1.4rem}
+.tung-buoc{list-style:none;padding:0;margin:0 0 1.2rem}
+.tung-buoc>li{display:flex;align-items:center;margin-bottom:1.2rem;padding:0;overflow:hidden}
+.tung-buoc img{flex:none;width:54%;height:auto;display:block;border-right:2px solid var(--vien)}
+.tung-buoc>li>div{padding:1.4rem 1.6rem;min-width:0}.tung-buoc h3 span{display:block;font-size:1rem;color:var(--phu);margin-bottom:.15rem}
+.ban a{font-weight:700}
+@media (max-width:760px){.tung-buoc>li{display:block}.tung-buoc img{width:100%;border-right:0;border-bottom:2px solid var(--vien)}.tung-buoc>li>div{padding:1.1rem 1.2rem}}
+@media (max-width:480px){.muc-luc a[data-can]:not([hidden])+a:not(.ve),.muc-luc:has(a[data-can]:not([hidden])) a[href="#chuc-nang"]{display:none}.muc-luc .bo{overflow-x:auto;scrollbar-width:none}.muc-luc .ve{flex:none}}

@@ -85,6 +85,11 @@
    "may": "Android",
    "the": "^v",
    "tep": "\\.apk$"
+  },
+  {
+   "may": "iPhone",
+   "the": "^v",
+   "tep": "\\.ipa$"
   }
  ],
  "logo": "anh/ghi-dau.webp",
@@ -113,6 +118,122 @@
   {
    "tep": "anh/ghi-dau/album.webp",
    "ta": "Album ảnh đã chụp"
+  }
+ ],
+ "may_them": {
+  "iPhone": "iPhone, iPad chạy iOS 16.4 trở lên, cài qua máy tính"
+ },
+ "cai_dat": [
+  {
+   "may": "iPhone",
+   "ten": "Cài trên iPhone, iPad",
+   "dan": "Ghi Dấu chưa có trên App Store nên cần một máy tính để cài. Với Apple ID miễn phí, Apple chỉ cho ứng dụng chạy 7 ngày, sau đó phải cài lại.",
+   "buoc": [
+    {
+     "ten": "Chuẩn bị",
+     "chu": [
+      "Một máy tính Windows hoặc Mac, cáp nối iPhone, iPhone chạy iOS 16.4 trở lên.",
+      "Một Apple ID. Nên lập Apple ID riêng để cài ứng dụng, vì bạn sẽ nhập mật khẩu vào công cụ của bên thứ ba."
+     ],
+     "hinh": "anh/ghi-dau/iphone/1-chuan-bi.webp",
+     "ta": "Máy tính nối cáp với iPhone, kèm một Apple ID"
+    },
+    {
+     "ten": "Tải tệp Ghi Dấu về máy tính",
+     "chu": [
+      "Mở trang này trên máy tính, bấm Tải cho iPhone.",
+      "Giữ nguyên tệp .ipa, không giải nén."
+     ],
+     "hinh": "anh/ghi-dau/iphone/2-tai-tep.webp",
+     "ta": "Bấm nút Tải cho iPhone, nhận tệp GhiDau.ipa"
+    },
+    {
+     "ten": "Cài Sideloadly",
+     "chu": [
+      "Vào sideloadly.io, tải bản cho máy của bạn rồi cài. Các trang có tên gần giống không phải trang chính thức.",
+      "Máy Windows cần thêm iTunes và iCloud tải từ apple.com. Đang dùng bản của Microsoft Store thì gỡ ra trước."
+     ],
+     "hinh": "anh/ghi-dau/iphone/3-cai-sideloadly.webp",
+     "ta": "Trang sideloadly.io, kèm lưu ý về iTunes và iCloud trên Windows"
+    },
+    {
+     "ten": "Nối iPhone với máy tính",
+     "chu": [
+      "Cắm cáp và mở khóa iPhone.",
+      "Chọn Tin cậy khi điện thoại hỏi, rồi nhập mật mã iPhone."
+     ],
+     "hinh": "anh/ghi-dau/iphone/4-cam-cap.webp",
+     "ta": "Bảng hỏi Tin cậy máy tính này trên iPhone, chọn Tin cậy"
+    },
+    {
+     "ten": "Đưa Ghi Dấu vào iPhone",
+     "chu": [
+      "Mở Sideloadly, thả tệp .ipa vào ô bên trái và kiểm tra đúng tên iPhone.",
+      "Nhập Apple ID, bấm Start. Nhập mật khẩu và mã 6 số khi được hỏi.",
+      "Chờ đến khi Sideloadly báo Done. Giữ cáp cắm trong lúc chờ."
+     ],
+     "hinh": "anh/ghi-dau/iphone/5-keo-tep.webp",
+     "ta": "Cửa sổ Sideloadly: thả tệp, chọn iPhone, nhập Apple ID, bấm Start"
+    },
+    {
+     "ten": "Tin cậy ứng dụng",
+     "chu": [
+      "Trên iPhone, vào Cài đặt > Cài đặt chung > Quản lý VPN & thiết bị.",
+      "Chạm vào dòng có Apple ID của bạn, chọn Tin cậy."
+     ],
+     "hinh": "anh/ghi-dau/iphone/6-tin-cay.webp",
+     "ta": "Cài đặt chung, Quản lý VPN và thiết bị, chọn Apple ID, bấm Tin cậy"
+    },
+    {
+     "ten": "Bật Chế độ nhà phát triển",
+     "chu": [
+      "Vào Cài đặt > Quyền riêng tư & Bảo mật, kéo xuống cuối, mở Chế độ nhà phát triển và bật lên.",
+      "Khởi động lại iPhone. Khi máy hỏi, chọn Bật rồi nhập mật mã.",
+      "Chế độ này cho phép chạy ứng dụng ngoài App Store, nên chỉ cài ứng dụng bạn tin tưởng. Không dùng Ghi Dấu nữa thì tắt đi."
+     ],
+     "hinh": "anh/ghi-dau/iphone/7-nha-phat-trien.webp",
+     "ta": "Quyền riêng tư và Bảo mật, bật Chế độ nhà phát triển, khởi động lại"
+    },
+    {
+     "ten": "Mở Ghi Dấu",
+     "chu": [
+      "Mở Ghi Dấu ở màn hình chính, cho phép Camera, Micrô, Vị trí và Ảnh.",
+      "Mục Ảnh nên cho truy cập tất cả ảnh. Chọn giới hạn thì ảnh vẫn được lưu nhưng không có album riêng."
+     ],
+     "hinh": "anh/ghi-dau/iphone/8-mo-ung-dung.webp",
+     "ta": "Biểu tượng Ghi Dấu và trang chủ của ứng dụng"
+    },
+    {
+     "ten": "Trước khi hết 7 ngày",
+     "chu": [
+      "Cắm cáp, mở Sideloadly, bấm Start lại với đúng tệp và Apple ID cũ. Ảnh, cài đặt vẫn còn.",
+      "Sideloadly có chế độ tự gia hạn, chạy khi máy tính bật và nhìn thấy iPhone.",
+      "Đừng xóa Ghi Dấu trước khi cài lại, vì sẽ mất ảnh chỉ giữ trong Album và tệp PDF trong thư mục Ghi Dấu."
+     ],
+     "hinh": "anh/ghi-dau/iphone/9-gia-han.webp",
+     "ta": "Lịch 7 ngày, nhắc cài lại trước khi hết hạn"
+    }
+   ],
+   "khac": [
+    {
+     "ten": "Khác bản Android",
+     "muc": [
+      "PDF, Word lưu trong ứng dụng Tệp > Trên iPhone > Ghi Dấu.",
+      "Mã xác thực trên iPhone cho biết tệp có bị sửa không, chưa xác nhận được ứng dụng và thiết bị.",
+      "Sửa ghi chú sau khi chụp thì thư viện có thêm một ảnh mới, ảnh cũ vẫn còn."
+     ]
+    },
+    {
+     "ten": "Hay gặp",
+     "muc": [
+      "Báo không xác minh được ứng dụng: kiểm tra mạng, làm lại bước 6.",
+      "Báo cần Chế độ nhà phát triển: làm bước 7.",
+      "Báo quá số ứng dụng: Apple ID miễn phí chỉ giữ được 3 ứng dụng cài kiểu này, hãy gỡ bớt.",
+      "Biểu tượng còn mà không mở được: đã quá 7 ngày, làm lại bước 5."
+     ]
+    }
+   ],
+   "ghi_chu": "Hình vẽ minh họa, giản lược so với màn hình thật. Tên mục có thể khác đôi chút tùy bản iOS và Sideloadly."
   }
  ]
 }

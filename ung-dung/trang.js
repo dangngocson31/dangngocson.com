@@ -42,6 +42,7 @@
         cu.href = kq[i].link; cu.setAttribute('data-luc', kq[i].luc);
         a = document.querySelectorAll('.moi .o'); for (n = 0; n < a.length; n++) { r1 = a[n].querySelector('h3'); if (r1.textContent.indexOf(kq[i].may + ' ') !== 0 || !kq[i].moi.length) continue; r1.textContent = kq[i].may + ' ' + kq[i].so + ' · ' + ngay(kq[i].luc); r1 = a[n].querySelector('ul'); r1.innerHTML = ''; for (m = 0; m < kq[i].moi.length; m++) { cu = document.createElement('li'); cu.textContent = kq[i].moi[m]; r1.appendChild(cu); } }
       }
+      a = document.querySelectorAll('[data-can]'); for (n = 0; n < a.length; n++) for (i = 0; i < kq.length; i++) if (a[n].getAttribute('data-can') === kq[i].may) a[n].hidden = false;
       if (!doi) return;
       a = nut.querySelector('.cho'); if (a) nut.removeChild(a);
       a = (nut.parentNode).querySelector('.bm'); if (!a) return; m = [];

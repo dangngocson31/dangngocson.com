@@ -32,6 +32,8 @@ Bản web Cú Học Giỏi, do `core/build.py` của ứng dụng chép sang. Kh
 | `mien_phi` | `true` thì có tên trong dòng "Không thu tiền" |
 | `gioi_thieu`, `hop_voi`, `chuc_nang`, `huong_dan`, `luu_y` | Nội dung trang chi tiết |
 | `tai` | Danh sách `{"may":"Android","the":"^v","tep":"\\.apk$"}`: tên máy, mẫu tên thẻ, mẫu tên tệp. Bỏ trống thì tự nhận `.apk`, `.exe`, `.msi` |
+| `may_them` | `{"iPhone":"..."}`: câu thêm vào dòng thiết bị, chỉ hiện khi bản phát hành có tệp cho máy đó |
+| `cai_dat` | Hướng dẫn cài từng bước có hình cho một máy. Cả mục ẩn cho tới khi có tệp cho máy đó. Mẫu: phần iPhone của Ghi Dấu |
 | `mo_web` | `{"nhan":"Học trên web","link":"https://..."}` |
 | `logo`, `anh` | Đường dẫn ảnh trong kho ứng dụng (png, jpg, webp). `anh` là danh sách `{"tep":"...","ta":"..."}` |
 

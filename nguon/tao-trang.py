@@ -31,6 +31,8 @@ def kiem(a, nguon):
     for n in ('chuc_nang', 'huong_dan'):
         for x in a.get(n, []):
             if not x.get('ten') or not isinstance(x.get('muc' if n == 'chuc_nang' else 'buoc'), list): raise ValueError(f'{nguon}: mục "{n}" sai cấu trúc')
+    for x in a.get('cai_dat', []):
+        if not x.get('may') or not x.get('ten') or not x.get('buoc') or any(not b.get('ten') or not isinstance(b.get('chu'), list) for b in x['buoc']): raise ValueError(f'{nguon}: mục "cai_dat" sai cấu trúc')
     for t in a.get('tai', []): re.compile(t.get('tep', '')); re.compile(t.get('the', ''))
     w = a.get('mo_web')
     if w and not str(w.get('link', '')).startswith('https://'): raise ValueError(f'{nguon}: mo_web phải là https')
@@ -43,6 +45,9 @@ def anh_ve(a, kho, nhanh):
         d = tai(f'https://raw.githubusercontent.com/{CHU}/{kho}/{nhanh}/{urllib.parse.quote(p)}', tran); r = f'anh/{ten}{duoi}'
         os.makedirs(os.path.dirname('ung-dung/' + r), exist_ok=True); open('ung-dung/' + r, 'wb').write(d); return r
     if a.get('logo'): a['logo'] = mot(a['logo'], a['id'], 600_000)
+    for c in a.get('cai_dat', []):
+        for i, x in enumerate(c['buoc'], 1):
+            if x.get('hinh'): x['hinh'] = mot(x['hinh'], f"{a['id']}/cai-{re.sub('[^a-z]', '', c['may'].lower())}-{i}", 600_000)
     for i, x in enumerate(a.get('anh', []), 1): x['tep'] = mot(x['tep'], f"{a['id']}/kho-{i}", 1_500_000)
 
 def cap_nhat():
@@ -130,26 +135,38 @@ def o(l, k): return f'<div class="cot c{len(l)}">' + ''.join(f'<div class="o"><h
 def muc(t, n, them='', id='', nut=''): return f'<section class="muc le"{f" id={id}" if id else ""}><div class="bo"><div class="dong"><h2>{t}</h2>{nut}</div>{n}{them}</div></section>\n'
 def buoc(l): return '<div class="xep">' + ''.join(f'<details class="o"{" open" if i == 0 else ""}><summary><h3>{e(x["ten"])}</h3></summary>{ds(x["buoc"], "ol")}</details>' for i, x in enumerate(l)) + '</div>'
 
+def an(may, b): return f' data-can="{e(may)}"' + ('' if any(x['may'] == may for x in b) else ' hidden')
+def cai_hinh(c, b, g):
+    """Hướng dẫn cài có hình cho một loại máy. Máy đó chưa có bản tải thì ẩn, trang.js tự hiện khi thấy bản mới."""
+    n = ''
+    for i, x in enumerate(c['buoc'], 1):
+        h = ''
+        if x.get('hinh'): w, k = kich('ung-dung/' + x['hinh']); h = f'<img src="{g}{e(x["hinh"])}" width="{w}" height="{k}" alt="{e(x.get("ta", ""))}" loading="lazy">'
+        n += f'<li class="o">{h}<div><h3><span>Bước {i}</span> {e(x["ten"])}</h3>{ds(x["chu"])}</div></li>'
+    return f'<section class="muc le" id="cai-{re.sub("[^a-z]", "", c["may"].lower())}"{an(c["may"], b)}><div class="bo"><h2>{e(c["ten"])}</h2>' + (f'<p class="dan">{e(c["dan"])}</p>' if c.get('dan') else '') + f'<ol class="tung-buoc">{n}</ol>' + (o(c['khac'], 'muc') if c.get('khac') else '') + (f'<p class="nho">{e(c["ghi_chu"])}</p>' if c.get('ghi_chu') else '') + '</div></section>\n'
+
 def chi_tiet(a, b, tat_ca, v):
     import segno
     g = '../'; link = f'{WEB}{a["id"]}/'
     h = DAU.format(tieu_de=e(f'{a["ten"]}: {a["viec"][0].lower() + a["viec"][1:]}'), mo_ta=e(a['mo_ta']), link=link, web=WEB, g=g, v=v, lop='trang2') + NAV.format(g=g)
     ban = ' · '.join(f'{x["may"]} {x["so"]}, {x["ngay"]}, {x["nang"]}' for x in b)
     qr = f'<div class="qr">{segno.make(link, error="m").svg_inline(border=2, omitsize=True)}<span>Quét bằng điện thoại để mở trang này</span></div>'
+    them_may = ''.join(f'<span{an(m, b)}><br>{e(t)}. <a href="#cai-{re.sub("[^a-z]", "", m.lower())}">Xem cách cài</a></span>' for m, t in a.get('may_them', {}).items())
     logo = f'<img src="{g}{e(a["logo"])}" alt="">' if a.get('logo') else ''
     kt = [(x, kich('ung-dung/' + x['tep'])) for x in a.get('anh', [])]; ngang = sum(w > c for _, (w, c) in kt) * 2 > len(kt)
     ngo = f'<img class="ngo" src="{g}{e(kt[0][0]["tep"])}" width="{kt[0][1][0]}" height="{kt[0][1][1]}" alt="">' if kt and not ngang else ''
     h += f'''<main id="noi-dung"><section class="mat le"><div class="bo"><a class="lui" href="{g}#{a['id']}">‹ Về phố</a><div class="hai"><div class="tom">
 <div class="ten">{logo}<h1>{e(a['ten'])}</h1></div><p class="viec">{e(a['viec'])}</p><p>{e(a.get('gioi_thieu') or a['mo_ta'])}</p><div id="tai">{nut_tai(a, b)}
-<p class="ban">{e(a['may'])}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p></div></div>{ngo}{qr}</div></div></section>
+<p class="ban">{e(a['may'])}{them_may}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p></div></div>{ngo}{qr}</div></div></section>
 '''
     m = [dict(ten=f'{x["may"]} {x["so"]} · {x["ngay"]}', muc=x['moi']) for x in b if x['moi']]
-    ml = [(i, t) for i, t, co in (('chuc-nang', 'Chức năng', a.get('chuc_nang')), ('huong-dan', 'Hướng dẫn', a.get('huong_dan')), ('luu-y', 'Lưu ý', b or a.get('hop_voi') or a.get('luu_y') or not a.get('mo_web')), ('ban-moi', 'Bản mới', m)) if co]
-    h += '<nav class="muc-luc le" aria-label="Các phần trong trang"><div class="bo">' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in ml) + (f'<a class="ve" href="#tai">{"Tải về" if b else "Mở"}</a>' if b or a.get('mo_web') else '') + '</div></nav>\n'
+    ml = [(i, t) for i, t, co in (('chuc-nang', 'Chức năng', a.get('chuc_nang')), ('huong-dan', 'Hướng dẫn', a.get('huong_dan')), *((f'cai-{re.sub("[^a-z]", "", c["may"].lower())}', 'Cài ' + c['may'], c) for c in a.get('cai_dat', [])), ('luu-y', 'Lưu ý', b or a.get('hop_voi') or a.get('luu_y') or not a.get('mo_web')), ('ban-moi', 'Bản mới', m)) if co]
+    h += '<nav class="muc-luc le" aria-label="Các phần trong trang"><div class="bo">' + ''.join(f'<a href="#{i}"{an(t[4:], b) if i.startswith("cai-") else ""}>{t}</a>' for i, t in ml) + (f'<a class="ve" href="#tai">{"Tải về" if b else "Mở"}</a>' if b or a.get('mo_web') else '') + '</div></nav>\n'
     if a.get('anh'):
         h += muc('Ứng dụng trông thế nào', f'<div class="anh{" ngang" if ngang else ""}" tabindex="0" role="group" aria-label="Ảnh màn hình">' + ''.join(f'<figure><img src="{g}{e(x["tep"])}" width="{w}" height="{c}" alt="{e(x["ta"])}"{" loading=lazy" if i > 2 else ""}><figcaption>{e(x["ta"])}</figcaption></figure>' for i, (x, (w, c)) in enumerate(kt)) + '</div>', f'<p class="nho">{e(a["ghi_chu_anh"])}</p>' if a.get('ghi_chu_anh') else '', nut='<div class="lat" hidden><button type="button" aria-label="Xem ảnh trước">‹</button><button type="button" aria-label="Xem ảnh tiếp">›</button></div>')
     if a.get('chuc_nang'): h += muc('Làm được gì', o(a['chuc_nang'], 'muc'), id='chuc-nang')
     if a.get('huong_dan'): h += muc('Dùng như thế nào', buoc(a['huong_dan']), id='huong-dan')
+    for c in a.get('cai_dat', []): h += cai_hinh(c, b, g)
     cai = []
     if any(x['may'] == 'Android' for x in b): cai.append(dict(ten='Cài trên Android', buoc=['Mở trang này bằng điện thoại, bấm Tải cho Android.', 'Mở tệp vừa tải. Nếu máy hỏi, cho phép trình duyệt cài ứng dụng từ nguồn này.', 'Máy có thể cảnh báo vì ứng dụng chưa có trên CH Play. Chỉ cài tệp tải từ trang này.']))
     hop = [dict(ten='Hợp với ai', muc=a['hop_voi'])] if a.get('hop_voi') else []
