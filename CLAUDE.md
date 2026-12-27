@@ -10,6 +10,13 @@ Trang giới thiệu ứng dụng (`/ung-dung/`), Tổng hợp vibe code (`/vibe
 - Không sửa tay `index.html` trong `ung-dung/`, `vibe-code/`, `bevuihoc/`: đều do công cụ sinh ra.
 - Giữ kiểu Phố nhỏ, phông Phudu và Be Vietnam Pro, màu đã chốt.
 
+## Khi anh Sơn báo lỗi trong đoạn chat
+Anh báo lỗi ngay trong chat của từng ứng dụng, không tự điền bảng việc. Phiên chat nhận lỗi phải:
+1. Đọc bảng việc (tab `BangViec`, địa chỉ ở hồ sơ Project số 15). Việc cùng loại đang "Đang làm" thì nối vào, không sửa song song hai nơi.
+2. Lỗi văng ứng dụng, mất dữ liệu, hoặc anh cần ngay: sửa luôn trong chat, ghi một dòng "Đang làm", xong đổi thành "Xong".
+3. Lỗi khác: ghi một dòng "Agent", "Chờ làm" kèm máy, phiên bản, cách gặp lỗi, rồi báo anh mã việc. Tác vụ hằng ngày sẽ làm.
+4. Trước khi kết thúc: cập nhật hồ sơ Project của ứng dụng, để đoạn chat sau đọc là nắm được.
+
 ## Quyền của agent
 **Tự làm:** sửa lỗi đã tìm ra nguyên nhân trong mã, thêm bài thử, cập nhật tài liệu.
 
