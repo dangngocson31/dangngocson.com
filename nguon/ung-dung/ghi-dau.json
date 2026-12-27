@@ -7,7 +7,7 @@
  "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên.",
  "may": "Android 7 trở lên, 8 ngôn ngữ",
  "dang_lam": {
-  "iPhone": "Chưa có thời điểm phát hành."
+  "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
  },
  "gioi_thieu": "Máy ảnh in giờ, ngày và địa điểm lên ảnh ngay khi chụp, kèm bộ quét giấy tờ và xử lý PDF. Ảnh được xử lý trên điện thoại, không cần tài khoản.",
  "hop_voi": [
@@ -77,10 +77,10 @@
   }
  ],
  "luu_y": [
-  "Ngày giờ, tọa độ, địa chỉ do ứng dụng tự ghi, độ chính xác phụ thuộc vào định vị của máy. Trong ứng dụng không có chỗ sửa các mục này.",
-  "Dấu trên ảnh để ghi chép, không thay chứng cứ pháp lý. Chữ ký tay trên PDF không phải chữ ký số.",
-  "Zalo, Messenger nén ảnh sẽ làm mất mã xác thực. Nên gửi dạng tệp hoặc đưa vào báo cáo PDF.",
-  "Ảnh chỉ giữ trong Album sẽ mất khi gỡ ứng dụng."
+  "Ngày giờ, tọa độ, địa chỉ do ứng dụng tự ghi, độ chính xác phụ thuộc vào định vị của máy. Các mục này không chỉnh tay được, để ảnh giữ đúng lúc chụp.",
+  "Dấu trên ảnh giúp bạn ghi chép và đối chiếu, chưa thay được chứng cứ pháp lý. Chữ ký tay trên PDF cũng khác với chữ ký số.",
+  "Zalo, Messenger thường nén ảnh nên mã xác thực bị mất. Bạn gửi dạng tệp hoặc đưa vào báo cáo PDF để giữ mã.",
+  "Trước khi gỡ ứng dụng, bạn nhớ lưu ảnh trong Album ra ngoài."
  ],
  "tai": [
   {

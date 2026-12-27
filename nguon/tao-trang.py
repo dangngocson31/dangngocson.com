@@ -133,7 +133,7 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
 '''
 NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="{g}">Phố Ứng Dụng</a>
-<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Lưu ý</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
+<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Đôi lời</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
 CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
@@ -188,7 +188,7 @@ def chi_tiet(a, b, tat_ca, v):
     cai = []
     if any(x['may'] == 'Android' for x in b): cai.append(dict(ten='Cài trên Android', buoc=['Mở trang này bằng điện thoại, bấm Tải cho Android.', 'Mở tệp vừa tải. Nếu máy hỏi, cho phép trình duyệt cài ứng dụng.', 'Máy có thể cảnh báo vì ứng dụng chưa có trên CH Play. Chỉ cài tệp tải từ trang này.']))
     hop = [dict(ten='Hợp với ai', muc=a['hop_voi'])] if a.get('hop_voi') else []
-    lu = (['Ứng dụng đang thử nghiệm, chưa có bản phát hành để tải.'] if not b and not a.get('mo_web') else []) + a.get('luu_y', [])
+    lu = (['Ứng dụng đang được thử nghiệm. Khi có bản tải, nút tải nằm ngay đầu trang này.'] if not b and not a.get('mo_web') else []) + a.get('luu_y', [])
     k = [f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x.get("muc") or x["buoc"], "ul" if "muc" in x else "ol")}</div>' for x in hop + cai + ([dict(ten='Cần biết', muc=lu)] if lu else [])]
     if k: h += muc('Trước khi tải' if b else 'Nên biết trước', f'<div class="cot c{len(k)}">' + ''.join(k) + '</div>', id='luu-y')
     if m: h += muc('Có gì mới', '<div class="moi">' + o(m, 'muc') + '</div>', id='ban-moi')
@@ -229,10 +229,10 @@ def trang_chu(A, B, v):
 <div class="den toi" aria-hidden="true">{den}</div><div class="cuon"><div class="day">{nha}</div><div class="he"></div></div><div class="duong"></div></section>
 <section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="{lop}">
 {the}</div></div></section>
-<section id="cach-lam" class="ba le"><div class="bo"><h2>Trước khi dùng</h2>
-<div><h3>Chi phí</h3><p>Các ứng dụng đã phát hành hiện tải về không mất tiền. Cách tính phí có thể thay đổi ở các bản sau.</p></div>
-<div><h3>Đang hoàn thiện</h3><p>Ứng dụng do cá nhân phát triển, có thể còn lỗi. Nên sao lưu dữ liệu quan trọng trước khi dùng.</p></div>
-<div><h3>Góp ý</h3><p>Gặp lỗi hoặc cần thêm chức năng, gửi email cho Đặng Ngọc Sơn theo địa chỉ ở cuối trang.</p></div></div></section></main>
+<section id="cach-lam" class="ba le"><div class="bo"><h2>Đôi lời với bạn</h2>
+<div><h3>Mời bạn dùng thử</h3><p>Những ứng dụng đã có nút tải, bạn cứ tải về dùng thử, thấy hợp thì giữ lại.</p></div>
+<div><h3>Vẫn đang hoàn thiện</h3><p>Ứng dụng do một người làm nên khó tránh thiếu sót. Dữ liệu quan trọng, bạn nhớ sao lưu trước cho yên tâm.</p></div>
+<div><h3>Rất mong bạn góp ý</h3><p>Gặp lỗi hay muốn có thêm chức năng, bạn nhắn cho Đặng Ngọc Sơn qua email ở cuối trang.</p></div></div></section></main>
 ''' + CUOI.format(g='', v=v, chu=CHU)
 
 LOI = []

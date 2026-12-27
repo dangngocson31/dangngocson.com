@@ -65,10 +65,10 @@
   }
  ],
  "luu_y": [
-  "Mức cải thiện tùy từng máy.",
-  "Tệp đã xóa và ứng dụng đã gỡ không khôi phục được. Các thay đổi khác có mục Hoàn tác, nhưng nên sao lưu dữ liệu quan trọng trước khi làm.",
-  "Chế độ Tự động trên Android phải kết nối lại Shizuku mỗi khi khởi động lại máy.",
-  "Khi có lỗi, ứng dụng hỏi trước khi gửi báo lỗi."
+  "Mỗi máy một khác, nên kết quả cũng tùy từng máy.",
+  "Bạn nhớ xem kỹ trước khi dọn, vì tệp đã xóa và ứng dụng đã gỡ không lấy lại được. Các thay đổi khác có mục Hoàn tác. Dữ liệu quan trọng nên sao lưu trước cho yên tâm.",
+  "Dùng chế độ Tự động trên Android, bạn kết nối lại Shizuku mỗi khi khởi động lại máy.",
+  "Khi có lỗi, ứng dụng hỏi ý bạn trước khi gửi báo lỗi."
  ],
  "tai": [
   {

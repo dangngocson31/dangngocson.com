@@ -7,7 +7,7 @@
  "mo_ta": "Cắt ghép, thêm chữ, hiệu ứng, chuyển cảnh. Bản Windows tự tạo được phụ đề tiếng Việt.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
-  "iPhone": "Chưa có thời điểm phát hành."
+  "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
  },
  "gioi_thieu": "Phần mềm dựng video trên máy tính và điện thoại. Cắt ghép, phụ đề tự động và xuất video chạy ngay trên máy. Phông chữ có đủ dấu tiếng Việt.",
  "hop_voi": [
@@ -61,10 +61,10 @@
   }
  ],
  "luu_y": [
-  "Bản Android chưa có phụ đề tự động, tách người và chống rung.",
+  "Phụ đề tự động, tách người và chống rung hiện có trên bản Windows.",
   "Tạo ảnh, video bằng AI và dịch phụ đề cần khóa API của bạn. Khi dùng, nội dung được gửi tới dịch vụ bạn chọn.",
-  "Phụ đề tự động cần đọc lại, nhất là tên riêng và con số. Lần đầu cần mạng để tải bộ nhận dạng.",
-  "Máy không có card đồ họa vẫn xuất được nhưng chậm, xem trước hiệu ứng có thể giật."
+  "Bạn nên đọc lại phụ đề tự động một lượt, nhất là tên riêng và con số. Lần đầu cần mạng để tải bộ nhận dạng.",
+  "Máy không có card đồ họa vẫn dùng được, chỉ là xuất video lâu hơn và xem trước hiệu ứng có thể chưa mượt."
  ],
  "tai": [
   {
