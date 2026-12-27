@@ -7,12 +7,12 @@
  "mo_ta": "Nghe nhạc trên máy, ổ mạng và Drive trong một thư viện. Có lời bài hát, cân âm, radio các nước.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
-  "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Windows và Android chạy ổn định."
+  "iPhone": "Bản iPhone, iPad đang phát triển, chưa có thời điểm phát hành."
  },
  "gioi_thieu": "Nhạc chất lượng cao thường nằm rải rác trên ổ cứng, Drive và nhiều liên kết khác nhau. Trong Veo gom về một thư viện có ảnh bìa, có lời, tìm được cả khi gõ không dấu.",
  "hop_voi": [
   "Người nghe nhạc lossless, có bộ sưu tập riêng",
-  "Người hay nhận album qua liên kết hoặc nhóm Telegram",
+  "Người hay nhận nhạc qua liên kết",
   "Người thích nghe radio các nước"
  ],
  "chuc_nang": [
@@ -28,8 +28,7 @@
   {
    "ten": "Gom nhạc",
    "muc": [
-    "Tải từ Google Drive, MediaFire, Dropbox, MEGA, transfer.it và liên kết trực tiếp",
-    "Lấy album từ Telegram kèm ảnh bìa",
+    "Tải từ liên kết: Google Drive, MediaFire, Dropbox, MEGA, transfer.it, Telegram, liên kết trực tiếp",
     "Tự giải nén, nhớ mật khẩu, tạm dừng rồi tải tiếp"
    ]
   },
@@ -37,7 +36,7 @@
    "ten": "Chỉ có trên Windows",
    "muc": [
     "Chuyển đổi định dạng, sửa thông tin và ảnh bìa",
-    "Tìm bài trùng, xem phổ âm để nhận biết nhạc lossless giả",
+    "Tìm bài trùng, xem phổ âm để tham khảo chất lượng tệp",
     "Phát YouTube, trình phát thu nhỏ"
    ]
   }
@@ -53,8 +52,9 @@
   }
  ],
  "luu_y": [
-  "Để dùng Telegram, bạn cần lấy mã kết nối riêng tại my.telegram.org.",
-  "Chỉ tải nhạc bạn có quyền sử dụng. YouTube chỉ phát, không tải."
+  "Chỉ tải nội dung bạn có quyền sử dụng. YouTube chỉ phát, không tải.",
+  "Liên kết Telegram cần mã kết nối riêng, lấy tại my.telegram.org. Trong Veo không phải ứng dụng của Telegram.",
+  "Tải được hay không còn tùy vào nơi lưu tệp."
  ],
  "tai": [
   {

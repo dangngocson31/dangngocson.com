@@ -1,14 +1,13 @@
 {
  "id": "ghi-dau",
- "mien_phi": true,
  "thu_tu": 2,
  "kho": "ghi-dau",
  "ten": "Ghi Dấu",
  "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
- "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.",
+ "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên.",
  "may": "Android 7 trở lên, 8 ngôn ngữ",
  "dang_lam": {
-  "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Android chạy ổn định. Hiện chưa có bản để tải."
+  "iPhone": "Bản iPhone, iPad đang phát triển, chưa có thời điểm phát hành."
  },
  "gioi_thieu": "Máy ảnh in giờ, ngày và địa điểm lên ảnh ngay khi chụp, kèm bộ quét giấy tờ và xử lý PDF. Ảnh được xử lý trên điện thoại, không cần tài khoản.",
  "hop_voi": [
@@ -20,7 +19,7 @@
   {
    "ten": "Một trang chủ cho mọi việc",
    "muc": [
-    "Mở ứng dụng là thấy mọi chức năng, chia theo nhóm",
+    "Các chức năng xếp theo nhóm ngay khi mở ứng dụng",
     "Ô tìm kiếm, gõ không dấu cũng được",
     "Camera chỉ bật khi bạn chọn chụp hoặc quét"
    ]
@@ -78,7 +77,7 @@
   }
  ],
  "luu_y": [
-  "Ngày giờ, tọa độ, địa chỉ do ứng dụng tự ghi và không sửa được.",
+  "Ngày giờ, tọa độ, địa chỉ do ứng dụng tự ghi, độ chính xác phụ thuộc vào định vị của máy. Trong ứng dụng không có chỗ sửa các mục này.",
   "Dấu trên ảnh để ghi chép, không thay chứng cứ pháp lý. Chữ ký tay trên PDF không phải chữ ký số.",
   "Zalo, Messenger nén ảnh sẽ làm mất mã xác thực. Nên gửi dạng tệp hoặc đưa vào báo cáo PDF.",
   "Ảnh chỉ giữ trong Album sẽ mất khi gỡ ứng dụng."
@@ -209,7 +208,7 @@
     {
      "ten": "Trước khi hết 7 ngày",
      "chu": [
-      "Cắm cáp, mở Sideloadly, bấm Start lại với đúng tệp và Apple ID cũ. Ảnh, cài đặt vẫn còn.",
+      "Cắm cáp, mở Sideloadly, bấm Start lại với đúng tệp và Apple ID cũ. Nên lưu ảnh ra ngoài trước khi cài lại.",
       "Sideloadly có chế độ tự gia hạn, chạy khi máy tính bật và nhìn thấy iPhone.",
       "Đừng xóa Ghi Dấu trước khi cài lại, vì sẽ mất ảnh chỉ giữ trong Album và tệp PDF trong thư mục Ghi Dấu."
      ],

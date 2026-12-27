@@ -7,13 +7,13 @@
  "mo_ta": "Cắt ghép, thêm chữ, hiệu ứng, chuyển cảnh. Bản Windows tự tạo được phụ đề tiếng Việt.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
-  "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Windows và Android chạy ổn định."
+  "iPhone": "Bản iPhone, iPad đang phát triển, chưa có thời điểm phát hành."
  },
- "gioi_thieu": "Phần mềm dựng video trên máy tính và điện thoại. Cắt ghép, phụ đề tự động và xuất video đều chạy trên máy, không phải đưa video lên mạng. Phông chữ có đủ dấu tiếng Việt.",
+ "gioi_thieu": "Phần mềm dựng video trên máy tính và điện thoại. Cắt ghép, phụ đề tự động và xuất video chạy ngay trên máy. Phông chữ có đủ dấu tiếng Việt.",
  "hop_voi": [
   "Người làm video gia đình, bán hàng, dạy học",
   "Người cần phụ đề tiếng Việt mà không muốn gõ từng câu",
-  "Người không muốn đưa video riêng tư lên dịch vụ trực tuyến"
+  "Người muốn dựng video ngay trên máy của mình"
  ],
  "chuc_nang": [
   {

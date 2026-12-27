@@ -133,7 +133,7 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
 '''
 NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="{g}">Phố Ứng Dụng</a>
-<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Cam kết</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
+<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Lưu ý</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
 CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
@@ -223,17 +223,16 @@ def trang_chu(A, B, v):
         the += f'''<article class="uv" id="{a['id']}"><h3 style="background:{n};color:{c}">{e(a['ten'])}{f'<img src="{e(a["logo"])}" alt="" width="48" height="48">' if a.get('logo') else ''}</h3>
 <div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}<span class="bm">{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</span>{dang_lam(a)}</p>{nut_tai(a, b, True)}</div><a class="xem" href="{a['id']}/" aria-label="Xem thêm về {e(a['ten'])}: chức năng, hướng dẫn"><span>Xem thêm chức năng, hướng dẫn</span><span aria-hidden="true">›</span></a></article>
 '''
-    mp = [a['ten'] for a in A if B[a['id']] and a.get('mien_phi')]
     lop = 'the' + {1: ' du1', 2: ' du2'}.get(len(A) % 3, '') + (' le2' if len(A) % 2 else '')
     return DAU.format(tieu_de='Phố Ứng Dụng', mo_ta=e(ta), link=WEB, web=WEB, g='', v=v, lop='') + NAV.format(g='./') + f'''<main id="noi-dung"><section class="pho">{open('nguon/nha/troi.html').read()}
 <div class="loi le"><h1>Ứng dụng nhỏ cho việc hằng ngày</h1><p>Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Mời bạn dạo một vòng phố.</p></div>
 <div class="den toi" aria-hidden="true">{den}</div><div class="cuon"><div class="day">{nha}</div><div class="he"></div></div><div class="duong"></div></section>
 <section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="{lop}">
 {the}</div></div></section>
-<section id="cach-lam" class="ba le"><div class="bo"><h2>Ba điều giữ với bà con</h2>
-<div><h3>Miễn phí</h3><p>{e(', '.join(mp[:-1]) + ' và ' + mp[-1] if len(mp) > 1 else ''.join(mp))} không thu tiền, không quảng cáo.</p></div>
-<div><h3>Hỏi trước khi gửi</h3><p>Nhẹ Tênh và Ghi Dấu chỉ gửi báo lỗi khi bạn đồng ý. Cú Học Giỏi không thu thập dữ liệu của trẻ.</p></div>
-<div><h3>Có tên người làm</h3><p>Đặng Ngọc Sơn phát triển và nhận góp ý qua email ở cuối trang.</p></div></div></section></main>
+<section id="cach-lam" class="ba le"><div class="bo"><h2>Trước khi dùng</h2>
+<div><h3>Chi phí</h3><p>Các ứng dụng đã phát hành hiện tải về không mất tiền. Cách tính phí có thể thay đổi ở các bản sau.</p></div>
+<div><h3>Đang hoàn thiện</h3><p>Ứng dụng do cá nhân phát triển, có thể còn lỗi. Nên sao lưu dữ liệu quan trọng trước khi dùng.</p></div>
+<div><h3>Góp ý</h3><p>Gặp lỗi hoặc cần thêm chức năng, gửi email cho Đặng Ngọc Sơn theo địa chỉ ở cuối trang.</p></div></div></section></main>
 ''' + CUOI.format(g='', v=v, chu=CHU)
 
 LOI = []

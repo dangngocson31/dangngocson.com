@@ -29,7 +29,6 @@ Bản web Cú Học Giỏi, do `core/build.py` của ứng dụng chép sang. Kh
 |---|---|
 | `id`, `ten`, `viec`, `mo_ta`, `may` | Bắt buộc. `id` là đường dẫn, ví dụ `ghi-dau` |
 | `thu_tu` | Vị trí trên phố, số nhỏ đứng trước |
-| `mien_phi` | `true` thì có tên trong dòng "Không thu tiền" |
 | `gioi_thieu`, `hop_voi`, `chuc_nang`, `huong_dan`, `luu_y` | Nội dung trang chi tiết |
 | `tai` | Danh sách `{"may":"Android","the":"^v","tep":"\\.apk$"}`: tên máy, mẫu tên thẻ, mẫu tên tệp. Bỏ trống thì tự nhận `.apk`, `.exe`, `.msi` |
 | `may_them` | `{"iPhone":"..."}`: câu thêm vào dòng thiết bị, chỉ hiện khi bản phát hành có tệp cho máy đó |
