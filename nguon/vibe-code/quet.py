@@ -23,19 +23,19 @@ LOAI = set(json.load(open(os.path.join(GOC, 'loai-tru.json'), encoding='utf8')))
 CAM = re.compile(r'hentai|porn|nsfw|\bxxx\b|\bsex|onlyfans|crack(ed)?\b|keygen|bypass|exploit|\bpoc\b|cve-\d|selfbot|trial reset|\bdpi\b|jailbreak|pirac|spyware|stalkerware|shadowrocket', re.I)
 
 LINH_VUC = [
- ('bds', 'Quản lý BĐS / đô thị', ['property management', 'building management']),
+ ('bds', 'Bất động sản, đô thị', ['property management', 'building management']),
  ('field', 'Vận hành hiện trường', ['inspection checklist', 'field service']),
- ('crm', 'CRM & CSKH', ['crm', 'helpdesk ticket']),
- ('fin', 'Tài chính – ngân sách', ['expense tracker', 'invoice generator']),
- ('auto', 'Năng suất & tự động hóa', ['workflow automation', 'ocr']),
- ('dash', 'Dashboard & dữ liệu', ['analytics dashboard', 'google sheets']),
+ ('crm', 'Chăm sóc khách hàng', ['crm', 'helpdesk ticket']),
+ ('fin', 'Tài chính, ngân sách', ['expense tracker', 'invoice generator']),
+ ('auto', 'Năng suất, tự động hóa', ['workflow automation', 'ocr']),
+ ('dash', 'Bảng theo dõi, dữ liệu', ['analytics dashboard', 'google sheets']),
  ('edu', 'Giáo dục', ['flashcard', 'language learning']),
  ('hr', 'Nhân sự', ['attendance', 'hr management']),
- ('life', 'Tiện ích cá nhân / gia đình', ['habit tracker', 'parental control']),
- ('fun', 'Giải trí & game', ['browser game', 'game']),
- ('media', 'Video & đa phương tiện', ['video player', 'video editor']),
- ('audio', 'Âm thanh & nhạc', ['music player', 'audio editor']),
- ('img', 'Hình ảnh & đồ họa', ['image editor', 'background removal']),
+ ('life', 'Tiện ích cá nhân, gia đình', ['habit tracker', 'parental control']),
+ ('fun', 'Giải trí, trò chơi', ['browser game', 'game']),
+ ('media', 'Video, đa phương tiện', ['video player', 'video editor']),
+ ('audio', 'Âm thanh, nhạc', ['music player', 'audio editor']),
+ ('img', 'Hình ảnh, đồ họa', ['image editor', 'background removal']),
 ]
 VN_CHU_DE = [
  ('bds', r'real estate|property|bất động sản|building management|apartment|chung cư|tenant'),
@@ -114,8 +114,12 @@ def xem(it):
 def hop_le(it):
     return it['full_name'] not in LOAI and not CAM.search(it['full_name'] + ' ' + (it.get('description') or '') + ' ' + ' '.join(it.get('topics', [])))
 
+def nghi_ngo(o):
+    """Nhiều sao mà không ai sao chép: thường là kho mua sao, lấy tên phần mềm thương mại để mời tải tệp."""
+    return o['s'] >= 80 and o['f'] == 0 and o['v'] != 'cao'
+
 def chay(ds):
-    with ThreadPoolExecutor(16) as ex: return list(ex.map(xem, ds))
+    with ThreadPoolExecutor(16) as ex: return [x for x in ex.map(xem, ds) if not nghi_ngo(x[0])]
 
 def main():
     ra = {'date': datetime.date.today().isoformat(), 'since': TU, 'cats': [], 'env': 0}

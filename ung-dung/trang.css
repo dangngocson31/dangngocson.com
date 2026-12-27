@@ -149,3 +149,4 @@ html.tv .lat{display:none}
 @media (max-width:480px){.muc-luc a[data-can]:not([hidden])+a:not(.ve),.muc-luc:has(a[data-can]:not([hidden])) a[href="#chuc-nang"]{display:none}.muc-luc .bo{overflow-x:auto;scrollbar-width:none}.muc-luc .ve{flex:none}}
 /* Máy đang phát triển, chưa có bản để tải */
 .dl{display:block;margin-top:.6rem;padding-left:.8rem;border-left:4px solid var(--v1);color:var(--chu);font-size:.92rem;max-width:40rem}.dl b{font-weight:700}
+.o,.o li,.mat p{overflow-wrap:break-word;overflow-wrap:anywhere;min-width:0}

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tổng hợp vibe code – Phố Ứng Dụng</title>
-<meta name="description" content="Tổng hợp và chấm điểm các ứng dụng làm bằng AI (vibe code) trên GitHub, chia theo 13 lĩnh vực, có mục riêng cho tác giả Việt Nam. Dữ liệu tự cập nhật hằng ngày.">
+<title>Tổng hợp vibe code | Phố Ứng Dụng</title>
+<meta name="description" content="Tổng hợp và chấm điểm các dự án có dấu hiệu làm bằng AI (vibe code) trên GitHub, chia theo 13 lĩnh vực, có mục riêng cho tác giả Việt Nam. Cập nhật hằng ngày.">
 <link rel="canonical" href="https://dangngocson.com/vibe-code/">
-<meta property="og:title" content="Tổng hợp vibe code – Phố Ứng Dụng"><meta property="og:description" content="Ứng dụng làm bằng AI trên GitHub: dấu hiệu AI, điểm chất lượng, cảnh báo rủi ro, tác giả Việt Nam.">
+<meta property="og:title" content="Tổng hợp vibe code | Phố Ứng Dụng"><meta property="og:description" content="Dự án có dấu hiệu làm bằng AI trên GitHub: điểm chất lượng, lưu ý trước khi dùng, tác giả Việt Nam.">
 <meta property="og:url" content="https://dangngocson.com/vibe-code/"><meta property="og:image" content="https://dangngocson.com/ung-dung/anh/chia-se.jpg">
 <link rel="icon" type="image/svg+xml" href="/ung-dung/anh/bieu-tuong.svg">
 <script>(function(){var r=document.documentElement,v;try{v=localStorage.getItem('pho-nen')}catch(e){}
@@ -66,7 +66,7 @@ button,summary,select{cursor:pointer}
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav>
 <section class="mo-dau">
 <h1 class="hieu">Vibe code trên GitHub</h1>
-<p>Ứng dụng làm bằng AI, chia theo lĩnh vực, có chấm điểm và mục riêng cho tác giả Việt Nam. Cập nhật hằng ngày.</p>
+<p>Vibe code là làm phần mềm bằng cách mô tả yêu cầu để AI viết mã. Trang này gom các dự án như vậy theo lĩnh vực, có chấm điểm và mục riêng cho tác giả Việt Nam.</p>
 <form class="tim" id="tim" role="search"><label for="q" class="an">Tìm dự án</label><input id="q" type="search" placeholder="Tìm theo tên, công dụng, ngôn ngữ…" autocomplete="off"><button type="submit" aria-label="Tìm">Tìm</button></form>
 <div class="so" id="tong"></div>
 </section>
@@ -97,7 +97,7 @@ button,summary,select{cursor:pointer}
 <div class="hang">
 <h2 class="hieu" id="ttl">Tất cả lĩnh vực</h2>
 <div class="chon">
-<label>Dấu hiệu AI<select id="fv"><option value="cao">Rõ ràng</option><option value="tb">Rõ + có thể</option><option value="all">Tất cả</option></select></label>
+<label>Dấu hiệu AI<select id="fv"><option value="cao">Rõ ràng</option><option value="tb">Rõ ràng và có thể có</option><option value="all">Tất cả</option></select></label>
 <label>Xếp theo<select id="so"><option value="q">Điểm cao</option><option value="s">Nhiều sao</option><option value="p">Mới cập nhật</option><option value="c">Mới tạo</option></select></label>
 <label>Sổ tay<select id="fs"><option value="">Tất cả</option><option value="none">Chưa thử</option><option value="ok">Dùng được</option><option value="err">Lỗi</option><option value="skip">Bỏ qua</option></select></label>
 </div>
@@ -179,16 +179,16 @@ main{padding:.6rem 0 3rem}
 </style>
 <section class="dai"><div class="bo">
 <div>
-<h2 class="hieu">Số liệu &amp; cách chấm</h2>
+<h2 class="hieu">Số liệu và cách chấm</h2>
 <p id="tk">Đang tải…</p>
 <details><summary>Công cụ AI được dùng nhiều nhất</summary><div class="cot" id="tools"></div></details>
 <details><summary>Cách chấm điểm</summary>
 <ul>
-<li><b>Rõ dấu hiệu AI:</b> có tệp cấu hình cho công cụ AI (CLAUDE.md, AGENTS.md, .cursorrules, .windsurfrules, GEMINI.md, copilot-instructions.md, thư mục .claude) hoặc gói lovable-tagger. <b>Có dấu hiệu:</b> chỉ phần mô tả hoặc chủ đề nhắc tới AI.</li>
-<li><b>Điểm (0–100):</b> sao 25, cập nhật gần đây 20, có bản chạy thử 15, giấy phép 10, kiểm thử 10, kiểm tra tự động 10, tệp giới thiệu 10.</li>
+<li><b>Rõ dấu hiệu AI:</b> có tệp cấu hình cho công cụ AI (CLAUDE.md, AGENTS.md, .cursorrules, .windsurfrules, GEMINI.md, copilot-instructions.md, thư mục .claude) hoặc gói lovable-tagger. <b>Có dấu hiệu AI:</b> chỉ phần mô tả hoặc chủ đề nhắc tới AI.</li>
+<li><b>Điểm (tối đa 100):</b> sao 25, cập nhật gần đây 20, có bản chạy thử 15, giấy phép 10, kiểm thử 10, kiểm tra tự động 10, tệp giới thiệu 10.</li>
 <li><b>Tác giả Việt Nam:</b> theo địa điểm tự khai trên GitHub (từ 15 người theo dõi) và dự án gắn chủ đề Việt Nam/tiếng Việt, từ 10 sao.</li>
-<li><b>Phạm vi:</b> dự án tạo từ ngày <span id="since"></span>. Không đưa lên trang nội dung người lớn, khai thác lỗ hổng, vượt kiểm duyệt, bẻ khóa, phần mềm theo dõi lén, kho mạo danh. Dự án lộ tệp cấu hình bí mật chỉ được đếm chung.</li>
-<li>Trang chỉ tổng hợp thông tin công khai, không phải lời khuyên dùng. Hãy tự kiểm tra mã nguồn trước khi cài.</li>
+<li><b>Phạm vi:</b> dự án tạo từ ngày <span id="since"></span>. Không đưa lên trang nội dung người lớn, khai thác lỗ hổng, vượt kiểm duyệt, bẻ khóa, phần mềm theo dõi lén, kho mạo danh, kho nhiều sao nhưng không ai sao chép. Dự án để lộ tệp cấu hình bí mật chỉ được đếm, không nêu tên.</li>
+<li>Điểm tính tự động từ thông tin công khai, chưa ai chạy thử từng dự án. Hãy tự kiểm tra mã nguồn trước khi cài.</li>
 </ul></details>
 </div>
 <div>
@@ -200,7 +200,7 @@ main{padding:.6rem 0 3rem}
 </div>
 </div></section>
 <footer id="lien-he" class="chan"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
-<a href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a href="https://github.com/dangngocson31">github.com/dangngocson31</a></div></footer>
+<a href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a href="https://github.com/future-edu-vn">github.com/future-edu-vn</a></div></footer>
 <button class="len" id="top" type="button" hidden aria-label="Lên đầu trang">↑</button>
 
 <script src="/ung-dung/trang.js"></script>
@@ -222,7 +222,7 @@ const nf=n=>n.toLocaleString('vi-VN');
 const today=new Date();today.setHours(0,0,0,0);
 const days=p=>{const [y,m,d]=p.split('-').map(Number);return Math.max(0,Math.round((today-new Date(y,m-1,d))/864e5))};
 const ago=p=>{const d=days(p);return d<=1?'hôm nay':d<30?`${d} ngày trước`:d<365?`${Math.round(d/30)} tháng trước`:`${Math.round(d/365)} năm trước`};
-const CN=()=>Object.fromEntries([...D.cats.map(c=>[c.k,c.n]),['dev','Công cụ lập trình & AI']]);
+const CN=()=>Object.fromEntries([...D.cats.map(c=>[c.k,c.n]),['dev','Công cụ lập trình, AI']]);
 const all=()=>D.cats.flatMap(c=>c.repos.map(r=>({...r,cat:c.k,cn:c.n})));
 const uniq=rs=>{const m=new Map();rs.forEach(r=>m.has(r.id)||m.set(r.id,r));return [...m.values()]};
 
@@ -269,7 +269,7 @@ function card(r){
   const tom=rui.length?`${rui.length} lưu ý`:'';
   return `<article class="c">
   <div class="tren"><h3><a href="https://github.com/${esc(r.id)}" target="_blank" rel="noopener nofollow">${esc(name)}</a><small>${esc(own)}</small></h3><span class="diem${r.q>=80?' hi':''}" title="Điểm chất lượng ${r.q}/100"><span class="an">Điểm </span>${r.q}</span></div>
-  <p>${esc(r.dv||r.d||'Không có mô tả.')}</p>
+  <p>${r.dv||!r.d?'':'<b>Chưa dịch:</b> '}${esc(r.dv||r.d||'Tác giả chưa viết mô tả.')}</p>
   <div class="meta"><span class="ai">${VL[r.v]}</span><span>★ ${nf(r.s)}</span>${r.l?`<span>${esc(r.l)}</span>`:''}<span>${ago(r.p)}</span>${r.vnu?'<span class="vnt">Tác giả Việt Nam</span>':''}${s!=='none'?`<span class="da ${s}">${STL[s]}</span>`:''}</div>
   <details><summary>Chi tiết<span>${esc(tom)}</span></summary><div class="ct">
   ${r.dv&&r.d?`<div class="goc">${esc(r.d)}</div>`:''}
@@ -323,7 +323,7 @@ $('sh').addEventListener('click',()=>{$('csv').hidden=!$('csv').hidden;$('sh').t
 $('top').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 addEventListener('scroll',()=>{$('top').hidden=scrollY<900},{passive:true});
 
-fetch('du-lieu.json?v=4b01ca83').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('tong').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
+fetch('du-lieu.json?v=cf80f2b3').then(r=>r.json()).then(d=>{D=d;header();tabs();render()}).catch(()=>{$('tong').textContent='Không tải được dữ liệu. Hãy tải lại trang.'});
 }
 </script>
 </body>

@@ -3,13 +3,13 @@
  "thu_tu": 5,
  "kho": "lien-mach",
  "ten": "Liền Mạch",
- "viec": "Dựng video ngay trên máy tính",
- "mo_ta": "Cắt ghép, hiệu ứng, chữ chuyển động, phụ đề tiếng Việt tự động, chạy trên máy của bạn.",
+ "viec": "Dựng video ngay trên máy của bạn",
+ "mo_ta": "Cắt ghép, thêm chữ, hiệu ứng, chuyển cảnh. Bản Windows tự tạo được phụ đề tiếng Việt.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
   "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Windows và Android chạy ổn định."
  },
- "gioi_thieu": "Phần mềm dựng video xử lý ngay trên máy tính của bạn, không phải tải video lên mạng. Có sẵn phông chữ đủ dấu tiếng Việt và phụ đề tự động.",
+ "gioi_thieu": "Phần mềm dựng video trên máy tính và điện thoại. Cắt ghép, phụ đề tự động và xuất video đều chạy trên máy, không phải đưa video lên mạng. Phông chữ có đủ dấu tiếng Việt.",
  "hop_voi": [
   "Người làm video gia đình, bán hàng, dạy học",
   "Người cần phụ đề tiếng Việt mà không muốn gõ từng câu",
@@ -28,14 +28,14 @@
    "ten": "Chữ và phụ đề",
    "muc": [
     "Phụ đề tự động, tô sáng từng từ, nhập và xuất SRT",
-    "Chữ chuyển động, mẫu tiêu đề, nhãn dán",
+    "Chữ chuyển động, mẫu tiêu đề, nhãn dán, 22 khối đồ họa như biểu đồ, bảng, đếm ngược",
     "18 phông có dấu tiếng Việt, thêm phông riêng được"
    ]
   },
   {
    "ten": "Hình ảnh",
    "muc": [
-    "29 hiệu ứng, 15 kiểu chuyển cảnh",
+    "39 hiệu ứng, 37 kiểu chuyển cảnh",
     "Chỉnh màu, bộ lọc, tách phông xanh",
     "Tách người khỏi nền, che khuôn mặt và biển số"
    ]
@@ -44,26 +44,27 @@
    "ten": "Xuất video",
    "muc": [
     "MP4 hoặc MOV, từ 480p đến 4K, 24 đến 60 khung hình mỗi giây",
-    "Mẫu xuất sẵn theo nơi đăng"
+    "Mẫu xuất sẵn cho YouTube, TikTok, Zalo"
    ]
   }
  ],
  "huong_dan": [
   {
-   "ten": "Dựng một video đầu tiên",
+   "ten": "Dựng video đầu tiên",
    "buoc": [
-    "Tạo dự án mới, kéo video và ảnh từ máy tính vào.",
+    "Tạo dự án mới, đưa video và ảnh trong máy vào.",
     "Kéo từng đoạn xuống dòng thời gian, cắt bỏ phần thừa.",
     "Thêm chữ, nhạc và chuyển cảnh ở chỗ nối.",
-    "Tạo phụ đề tự động rồi đọc lại một lượt để sửa.",
+    "Trên Windows, tạo phụ đề tự động rồi đọc lại một lượt để sửa.",
     "Bấm Xuất, chọn độ nét và nơi lưu."
    ]
   }
  ],
  "luu_y": [
   "Bản Android chưa có phụ đề tự động, tách người và chống rung.",
+  "Tạo ảnh, video bằng AI và dịch phụ đề cần khóa API của bạn. Khi dùng, nội dung được gửi tới dịch vụ bạn chọn.",
   "Phụ đề tự động cần đọc lại, nhất là tên riêng và con số. Lần đầu cần mạng để tải bộ nhận dạng.",
-  "Máy không có card đồ họa vẫn xuất được nhưng chậm và xem trước hiệu ứng bị giật."
+  "Máy không có card đồ họa vẫn xuất được nhưng chậm, xem trước hiệu ứng có thể giật."
  ],
  "tai": [
   {

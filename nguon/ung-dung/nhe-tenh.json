@@ -5,19 +5,19 @@
  "kho": "nhe-tenh",
  "ten": "Nhẹ Tênh",
  "viec": "Dọn máy cũ cho chạy nhẹ hơn",
- "mo_ta": "Quét xong để bạn xem trước. Chỉ xử lý những mục bạn tự tay chọn.",
+ "mo_ta": "Quét xong cho bạn xem trước từng mục. Bạn xác nhận thì ứng dụng mới xử lý.",
  "may": "Windows 10, 11 và Android 7 trở lên",
- "gioi_thieu": "Điện thoại và máy tính dùng lâu thường chậm vì ứng dụng rác của hãng, tệp tạm và những thứ tự chạy ngầm. Nhẹ Tênh tìm ra chúng, giải thích từng mục bằng tiếng Việt rồi để bạn quyết định.",
+ "gioi_thieu": "Điện thoại, máy tính dùng lâu thường chậm vì ứng dụng cài sẵn của hãng, tệp tạm và những thứ tự chạy ngầm. Nhẹ Tênh tìm ra chúng, giải thích từng mục bằng tiếng Việt rồi để bạn chọn.",
  "hop_voi": [
-  "Điện thoại Android, máy Windows đã dùng vài năm",
+  "Người dùng điện thoại Android, máy Windows đã vài năm",
   "Người không rành máy, cần được chỉ từng bước",
-  "Người muốn dọn máy mà không sợ xóa nhầm"
+  "Người muốn xem kỹ từng mục trước khi dọn"
  ],
  "chuc_nang": [
   {
    "ten": "Trên điện thoại Android",
    "muc": [
-    "Tắt ứng dụng rác cài sẵn của hãng, bật lại được",
+    "Tắt ứng dụng cài sẵn của hãng mà bạn không dùng, bật lại được",
     "Tìm ứng dụng lâu không dùng và hạn chế chạy nền",
     "Xem ứng dụng nào đang tốn RAM",
     "Giảm hiệu ứng chuyển cảnh để mở ứng dụng nhanh hơn",
@@ -28,9 +28,10 @@
    "ten": "Trên máy tính Windows",
    "muc": [
     "Dọn tệp tạm, nhật ký, bộ đệm trình duyệt mà không mất đăng nhập",
-    "Tắt chương trình tự khởi động cùng Windows",
-    "Gỡ ứng dụng ít dùng",
-    "Tìm bộ cài cũ và tệp lớn đang chiếm ổ C"
+    "Tắt chương trình tự khởi động cùng Windows, gỡ ứng dụng ít dùng",
+    "35 thiết lập tăng tốc và riêng tư, tắt đi là trở về như cũ",
+    "Xem ứng dụng nào đang tốn RAM",
+    "Tạo điểm khôi phục trước khi thay đổi"
    ]
   },
   {
@@ -49,7 +50,7 @@
     "Mở ứng dụng, chọn giao diện bạn thích.",
     "Chọn cách làm: Có hướng dẫn (ứng dụng mở đúng trang và chỉ chỗ bấm) hoặc Tự động (cần cài thêm Shizuku, miễn phí).",
     "Xem kết quả khám máy và danh sách việc nên làm.",
-    "Tích những mục muốn xử lý, rồi bấm Làm từng bước hoặc Áp dụng.",
+    "Đánh dấu những mục muốn xử lý, rồi bấm Làm từng bước hoặc Áp dụng.",
     "Muốn trả lại như cũ, vào Hoàn tác."
    ]
   },
@@ -58,8 +59,9 @@
    "buoc": [
     "Giải nén tệp vừa tải, mở \"Nhe Tenh PC.bat\" và bấm Có khi Windows hỏi quyền.",
     "Bấm Quét máy. Bước này chỉ xem, không thay đổi gì.",
-    "Xem danh sách. Tệp rác an toàn đã tích sẵn, còn ứng dụng và mục khởi động do bạn chọn.",
-    "Bấm Dọn các mục đã tích, rồi khởi động lại máy."
+    "Xem danh sách. Tệp rác an toàn đã được đánh dấu sẵn, còn ứng dụng và mục khởi động do bạn chọn.",
+    "Bấm Dọn các mục đã tick, rồi khởi động lại máy.",
+    "Muốn máy nhanh hơn nữa, mở mục Tăng tốc, chọn thiết lập cần bật rồi bấm Áp dụng."
    ]
   }
  ],

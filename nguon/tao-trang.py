@@ -133,7 +133,7 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
 '''
 NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="{g}">Phố Ứng Dụng</a>
-<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Cách làm</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
+<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Cam kết</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
 CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
@@ -186,7 +186,7 @@ def chi_tiet(a, b, tat_ca, v):
     if a.get('huong_dan'): h += muc('Dùng như thế nào', buoc(a['huong_dan']), id='huong-dan')
     for c in a.get('cai_dat', []): h += cai_hinh(c, b, g)
     cai = []
-    if any(x['may'] == 'Android' for x in b): cai.append(dict(ten='Cài trên Android', buoc=['Mở trang này bằng điện thoại, bấm Tải cho Android.', 'Mở tệp vừa tải. Nếu máy hỏi, cho phép trình duyệt cài ứng dụng từ nguồn này.', 'Máy có thể cảnh báo vì ứng dụng chưa có trên CH Play. Chỉ cài tệp tải từ trang này.']))
+    if any(x['may'] == 'Android' for x in b): cai.append(dict(ten='Cài trên Android', buoc=['Mở trang này bằng điện thoại, bấm Tải cho Android.', 'Mở tệp vừa tải. Nếu máy hỏi, cho phép trình duyệt cài ứng dụng.', 'Máy có thể cảnh báo vì ứng dụng chưa có trên CH Play. Chỉ cài tệp tải từ trang này.']))
     hop = [dict(ten='Hợp với ai', muc=a['hop_voi'])] if a.get('hop_voi') else []
     lu = (['Ứng dụng đang thử nghiệm, chưa có bản phát hành để tải.'] if not b and not a.get('mo_web') else []) + a.get('luu_y', [])
     k = [f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x.get("muc") or x["buoc"], "ul" if "muc" in x else "ol")}</div>' for x in hop + cai + ([dict(ten='Cần biết', muc=lu)] if lu else [])]
@@ -210,7 +210,7 @@ def kich(p):
     raise ValueError('không đọc được ảnh ' + p)
 
 def trang_chu(A, B, v):
-    ta = 'Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Các ứng dụng nhỏ của Phố Ứng Dụng.'
+    ta = 'Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Những ứng dụng nhỏ, giao diện tiếng Việt.'
     nha = ''
     for i, a in enumerate(A):
         if i and i % 3 == 0: nha += '<i class="via" aria-hidden="true"></i>'
@@ -231,9 +231,9 @@ def trang_chu(A, B, v):
 <section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="{lop}">
 {the}</div></div></section>
 <section id="cach-lam" class="ba le"><div class="bo"><h2>Ba điều giữ với bà con</h2>
-<div><h3>Không thu tiền</h3><p>{e(', '.join(mp[:-1]) + ' và ' + mp[-1] if len(mp) > 1 else ''.join(mp))} đều miễn phí.</p></div>
-<div><h3>Hỏi trước khi gửi</h3><p>Nhẹ Tênh và Ghi Dấu chỉ gửi báo lỗi khi bạn đồng ý.</p></div>
-<div><h3>Có tên người làm</h3><p>Đặng Ngọc Sơn phát triển, góp ý gửi thẳng qua email.</p></div></div></section></main>
+<div><h3>Miễn phí</h3><p>{e(', '.join(mp[:-1]) + ' và ' + mp[-1] if len(mp) > 1 else ''.join(mp))} không thu tiền, không quảng cáo.</p></div>
+<div><h3>Hỏi trước khi gửi</h3><p>Nhẹ Tênh và Ghi Dấu chỉ gửi báo lỗi khi bạn đồng ý. Cú Học Giỏi không thu thập dữ liệu của trẻ.</p></div>
+<div><h3>Có tên người làm</h3><p>Đặng Ngọc Sơn phát triển và nhận góp ý qua email ở cuối trang.</p></div></div></section></main>
 ''' + CUOI.format(g='', v=v, chu=CHU)
 
 LOI = []

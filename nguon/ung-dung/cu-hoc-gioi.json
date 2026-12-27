@@ -17,9 +17,9 @@
   {
    "ten": "Học và ôn",
    "muc": [
-    "Toán có hình minh họa, sai có lời giải thích, khó dần theo mức",
+    "Toán có hình minh họa, làm sai có lời giải thích, khó dần theo mức",
     "Tiếng Việt: từ và câu, xếp câu, thành ngữ, đọc hiểu",
-    "Tiếng Anh theo từng Unit: nghe, nhìn hình, ghép chữ, xếp câu",
+    "Tiếng Anh theo từng bài (Unit): nghe, nhìn hình, ghép chữ, xếp câu",
     "Tự nhắc lại những câu con hay sai"
    ]
   },
@@ -45,9 +45,9 @@
    "ten": "Bắt đầu học",
    "buoc": [
     "Mở ứng dụng, chọn lớp của con và bạn đồng hành.",
-    "Vào Cài đặt & giọng đọc ở trang chủ, bấm Thử giọng. Thiếu giọng nào, trang này chỉ cách cài.",
+    "Ở trang chủ, vào Cài đặt & giọng đọc, bấm Thử giọng. Máy thiếu giọng nào thì làm theo chỉ dẫn cài ngay tại đó.",
     "Con làm Nhiệm vụ hôm nay, đủ cả ba môn sẽ được thêm sao.",
-    "Bố mẹ mở Góc phụ huynh bằng một phép nhân để chỉnh chỉ tiêu."
+    "Bố mẹ vào Góc phụ huynh, trả lời một phép nhân để mở, rồi chỉnh chỉ tiêu mỗi môn."
    ]
   },
   {
@@ -58,11 +58,12 @@
    ]
   },
   {
-   "ten": "Chuyển tiến độ sang máy khác (bản web)",
+   "ten": "Chuyển tiến độ sang máy khác",
    "buoc": [
     "Trên máy đang học, vào Góc phụ huynh, bấm Liên kết chuyển tiến độ.",
     "Gửi liên kết sang máy mới.",
-    "Trên máy mới, mở liên kết bằng Safari hoặc Chrome rồi bấm Nhận. Tiến độ đang có trên máy mới sẽ được thay thế."
+    "Trên máy mới, mở liên kết bằng Safari hoặc Chrome rồi bấm Nhận. Tiến độ được đưa vào bản web và thay cho tiến độ đang có ở đó.",
+    "Muốn đưa vào ứng dụng Android: bấm Tải file sao lưu trên máy cũ, chuyển tệp sang máy mới, rồi bấm Nhập file sao lưu."
    ]
   }
  ],
