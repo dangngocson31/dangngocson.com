@@ -485,5 +485,9 @@
 "zijinz456/OpenTutor": "Không gian học thích ứng chạy cục bộ: tải tài liệu lên, nhận ghi chú, bài kiểm tra, flashcard do AI tạo và gia sư thích ứng.",
 "LingCore/WinShun": "Trình tìm kiếm nhanh cho Windows: gõ phiên âm để tìm tệp, tìm trong nội dung Word, Excel, PDF, lịch sử bộ nhớ tạm, có trợ lý AI và MCP. Miễn phí, mã nguồn mở.",
 "duckmartians/G-Labs-Studio": "Ứng dụng máy tính tạo ảnh và video AI hàng loạt bằng tài khoản của bạn trên Google Flow, GPT Image, Meta, Dreamina, Grok.",
-"monokaijs/rn-rapid-boilerplate": "Mẫu dự án React Native để bắt đầu nhanh."
+"monokaijs/rn-rapid-boilerplate": "Mẫu dự án React Native để bắt đầu nhanh.",
+"OrygnsCode/discord-mcp": "MCP server cho AI agent quản lý máy chủ Discord: trò chuyện, kiểm duyệt, quản trị, dựng cả máy chủ. Hơn 160 công cụ, cho xem trước khi làm việc khó hoàn tác.",
+"kerim/logseq-db-plugin-api-skill": "Skill Claude Code để viết plugin cho Logseq bản cơ sở dữ liệu: quản lý thẻ, lớp, thuộc tính, nhập dữ liệu.",
+"Fei2-Labs/Kompany": "Hệ thống AI vận hành công việc cho người khởi nghiệp một mình: phân loại yêu cầu, cho nhiều agent tranh luận, ghi chi phí từng lần gọi AI, chạy liên tục.",
+"PatchSenator/capri-ai-desktop": "Thú cưng AI trên màn hình Windows, kiêm trợ lý giọng nói và lớp phủ khi chơi game; dùng được với Claude Code, Ollama, DeepSeek. Miễn phí, mã nguồn mở."
 }
