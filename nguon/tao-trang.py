@@ -39,6 +39,7 @@ def kiem(a, nguon):
             if not x.get('ten') or not isinstance(x.get('muc' if n == 'chuc_nang' else 'buoc'), list): raise ValueError(f'{nguon}: mục "{n}" sai cấu trúc')
     for x in a.get('cai_dat', []):
         if not x.get('may') or not x.get('ten') or not x.get('buoc') or any(not b.get('ten') or not isinstance(b.get('chu'), list) for b in x['buoc']): raise ValueError(f'{nguon}: mục "cai_dat" sai cấu trúc')
+    if any(not isinstance(x, str) or not x.strip() for kv in a.get('dang_lam', {}).items() for x in kv): raise ValueError(f'{nguon}: mục "dang_lam" sai cấu trúc')
     for t in a.get('tai', []): re.compile(t.get('tep', '')); re.compile(t.get('the', ''))
     w = a.get('mo_web')
     if w and not str(w.get('link', '')).startswith('https://'): raise ValueError(f'{nguon}: mo_web phải là https')
@@ -96,6 +97,17 @@ def ban_tai(a, ph):
             f = next((x for x in r['tep'] if re.search(t['tep'], x['ten'], re.I) and x['link'].startswith(f'https://github.com/{CHU}/')), None)
             if f: kq.append(dict(luc=r['ngay'], may=t['may'], so=so(r['the']), ngay=ngay(r['ngay']), nang=nang(f['co']), link=f['link'], moi=co_gi_moi(r['noi_dung']))); break
     return kq
+
+def tam_dung(a):
+    """Máy khai trong "dang_lam" thì không đưa nút tải, dòng thiết bị và hướng dẫn cài lên trang, kể cả khi bản phát hành có tệp."""
+    d = a.get('dang_lam')
+    if not d: return a
+    a['tai'] = [t for t in a.get('tai') or MAC_DINH if t['may'] not in d]
+    a['may_them'] = {m: t for m, t in a.get('may_them', {}).items() if m not in d}
+    a['cai_dat'] = [c for c in a.get('cai_dat', []) if c['may'] not in d]
+    return a
+def dang_lam(a, dai=False):
+    return ''.join(f'<span class="dl"><b>{e("iPhone, iPad" if m == "iPhone" else m)}: đang phát triển</b>' + (f'<br>{e(t)}' if dai else '') + '</span>' for m, t in a.get('dang_lam', {}).items())
 
 # ---------- dựng trang ----------
 DAU = '''<!DOCTYPE html>
@@ -163,7 +175,7 @@ def chi_tiet(a, b, tat_ca, v):
     ngo = f'<img class="ngo" src="{g}{e(kt[0][0]["tep"])}" width="{kt[0][1][0]}" height="{kt[0][1][1]}" alt="">' if kt and not ngang else ''
     h += f'''<main id="noi-dung"><section class="mat le"><div class="bo"><a class="lui" href="{g}#{a['id']}">‹ Về phố</a><div class="hai"><div class="tom">
 <div class="ten">{logo}<h1>{e(a['ten'])}</h1></div><p class="viec">{e(a['viec'])}</p><p>{e(a.get('gioi_thieu') or a['mo_ta'])}</p><div id="tai">{nut_tai(a, b)}
-<p class="ban">{e(a['may'])}{them_may}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p></div></div>{ngo}{qr}</div></div></section>
+<p class="ban">{e(a['may'])}{them_may}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p>{dang_lam(a, True)}</div></div>{ngo}{qr}</div></div></section>
 '''
     m = [dict(ten=f'{x["may"]} {x["so"]} · {x["ngay"]}', muc=x['moi']) for x in b if x['moi']]
     ml = [(i, t) for i, t, co in (('chuc-nang', 'Chức năng', a.get('chuc_nang')), ('huong-dan', 'Hướng dẫn', a.get('huong_dan')), *((f'cai-{re.sub("[^a-z]", "", c["may"].lower())}', 'Cài ' + c['may'], c) for c in a.get('cai_dat', [])), ('luu-y', 'Lưu ý', b or a.get('hop_voi') or a.get('luu_y') or not a.get('mo_web')), ('ban-moi', 'Bản mới', m)) if co]
@@ -209,7 +221,7 @@ def trang_chu(A, B, v):
     for i, a in enumerate(A):
         b = B[a['id']]; n, c = MAU[i % 5]; bn = ' · '.join(f'{x["may"]} {x["so"]}' for x in b)
         the += f'''<article class="uv" id="{a['id']}"><h3 style="background:{n};color:{c}">{e(a['ten'])}{f'<img src="{e(a["logo"])}" alt="" width="48" height="48">' if a.get('logo') else ''}</h3>
-<div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}<span class="bm">{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</span></p>{nut_tai(a, b, True)}</div><a class="xem" href="{a['id']}/" aria-label="Xem thêm về {e(a['ten'])}: chức năng, hướng dẫn"><span>Xem thêm chức năng, hướng dẫn</span><span aria-hidden="true">›</span></a></article>
+<div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}<span class="bm">{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</span>{dang_lam(a)}</p>{nut_tai(a, b, True)}</div><a class="xem" href="{a['id']}/" aria-label="Xem thêm về {e(a['ten'])}: chức năng, hướng dẫn"><span>Xem thêm chức năng, hướng dẫn</span><span aria-hidden="true">›</span></a></article>
 '''
     mp = [a['ten'] for a in A if B[a['id']] and a.get('mien_phi')]
     lop = 'the' + {1: ' du1', 2: ' du2'}.get(len(A) % 3, '') + (' le2' if len(A) % 2 else '')
@@ -227,7 +239,7 @@ def trang_chu(A, B, v):
 LOI = []
 def main():
     if '--tai-cho' not in sys.argv: cap_nhat()
-    A = sorted((kiem(json.load(open(f)), f) for f in glob.glob('nguon/ung-dung/*.json')), key=lambda a: (a.get('thu_tu', 99), a['ten']))
+    A = sorted((tam_dung(kiem(json.load(open(f)), f)) for f in glob.glob('nguon/ung-dung/*.json')), key=lambda a: (a.get('thu_tu', 99), a['ten']))
     ph = json.load(open(LUU)); B = {a['id']: ban_tai(a, ph) for a in A}
     import hashlib; v = hashlib.sha256(open('ung-dung/trang.css', 'rb').read() + open('ung-dung/trang.js', 'rb').read()).hexdigest()[:8]
     ra = {'ung-dung/index.html': trang_chu(A, B, v), **{f'ung-dung/{a["id"]}/index.html': chi_tiet(a, B[a['id']], A, v) for a in A}}

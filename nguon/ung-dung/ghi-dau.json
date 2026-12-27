@@ -7,6 +7,9 @@
  "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
  "mo_ta": "Mọi việc trên một trang chủ: chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên. Không quảng cáo.",
  "may": "Android 7 trở lên, 8 ngôn ngữ",
+ "dang_lam": {
+  "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Android chạy ổn định. Hiện chưa có bản để tải."
+ },
  "gioi_thieu": "Máy ảnh in sẵn giờ, ngày và địa điểm lên ảnh, kèm bộ quét giấy tờ và xử lý PDF. Mọi việc làm ngay trên điện thoại, không cần tài khoản.",
  "hop_voi": [
   "Kỹ thuật, giám sát, bảo trì cần ảnh trước và sau khi làm",

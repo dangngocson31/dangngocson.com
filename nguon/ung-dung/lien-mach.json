@@ -5,7 +5,10 @@
  "ten": "Liền Mạch",
  "viec": "Dựng video ngay trên máy tính",
  "mo_ta": "Cắt ghép, hiệu ứng, chữ chuyển động, phụ đề tiếng Việt tự động, chạy trên máy của bạn.",
- "may": "Windows",
+ "may": "Windows và Android 8 trở lên",
+ "dang_lam": {
+  "iPhone": "Bản iPhone, iPad sẽ ra mắt sau khi bản Windows và Android chạy ổn định."
+ },
  "gioi_thieu": "Phần mềm dựng video xử lý ngay trên máy tính của bạn, không phải tải video lên mạng. Có sẵn phông chữ đủ dấu tiếng Việt và phụ đề tự động.",
  "hop_voi": [
   "Người làm video gia đình, bán hàng, dạy học",
@@ -58,6 +61,7 @@
   }
  ],
  "luu_y": [
+  "Bản Android chưa có phụ đề tự động, tách người và chống rung.",
   "Phụ đề tự động cần đọc lại, nhất là tên riêng và con số. Lần đầu cần mạng để tải bộ nhận dạng.",
   "Máy không có card đồ họa vẫn xuất được nhưng chậm và xem trước hiệu ứng bị giật."
  ],
@@ -66,6 +70,11 @@
    "may": "Windows",
    "the": "",
    "tep": "\\.(exe|msi)$"
+  },
+  {
+   "may": "Android",
+   "the": "",
+   "tep": "\\.apk$"
   }
  ],
  "logo": "anh/lien-mach.webp",

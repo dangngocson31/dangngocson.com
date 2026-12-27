@@ -147,3 +147,5 @@ html.tv .lat{display:none}
 .ban a{font-weight:700}
 @media (max-width:760px){.tung-buoc>li{display:block}.tung-buoc img{width:100%;border-right:0;border-bottom:2px solid var(--vien)}.tung-buoc>li>div{padding:1.1rem 1.2rem}}
 @media (max-width:480px){.muc-luc a[data-can]:not([hidden])+a:not(.ve),.muc-luc:has(a[data-can]:not([hidden])) a[href="#chuc-nang"]{display:none}.muc-luc .bo{overflow-x:auto;scrollbar-width:none}.muc-luc .ve{flex:none}}
+/* Máy đang phát triển, chưa có bản để tải */
+.dl{display:block;margin-top:.6rem;padding-left:.8rem;border-left:4px solid var(--v1);color:var(--chu);font-size:.92rem;max-width:40rem}.dl b{font-weight:700}
