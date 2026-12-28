@@ -161,6 +161,68 @@
    "the": "v1.0.5"
   }
  ],
+ "clean": [
+  {
+   "ngay": "2026-12-26T04:42:29Z",
+   "noi_dung": "Giao diện mới với menu bên trái. Thêm 35 thiết lập tăng tốc và riêng tư, xem app tốn RAM, quản lý khởi động cùng Windows, điểm khôi phục.\n\nSHA-256 `NheTenhPC.zip`: `2dc56e1a9ded556ab9912f1f5e59493ed32a3f723fb68e5f1951ec350b418b27`",
+   "tep": [
+    {
+     "co": 137693,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.0"
+  },
+  {
+   "ngay": "2026-12-23T01:08:13Z",
+   "noi_dung": "Có 13 ngôn ngữ. Câu chữ gọn hơn.\n\nSHA-256 `NheTenhPC.zip`: `ca83ba14380df93be3170c4e2b86fbdde5e3b3a2fae8083e95ae136389c0a1ae`",
+   "tep": [
+    {
+     "co": 98235,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v1.2.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.2.0"
+  },
+  {
+   "ngay": "2026-12-22T10:28:12Z",
+   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenhPC.zip`: `abc35c8a3894c4ee561e35f080dc65ab4fb9ccfd2e6e6932059670dcec4b224f`",
+   "tep": [
+    {
+     "co": 65784,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v1.1.0/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v1.1.0"
+  },
+  {
+   "ngay": "2026-12-23T01:08:10Z",
+   "noi_dung": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn.\n\nSHA-256 `NheTenh.apk`: `9691b8d63b7edd20e7fe3e845420db5ac99ba62b74f873b3807de6159cec363d`",
+   "tep": [
+    {
+     "co": 1282361,
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.0"
+  },
+  {
+   "ngay": "2026-12-22T10:28:10Z",
+   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenh.apk`: `c162b81ba6405553bcc1fb896a501b2c20373a38ad1df989cf928fac7928cb50`",
+   "tep": [
+    {
+     "co": 1233677,
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.3.0/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.3.0"
+  }
+ ],
  "ghi-dau": [
   {
    "ngay": "2026-12-26T04:13:58Z",
@@ -283,67 +345,5 @@
   }
  ],
  "lien-mach": [],
- "nhe-tenh": [
-  {
-   "ngay": "2026-12-26T04:42:29Z",
-   "noi_dung": "Giao diện mới với menu bên trái. Thêm 35 thiết lập tăng tốc và riêng tư, xem app tốn RAM, quản lý khởi động cùng Windows, điểm khôi phục.\n\nSHA-256 `NheTenhPC.zip`: `2dc56e1a9ded556ab9912f1f5e59493ed32a3f723fb68e5f1951ec350b418b27`",
-   "tep": [
-    {
-     "co": 137693,
-     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v2.1.0/NheTenhPC.zip",
-     "ten": "NheTenhPC.zip"
-    }
-   ],
-   "the": "pc-v2.1.0"
-  },
-  {
-   "ngay": "2026-12-23T01:08:13Z",
-   "noi_dung": "Có 13 ngôn ngữ. Câu chữ gọn hơn.\n\nSHA-256 `NheTenhPC.zip`: `ca83ba14380df93be3170c4e2b86fbdde5e3b3a2fae8083e95ae136389c0a1ae`",
-   "tep": [
-    {
-     "co": 98235,
-     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.2.0/NheTenhPC.zip",
-     "ten": "NheTenhPC.zip"
-    }
-   ],
-   "the": "pc-v1.2.0"
-  },
-  {
-   "ngay": "2026-12-22T10:28:12Z",
-   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenhPC.zip`: `abc35c8a3894c4ee561e35f080dc65ab4fb9ccfd2e6e6932059670dcec4b224f`",
-   "tep": [
-    {
-     "co": 65784,
-     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/pc-v1.1.0/NheTenhPC.zip",
-     "ten": "NheTenhPC.zip"
-    }
-   ],
-   "the": "pc-v1.1.0"
-  },
-  {
-   "ngay": "2026-12-23T01:08:10Z",
-   "noi_dung": "Có 13 ngôn ngữ. Trang xem app tốn RAM kèm biểu tượng. Cửa sổ báo tiến trình khi app đang xử lý. Câu chữ gọn hơn.\n\nSHA-256 `NheTenh.apk`: `9691b8d63b7edd20e7fe3e845420db5ac99ba62b74f873b3807de6159cec363d`",
-   "tep": [
-    {
-     "co": 1282361,
-     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.4.0/NheTenh.apk",
-     "ten": "NheTenh.apk"
-    }
-   ],
-   "the": "mobile-v0.4.0"
-  },
-  {
-   "ngay": "2026-12-22T10:28:10Z",
-   "noi_dung": "Bản phát hành đầu tiên: 5 giao diện để chọn, có hướng dẫn từng bước, tự cập nhật.\n\nSHA-256 `NheTenh.apk`: `c162b81ba6405553bcc1fb896a501b2c20373a38ad1df989cf928fac7928cb50`",
-   "tep": [
-    {
-     "co": 1233677,
-     "link": "https://github.com/future-edu-vn/nhe-tenh/releases/download/mobile-v0.3.0/NheTenh.apk",
-     "ten": "NheTenh.apk"
-    }
-   ],
-   "the": "mobile-v0.3.0"
-  }
- ],
  "trongveo": []
 }
