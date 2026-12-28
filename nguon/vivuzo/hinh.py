@@ -24,19 +24,20 @@ def canh_chinh(app):
     mau_hinh = [(m, h) for _, _, m, h in app.values()]
     vi_tri = [(330, 150, .95), (500, 96, .8), (705, 120, .88), (872, 168, .76)]
     b = ''.join(bong(x, y, m, h, k) for (x, y, k), (m, h) in zip(vi_tri, mau_hinh))
-    return svg(1200, 440, troi('t', '#BDEBFF', '#FFF2D8') +
-        f'<rect width="1200" height="440" fill="url(#t)"/><circle cx="612" cy="236" r="62" fill="{XOAI}"/>'
-        f'{may(180, 96, 1.1)}{may(960, 80, 1.3)}{may(600, 82, .7)}'
-        f'<path fill="#7ED0A8" d="M0 300C110 220 210 215 330 290S560 250 700 290S950 205 1200 285V440H0Z"/>'
-        f'<path fill="#3FB68B" d="M0 340C160 285 290 300 430 345S760 290 900 325S1100 300 1200 320V440H0Z"/>'
-        f'<path fill="{BIEN}" d="M0 385C200 350 330 405 520 385S870 355 1200 395V440H0Z"/>'
-        f'<path d="M20 412q28 -14 56 0t56 0M940 414q28 -14 56 0t56 0M420 424q24 -12 48 0t48 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>'
+    # rộng 2400 để màn hình rộng chỉ lộ thêm hai bên, không cắt mất trời
+    return (svg(2400, 440, troi('t', '#BDEBFF', '#FFF2D8') +
+        f'<rect x="-600" width="2400" height="440" fill="url(#t)"/><circle cx="612" cy="236" r="62" fill="{XOAI}"/>'
+        f'{may(-430, 110, 1.2)}{may(-130, 70, .8)}{may(1330, 120, .9)}{may(1620, 76, 1.1)}{may(180, 96, 1.1)}{may(960, 80, 1.3)}{may(600, 82, .7)}'
+        f'<path fill="#7ED0A8" d="M-600 290C-420 220 -170 215 0 300C110 220 210 215 330 290S560 250 700 290S950 205 1200 285C1380 350 1590 220 1800 280V440H-600Z"/>'
+        f'<path fill="#3FB68B" d="M-600 330C-400 280 -160 385 0 340C160 285 290 300 430 345S760 290 900 325S1100 300 1200 320C1400 350 1600 285 1800 325V440H-600Z"/>'
+        f'<path fill="{BIEN}" d="M-600 390C-400 360 -200 420 0 385C200 350 330 405 520 385S870 355 1200 395C1420 420 1600 360 1800 390V440H-600Z"/>'
+        f'<path d="M-420 414q28 -14 56 0t56 0M1450 416q28 -14 56 0t56 0M20 412q28 -14 56 0t56 0M940 414q28 -14 56 0t56 0M420 424q24 -12 48 0t48 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>'
         f'<path fill="#FFE3B0" d="M440 440C500 396 664 378 650 352S560 324 608 296H618C596 322 702 332 692 362S604 412 580 440Z"/>'
         f'<g transform="translate(628 340)"><circle cx="-22" cy="24" r="13" fill="{NAVY}"/><circle cx="26" cy="24" r="13" fill="{NAVY}"/><circle cx="-22" cy="24" r="5" fill="#fff"/><circle cx="26" cy="24" r="5" fill="#fff"/>'
         f'<path d="M-36 18C-34 -2 -14 -4 -6 8H10L20 -16H28L38 18H12L8 24H-10C-12 14 -26 12 -36 18Z" fill="{SAN}"/>'
         f'<path d="M-12 2L-6 -24L8 -28L20 -10" stroke="{NAVY}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="2" cy="-42" r="12" fill="#F2B48C"/><path d="M-11 -44A13 13 0 0 1 15 -46Z" fill="{XOAI}"/><rect x="-27" y="-26" width="18" height="24" rx="6" fill="{BIEN}"/></g>'
         f'{b}{lap_lanh(420, 70, 14)}{lap_lanh(790, 62, 11, SAN)}{lap_lanh(260, 232, 9, "#fff")}{not_nhac(245, 180, "#6D4AE8", .8)}',
-        ' preserveAspectRatio="xMidYMax slice"')
+        ' preserveAspectRatio="xMidYMax slice"').replace('viewBox="0 0 2400 440"', 'viewBox="-600 0 2400 440"'))
 
 def _play():
     song = ''.join(f'<rect x="{62+i*17}" y="{262-h}" width="9" height="{h}" rx="4.5" fill="#6D4AE8"/>' for i, h in enumerate([18, 34, 24, 46, 30, 16, 38, 52, 28, 40, 20, 32, 44, 22, 36, 16]))

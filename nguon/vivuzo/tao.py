@@ -96,7 +96,7 @@ def main():
         t = C[nn]; goc_nn = '' if nn == 'vi' else nn + '/'; sau = 0 if nn == 'vi' else 1
         g = '../' * sau or './'
         the = ''.join(f'<li class="{d}"><img class="ve" src="{g}anh/canh-{d}.svg" alt="" width="400" height="300"><div class="chu"><h2><img src="{g}anh/{d}.svg" alt="" width="44" height="44"><a href="{d}/">{ten}</a></h2><p class="viec">{e(C["app"][i][nn]["viec"])}</p><p>{e(C["app"][i][nn]["mo_ta"])}</p><p class="may">{e(C["app"][i][nn]["may"])}</p>{nut(t, A[i], ban_tai(A[i], ph))}<a class="xem" href="{d}/">{t["xem"]}<span class="an"> {ten}</span> →</a></div></li>' for i, (d, ten, mau, _) in APP.items())
-        than = f'<section class="bia"><h1>{e(t["khau_hieu"])}</h1><p>{e(t["mo_ta_web"])}</p><img src="{g}anh/canh.svg" alt="" width="1200" height="440"></section><section class="trong"><h2 class="an">{t["ung_dung"]}</h2><ul class="the">{the}</ul></section>'
+        than = f'<section class="bia"><h1>{e(t["khau_hieu"])}</h1><p>{e(t["mo_ta_web"])}</p><img src="{g}anh/canh.svg" alt="" width="2400" height="440"></section><section class="trong"><h2 class="an">{t["ung_dung"]}</h2><ul class="the">{the}</ul></section>'
         ghi(f'vivuzo/{goc_nn}index.html', khung(C, nn, '', sau, f'Vivuzo · {t["khau_hieu"]}', t['mo_ta_web'], than))
         for i, (d, ten, mau, _) in APP.items():
             a, c = A[i], C['app'][i][nn]; s = sau + 1; g = '../' * s
