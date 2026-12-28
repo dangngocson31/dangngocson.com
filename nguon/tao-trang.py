@@ -62,7 +62,7 @@ def cap_nhat():
     noi = {json.load(open(f))['id']: json.load(open(f)) for f in glob.glob('nguon/ung-dung/*.json')}
     cu = json.load(open(LUU)) if os.path.exists(LUU) else {}
     theo_kho = {}; nhanh = {}
-    for so_huu in (CHU, 'vivuzo'):
+    for so_huu in (CHU,):
         for r in json.loads(tai(f'https://api.github.com/users/{so_huu}/repos?per_page=100')):
             if r['private'] or r.get('archived'): continue
             k, b = r['name'], r['default_branch']
@@ -198,7 +198,7 @@ def chi_tiet(a, b, tat_ca, v):
     k = [f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x.get("muc") or x["buoc"], "ul" if "muc" in x else "ol")}</div>' for x in hop + cai + ([dict(ten='Cần biết', muc=lu)] if lu else [])]
     if k: h += muc('Trước khi tải' if b else 'Nên biết trước', f'<div class="cot c{len(k)}">' + ''.join(k) + '</div>', id='luu-y')
     if m: h += muc('Có gì mới', '<div class="moi">' + o(m, 'muc') + '</div>', id='ban-moi')
-    h += muc('Ghé nhà khác', '<div class="khac">' + ''.join(f'<a href="{g}{x["id"]}/">' + (f'<img src="{g}{e(x["logo"])}" alt="">' if x.get('logo') else '') + f'{e(x["ten"])}</a>' for x in tat_ca if x is not a) + '</div>')
+    if len(tat_ca) > 1: h += muc('Ghé nhà khác', '<div class="khac">' + ''.join(f'<a href="{g}{x["id"]}/">' + (f'<img src="{g}{e(x["logo"])}" alt="">' if x.get('logo') else '') + f'{e(x["ten"])}</a>' for x in tat_ca if x is not a) + '</div>')
     return h + '</main>\n' + CUOI.format(g=g, v=v, chu=CHU)
 
 def kich(p):
@@ -216,7 +216,7 @@ def kich(p):
     raise ValueError('không đọc được ảnh ' + p)
 
 def trang_chu(A, B, v):
-    ta = 'Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Những ứng dụng nhỏ, giao diện tiếng Việt.'
+    ta = 'Những ứng dụng nhỏ cho gia đình, giao diện tiếng Việt.'
     nha = ''
     for i, a in enumerate(A):
         if i and i % 3 == 0: nha += '<i class="via" aria-hidden="true"></i>'
@@ -231,7 +231,7 @@ def trang_chu(A, B, v):
 '''
     lop = 'the' + {1: ' du1', 2: ' du2'}.get(len(A) % 3, '') + (' le2' if len(A) % 2 else '')
     return DAU.format(tieu_de='Phố Ứng Dụng', mo_ta=e(ta), link=WEB, web=WEB, g='', v=v, lop='') + NAV.format(g='./') + f'''<main id="noi-dung"><section class="pho">{open('nguon/nha/troi.html').read()}
-<div class="loi le"><h1>Ứng dụng nhỏ cho việc hằng ngày</h1><p>Dọn máy cũ, đóng dấu ảnh, ôn bài cho con, nghe nhạc, dựng video. Mời bạn dạo một vòng phố.</p></div>
+<div class="loi le"><h1>Ứng dụng nhỏ cho việc hằng ngày</h1><p>Giao diện tiếng Việt, dùng được ngay. Mời bạn ghé chơi.</p></div>
 <div class="den toi" aria-hidden="true">{den}</div><div class="cuon"><div class="day">{nha}</div><div class="he"></div></div><div class="duong"></div></section>
 <section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="{lop}">
 {the}</div></div></section>
@@ -251,6 +251,5 @@ def main():
     ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/bevuihoc/</loc></url><url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
     for p, t in ra.items(): os.makedirs(os.path.dirname(p) or '.', exist_ok=True); open(p, 'w').write(t)
     for a in A: print(a['ten'], '|', ', '.join(f'{x["may"]} {x["so"]}' for x in B[a['id']]) or 'chưa phát hành')
-    import runpy; runpy.run_path('nguon/vivuzo/tao.py')['main']()
     if LOI: print('Có kho khai sai gioi-thieu.json: ' + ', '.join(LOI)); sys.exit(3)
 main()

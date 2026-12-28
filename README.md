@@ -14,7 +14,7 @@ Ngoài ra `trang.js` hỏi thẳng GitHub mỗi khi có người mở trang, nê
 | Ứng dụng có bản phát hành mới (Releases) | Nút tải, số phiên bản, ngày, dung lượng, "Có gì mới" |
 | Ứng dụng thử nghiệm ra bản phát hành đầu tiên | "Đang thử nghiệm" thành nút tải |
 | Sửa `gioi-thieu.json` trong kho ứng dụng | Mô tả, chức năng, hướng dẫn, ảnh |
-| Kho công khai mới của `future-edu-vn` hoặc `vivuzo` có `gioi-thieu.json` | Thêm một nhà trên phố, một thẻ và một trang chi tiết |
+| Kho công khai mới của `future-edu-vn` có `gioi-thieu.json` | Thêm một nhà trên phố, một thẻ và một trang chi tiết |
 
 Bản đánh dấu Pre-release hoặc Draft không được đưa lên trang. Kho riêng tư không đọc được.
 "Có gì mới" lấy các dòng gạch đầu dòng ở đầu phần mô tả của bản phát hành.
@@ -23,22 +23,19 @@ Bản đánh dấu Pre-release hoặc Draft không được đưa lên trang. Kh
 Bản web Cú Học Giỏi, do `core/build.py` của ứng dụng chép sang. Không sửa tay ở đây.
 
 ## Tệp `gioi-thieu.json`
-Đặt ở thư mục gốc của kho ứng dụng, nhánh mặc định. Chưa có thì trang dùng tệp cùng tên trong `nguon/ung-dung/`. Mẫu đầy đủ: `nguon/ung-dung/ghi-dau.json`.
+Đặt ở thư mục gốc của kho ứng dụng, nhánh mặc định. Chưa có thì trang dùng tệp cùng tên trong `nguon/ung-dung/`. Mẫu đầy đủ: `nguon/ung-dung/cu-hoc-gioi.json`.
 
 | Mục | Ý nghĩa |
 |---|---|
-| `id`, `ten`, `viec`, `mo_ta`, `may` | Bắt buộc. `id` là đường dẫn, ví dụ `ghi-dau` |
+| `id`, `ten`, `viec`, `mo_ta`, `may` | Bắt buộc. `id` là đường dẫn, ví dụ `cu-hoc-gioi` |
 | `thu_tu` | Vị trí trên phố, số nhỏ đứng trước |
 | `gioi_thieu`, `hop_voi`, `chuc_nang`, `huong_dan`, `luu_y` | Nội dung trang chi tiết |
 | `tai` | Danh sách `{"may":"Android","the":"^v","tep":"\\.apk$"}`: tên máy, mẫu tên thẻ, mẫu tên tệp. Bỏ trống thì tự nhận `.apk`, `.exe`, `.msi` |
 | `may_them` | `{"iPhone":"..."}`: câu thêm vào dòng thiết bị, chỉ hiện khi bản phát hành có tệp cho máy đó |
-| `cai_dat` | Hướng dẫn cài từng bước có hình cho một máy. Cả mục ẩn cho tới khi có tệp cho máy đó. Mẫu: phần iPhone của Vivuzo Stamp |
+| `cai_dat` | Hướng dẫn cài từng bước có hình cho một máy. Cả mục ẩn cho tới khi có tệp cho máy đó. |
 | `dang_lam` | `{"iPhone":"..."}`: máy đang phát triển. Trang ghi "đang phát triển" kèm câu này, đồng thời ẩn nút tải, `may_them`, `cai_dat` của máy đó dù bản phát hành có tệp. Mở lại thì xóa mục này |
 | `mo_web` | `{"nhan":"Học trên web","link":"https://..."}` |
 | `logo`, `anh` | Đường dẫn ảnh trong kho ứng dụng (png, jpg, webp). `anh` là danh sách `{"tep":"...","ta":"..."}` |
-
-## Trang chia sẻ cho fanpage Vivuzo
-`vivuzo/bai/<duong>/` (tiếng Việt) và `vivuzo/id/bai/<duong>/` (tiếng Indonesia), dựng từ `nguon/vivuzo/bai.json`. Mỗi bài cần ảnh 1200x630 tại `vivuzo/anh/bai/<duong>-<ngôn ngữ>.jpg`; Facebook lấy ảnh này làm ảnh xem trước của liên kết.
 
 ## Dựng thử trên máy
 `pip install segno==1.6.6`, rồi `python3 nguon/tao-trang.py --tai-cho`. Giao diện ở `ung-dung/trang.css`, `ung-dung/trang.js`. Thêm `?tv` vào địa chỉ để xem kiểu tivi.
