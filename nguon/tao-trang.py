@@ -153,7 +153,7 @@ def nut_tai(a, b, ngan=False):
     n = ''.join(f'<a class="chinh" data-may="{e(x["may"])}" data-luc="{x["luc"]}" href="{e(x["link"])}">{chu}{e(x["may"])}</a>' for x in b)
     if a.get('mo_web'): n += f'<a class="{"chinh" if not b else "phu"}" href="{e(a["mo_web"]["link"])}">{e(a["mo_web"]["nhan"])}</a>'
     d = json.dumps([[t['may'], t.get('the', ''), t['tep']] for t in a.get('tai') or MAC_DINH], ensure_ascii=False)
-    return f'<div class="nut" data-kho="{e(a.get("kho", ""))}" data-so-huu="{e(a.get('chu', CHU))}" data-tai="{e(d)}" data-chu="{chu}">{n or "<span class=cho>Đang thử nghiệm</span>"}</div>'
+    return f'<div class="nut" data-kho="{e(a.get("kho", ""))}" data-so-huu="{e(a.get("chu", CHU))}" data-tai="{e(d)}" data-chu="{chu}">{n or "<span class=cho>Đang thử nghiệm</span>"}</div>'
 def ds(l, the='ul'): return f'<{the}>' + ''.join(f'<li>{e(x)}</li>' for x in l) + f'</{the}>'
 def o(l, k): return f'<div class="cot c{len(l)}">' + ''.join(f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x[k], "ul" if k == "muc" else "ol")}</div>' for x in l) + '</div>'
 def muc(t, n, them='', id='', nut=''): return f'<section class="muc le"{f" id={id}" if id else ""}><div class="bo"><div class="dong"><h2>{t}</h2>{nut}</div>{n}{them}</div></section>\n'
