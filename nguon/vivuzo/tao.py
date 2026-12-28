@@ -38,6 +38,7 @@ def khung(C, nn, duoi, sau, tieu_de, mo_ta, than):
     url = lambda n: GOC_WEB + ('' if n == 'vi' else n + '/') + duoi
     doi = ''.join(f'<a href="{g}{"" if n == "vi" else n + "/"}{duoi}" lang="{n}" hreflang="{n}"{" aria-current=true" if n == nn else ""}>{n.upper()}<span class="an"> {C[n]["ten_nn"]}</span></a>' for n in NN)
     nha = g + ('' if nn == 'vi' else nn + '/')
+    chuyen = ''.join(f'<a href="{nha}{d}/"{" aria-current=page" if duoi == d + "/" else ""}><img src="{g}anh/{d}.svg" alt="" width="24" height="24">{ten.split()[-1]}</a>' for d, ten, _, _ in APP.values())
     return f'''<!DOCTYPE html>
 <html lang="{nn}">
 <head>
@@ -54,7 +55,7 @@ def khung(C, nn, duoi, sau, tieu_de, mo_ta, than):
 </head>
 <body>
 <a class="bo-qua" href="#nd">{t['bo_qua']}</a>
-<header><a class="hieu" href="{nha}"><img src="{g}anh/vivuzo.svg" alt="" width="36" height="36">vivuzo</a><nav aria-label="Language">{doi}</nav></header>
+<header><a class="hieu" href="{nha}"><img src="{g}anh/vivuzo.svg" alt="" width="36" height="36">vivuzo</a><nav class="nn" aria-label="Language">{doi}</nav><nav class="ds" aria-label="{e(t['ung_dung'])}">{chuyen}</nav></header>
 <main id="nd">
 {than}
 </main>
@@ -69,6 +70,20 @@ def nut(t, a, b):
 
 def ghi(p, t):
     os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(t)
+
+# Ảnh chụp thật trong ung-dung/anh. Chưa có ảnh sạch cho Play, Cut, Clean thì không bịa.
+ANH = {'ghi-dau': ['trangchu', 'chup', 'baocao', 'album']}
+
+def co_anh(p):
+    b = open(p, 'rb').read(30)
+    if b[12:16] == b'VP8 ': return int.from_bytes(b[26:28], 'little') & 0x3fff, int.from_bytes(b[28:30], 'little') & 0x3fff
+    if b[12:16] == b'VP8L': v = int.from_bytes(b[21:25], 'little'); return (v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1
+    return int.from_bytes(b[24:27], 'little') + 1, int.from_bytes(b[27:30], 'little') + 1
+
+def day_anh(i, ten, g):
+    ds = [(x, co_anh(f'ung-dung/anh/{i}/{x}.webp')) for x in ANH.get(i, []) if os.path.exists(f'ung-dung/anh/{i}/{x}.webp')]
+    if not ds: return ''
+    return '<div class="man" tabindex="0" role="region" aria-label="' + e(ten) + '">' + ''.join(f'<img src="{g}../ung-dung/anh/{i}/{x}.webp" alt="{e(ten)} {n}" width="{w}" height="{h}" loading="lazy">' for n, (x, (w, h)) in enumerate(ds, 1)) + '</div>'
 
 def main():
     C = json.load(open('nguon/vivuzo/chu.json', encoding='utf-8'))
@@ -88,7 +103,7 @@ def main():
             cu = '' if a['ten'] == ten else f'<p class="may">{t["hien_ten"]} <strong>{e(a["ten"])}</strong>.</p>'
             iphone = f'<p class="may">{t["dang_lam"]}</p>' if 'iPhone' in a.get('dang_lam', {}) else ''
             hd = f'<p><a href="{g}../ung-dung/{i}/#huong-dan">{t["huong_dan"]} →</a></p>' if nn == 'vi' else ''
-            than = f'<section class="mo"><img src="{g}anh/{d}.svg" alt="" width="96" height="96"><h1>{ten}</h1><p class="viec">{e(c["viec"])}</p><p>{e(c["mo_ta"])}</p>{nut(t, a, ban_tai(a, ph))}<p class="may">{e(c["may"])}</p>{iphone}{cu}{hd}</section>{CANH}<div class="trong chi-tiet">{ds("chuc_nang")}{ds("hop_voi")}{ds("luu_y")}<p><a href="{g}{goc_nn}">← {t["ve"]}</a></p></div>'
+            than = f'<section class="mo"><img src="{g}anh/{d}.svg" alt="" width="96" height="96"><h1>{ten}</h1><p class="viec">{e(c["viec"])}</p><p>{e(c["mo_ta"])}</p>{nut(t, a, ban_tai(a, ph))}<p class="may">{e(c["may"])}</p>{iphone}{cu}{hd}</section>{CANH}<div class="trong chi-tiet">{day_anh(i, ten, g)}{ds("chuc_nang")}{ds("hop_voi")}{ds("luu_y")}<p><a href="{g}{goc_nn}">← {t["ve"]}</a></p></div>'
             ghi(f'vivuzo/{goc_nn}{d}/index.html', khung(C, nn, d + '/', s, f'{ten} · {c["viec"]}', c['mo_ta'], than))
     print(f'Vivuzo: {len(NN) * (1 + len(APP))} trang, {len(NN)} ngôn ngữ')
 
