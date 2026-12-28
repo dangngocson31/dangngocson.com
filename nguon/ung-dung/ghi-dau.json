@@ -3,7 +3,7 @@
  "thu_tu": 2,
  "chu": "vivuzo",
  "kho": "stamp",
- "ten": "Ghi Dấu",
+ "ten": "Vivuzo Stamp",
  "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
  "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên.",
  "may": "Android 7 trở lên, 8 ngôn ngữ",
@@ -54,7 +54,7 @@
   {
    "ten": "Chụp ảnh có dấu",
    "buoc": [
-    "Mở Ghi Dấu, cho phép dùng máy ảnh và vị trí.",
+    "Mở Vivuzo Stamp, cho phép dùng máy ảnh và vị trí.",
     "Ở trang chủ, bấm Chụp ảnh hoặc chọn một mẫu dấu.",
     "Bấm Sửa dấu nếu muốn thêm tên việc, ghi chú hoặc logo.",
     "Bấm nút đỏ. Ảnh tự vào Album, chụp tiếp được ngay.",
@@ -130,7 +130,7 @@
   {
    "may": "iPhone",
    "ten": "Cài trên iPhone, iPad",
-   "dan": "Bản iPhone đang thử nghiệm. Ghi Dấu chưa có trên App Store nên cần một máy tính để cài. Với Apple ID miễn phí, Apple chỉ cho ứng dụng chạy 7 ngày, sau đó phải cài lại.",
+   "dan": "Bản iPhone đang thử nghiệm. Vivuzo Stamp chưa có trên App Store nên cần một máy tính để cài. Với Apple ID miễn phí, Apple chỉ cho ứng dụng chạy 7 ngày, sau đó phải cài lại.",
    "buoc": [
     {
      "ten": "Chuẩn bị",
@@ -142,7 +142,7 @@
      "ta": "Máy tính nối cáp với iPhone, kèm một Apple ID"
     },
     {
-     "ten": "Tải tệp Ghi Dấu về máy tính",
+     "ten": "Tải tệp Vivuzo Stamp về máy tính",
      "chu": [
       "Mở trang này trên máy tính, bấm Tải cho iPhone.",
       "Giữ nguyên tệp .ipa, không giải nén."
@@ -169,7 +169,7 @@
      "ta": "Bảng hỏi Tin cậy máy tính này trên iPhone, chọn Tin cậy"
     },
     {
-     "ten": "Đưa Ghi Dấu vào iPhone",
+     "ten": "Đưa Vivuzo Stamp vào iPhone",
      "chu": [
       "Mở Sideloadly, thả tệp .ipa vào ô bên trái và kiểm tra đúng tên iPhone.",
       "Nhập Apple ID, bấm Start. Nhập mật khẩu và mã 6 số khi được hỏi.",
@@ -192,26 +192,26 @@
      "chu": [
       "Vào Cài đặt > Quyền riêng tư & Bảo mật, kéo xuống cuối, mở Chế độ nhà phát triển và bật lên.",
       "Khởi động lại iPhone. Khi máy hỏi, chọn Bật rồi nhập mật mã.",
-      "Chế độ này cho phép chạy ứng dụng ngoài App Store, nên chỉ cài ứng dụng bạn tin tưởng. Không dùng Ghi Dấu nữa thì tắt đi."
+      "Chế độ này cho phép chạy ứng dụng ngoài App Store, nên chỉ cài ứng dụng bạn tin tưởng. Không dùng Vivuzo Stamp nữa thì tắt đi."
      ],
      "hinh": "anh/ghi-dau/iphone/7-nha-phat-trien.webp",
      "ta": "Quyền riêng tư và Bảo mật, bật Chế độ nhà phát triển, khởi động lại"
     },
     {
-     "ten": "Mở Ghi Dấu",
+     "ten": "Mở Vivuzo Stamp",
      "chu": [
-      "Mở Ghi Dấu ở màn hình chính, cho phép Camera, Micrô, Vị trí và Ảnh.",
+      "Mở Vivuzo Stamp ở màn hình chính, cho phép Camera, Micrô, Vị trí và Ảnh.",
       "Mục Ảnh nên cho truy cập tất cả ảnh. Chọn giới hạn thì ảnh vẫn được lưu nhưng không có album riêng."
      ],
      "hinh": "anh/ghi-dau/iphone/8-mo-ung-dung.webp",
-     "ta": "Biểu tượng Ghi Dấu và trang chủ của ứng dụng"
+     "ta": "Biểu tượng Vivuzo Stamp và trang chủ của ứng dụng"
     },
     {
      "ten": "Trước khi hết 7 ngày",
      "chu": [
       "Cắm cáp, mở Sideloadly, bấm Start lại với đúng tệp và Apple ID cũ. Nên lưu ảnh ra ngoài trước khi cài lại.",
       "Sideloadly có chế độ tự gia hạn, chạy khi máy tính bật và nhìn thấy iPhone.",
-      "Đừng xóa Ghi Dấu trước khi cài lại, vì sẽ mất ảnh chỉ giữ trong Album và tệp PDF trong thư mục Ghi Dấu."
+      "Đừng xóa Vivuzo Stamp trước khi cài lại, vì sẽ mất ảnh chỉ giữ trong Album và tệp PDF trong thư mục Vivuzo Stamp."
      ],
      "hinh": "anh/ghi-dau/iphone/9-gia-han.webp",
      "ta": "Lịch 7 ngày, nhắc cài lại trước khi hết hạn"
@@ -221,7 +221,7 @@
     {
      "ten": "Khác bản Android",
      "muc": [
-      "PDF, Word lưu trong ứng dụng Tệp > Trên iPhone > Ghi Dấu.",
+      "PDF, Word lưu trong ứng dụng Tệp > Trên iPhone > Vivuzo Stamp.",
       "Mã xác thực trên iPhone cho biết tệp có bị sửa không, chưa xác nhận được ứng dụng và thiết bị.",
       "Sửa ghi chú sau khi chụp thì thư viện có thêm một ảnh mới, ảnh cũ vẫn còn."
      ]
