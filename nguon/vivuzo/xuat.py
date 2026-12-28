@@ -9,7 +9,7 @@ for ten in os.listdir(dich):
     if ten in ('.git', '.github', 'CNAME', 'README.md'): continue
     p = os.path.join(dich, ten)
     shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
-shutil.copytree(os.path.join(GOC, 'vivuzo'), dich, dirs_exist_ok=True)
+shutil.copytree(os.path.join(GOC, 'vivuzo'), dich, dirs_exist_ok=True, ignore=shutil.ignore_patterns('*.html'))
 # vivuzo/ chỉ chứa trang chuyển hướng: dựng trang thật đè lên
 sys.path.insert(0, os.path.join(GOC, 'nguon', 'vivuzo'))
 import tao
