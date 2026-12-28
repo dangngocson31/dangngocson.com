@@ -14,7 +14,7 @@ Ngoài ra `trang.js` hỏi thẳng GitHub mỗi khi có người mở trang, nê
 | Ứng dụng có bản phát hành mới (Releases) | Nút tải, số phiên bản, ngày, dung lượng, "Có gì mới" |
 | Ứng dụng thử nghiệm ra bản phát hành đầu tiên | "Đang thử nghiệm" thành nút tải |
 | Sửa `gioi-thieu.json` trong kho ứng dụng | Mô tả, chức năng, hướng dẫn, ảnh |
-| Kho công khai mới của `future-edu-vn` có `gioi-thieu.json` | Thêm một nhà trên phố, một thẻ và một trang chi tiết |
+| Kho công khai mới của `future-edu-vn` hoặc `vivuzo` có `gioi-thieu.json` | Thêm một nhà trên phố, một thẻ và một trang chi tiết |
 
 Bản đánh dấu Pre-release hoặc Draft không được đưa lên trang. Kho riêng tư không đọc được.
 "Có gì mới" lấy các dòng gạch đầu dòng ở đầu phần mô tả của bản phát hành.

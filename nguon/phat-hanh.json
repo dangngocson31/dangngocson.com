@@ -163,6 +163,30 @@
  ],
  "clean": [
   {
+   "ngay": "2026-12-28T03:19:11Z",
+   "noi_dung": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.\n\nSHA-256 `NheTenhPC.zip`: `b4310d5ca55f619b4f558be99e1e72a738ab8fdd75d5aa150b64e79e326da0ed`",
+   "tep": [
+    {
+     "co": 137570,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.1/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.1"
+  },
+  {
+   "ngay": "2026-12-28T03:19:08Z",
+   "noi_dung": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.\n\nSHA-256 `NheTenh.apk`: `e31b652bad33876c8d66c137fde805011ab6492f8bec3983dae635656aa504b7`",
+   "tep": [
+    {
+     "co": 1282285,
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.1/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.1"
+  },
+  {
    "ngay": "2026-12-26T04:42:29Z",
    "noi_dung": "Giao diện mới với menu bên trái. Thêm 35 thiết lập tăng tốc và riêng tư, xem app tốn RAM, quản lý khởi động cùng Windows, điểm khôi phục.\n\nSHA-256 `NheTenhPC.zip`: `2dc56e1a9ded556ab9912f1f5e59493ed32a3f723fb68e5f1951ec350b418b27`",
    "tep": [
@@ -223,19 +247,20 @@
    "the": "mobile-v0.3.0"
   }
  ],
- "ghi-dau": [
+ "lien-mach": [],
+ "stamp": [
   {
    "ngay": "2026-12-26T04:13:58Z",
    "noi_dung": "## Có gì mới\n- Giao diện gọn và thống nhất hơn: trang chủ, Cài đặt chia thành từng nhóm rõ ràng.\n- Nút trong Album, xem ảnh, báo cáo có biểu tượng, xếp đều một hàng. Nút Xóa có màu riêng.\n- Bật, tắt tùy chọn bằng công tắc lớn. Vùng chạm rộng hơn, bấm có phản hồi.\n- Hiển thị tốt hơn khi điện thoại đặt cỡ chữ lớn.\n- Báo cáo PDF: nút Tạo PDF luôn ở cuối màn hình, chưa chọn ảnh thì được nhắc.\n\nTải tệp `.apk`, mở trên điện thoại Android 7 trở lên và cho phép cài từ nguồn này. Tệp `.aab` chỉ dùng để nộp CH Play.\n\n- SHA-256 tệp APK: `1638f0f1fdd8fbde74ca526bb6b53951b292d8248aae2a3ab78f5e71be5b8a93`\n- SHA-256 chứng thư ký: `362c678ae0ecd2ecae301bd40fb6e790a4210eaffd0cade506856505fbf0708d`\n",
    "tep": [
     {
      "co": 21513124,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.45/GhiDau-1.0.45.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.45/GhiDau-1.0.45.aab",
      "ten": "GhiDau-1.0.45.aab"
     },
     {
      "co": 21695652,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.45/GhiDau-1.0.45.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.45/GhiDau-1.0.45.apk",
      "ten": "GhiDau-1.0.45.apk"
     }
    ],
@@ -247,12 +272,12 @@
    "tep": [
     {
      "co": 21511833,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.43/GhiDau-1.0.43.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.43/GhiDau-1.0.43.aab",
      "ten": "GhiDau-1.0.43.aab"
     },
     {
      "co": 21691556,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.43/GhiDau-1.0.43.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.43/GhiDau-1.0.43.apk",
      "ten": "GhiDau-1.0.43.apk"
     }
    ],
@@ -264,12 +289,12 @@
    "tep": [
     {
      "co": 21505538,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.41/GhiDau-1.0.41.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.41/GhiDau-1.0.41.aab",
      "ten": "GhiDau-1.0.41.aab"
     },
     {
      "co": 21687394,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.41/GhiDau-1.0.41.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.41/GhiDau-1.0.41.apk",
      "ten": "GhiDau-1.0.41.apk"
     }
    ],
@@ -281,12 +306,12 @@
    "tep": [
     {
      "co": 21409078,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.28/GhiDau-1.0.28.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.28/GhiDau-1.0.28.aab",
      "ten": "GhiDau-1.0.28.aab"
     },
     {
      "co": 21588809,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.28/GhiDau-1.0.28.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.28/GhiDau-1.0.28.apk",
      "ten": "GhiDau-1.0.28.apk"
     }
    ],
@@ -298,12 +323,12 @@
    "tep": [
     {
      "co": 21401092,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.25/GhiDau-1.0.25.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.25/GhiDau-1.0.25.aab",
      "ten": "GhiDau-1.0.25.aab"
     },
     {
      "co": 21582675,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.25/GhiDau-1.0.25.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.25/GhiDau-1.0.25.apk",
      "ten": "GhiDau-1.0.25.apk"
     }
    ],
@@ -315,12 +340,12 @@
    "tep": [
     {
      "co": 21389525,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.23/GhiDau-1.0.23.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.23/GhiDau-1.0.23.aab",
      "ten": "GhiDau-1.0.23.aab"
     },
     {
      "co": 21574483,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.23/GhiDau-1.0.23.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.23/GhiDau-1.0.23.apk",
      "ten": "GhiDau-1.0.23.apk"
     }
    ],
@@ -332,18 +357,17 @@
    "tep": [
     {
      "co": 21389198,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.21/GhiDau-1.0.21.aab",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.21/GhiDau-1.0.21.aab",
      "ten": "GhiDau-1.0.21.aab"
     },
     {
      "co": 21570387,
-     "link": "https://github.com/future-edu-vn/ghi-dau/releases/download/v1.0.21/GhiDau-1.0.21.apk",
+     "link": "https://github.com/vivuzo/stamp/releases/download/v1.0.21/GhiDau-1.0.21.apk",
      "ten": "GhiDau-1.0.21.apk"
     }
    ],
    "the": "v1.0.21"
   }
  ],
- "lien-mach": [],
  "trongveo": []
 }

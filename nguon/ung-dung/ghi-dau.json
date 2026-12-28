@@ -1,7 +1,8 @@
 {
  "id": "ghi-dau",
  "thu_tu": 2,
- "kho": "ghi-dau",
+ "chu": "vivuzo",
+ "kho": "stamp",
  "ten": "Ghi Dấu",
  "viec": "Chụp ảnh có sẵn ngày giờ, địa điểm",
  "mo_ta": "Chụp ảnh, quay video có dấu, làm báo cáo PDF, quét giấy tờ, ký tên.",
