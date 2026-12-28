@@ -248,7 +248,30 @@
   }
  ],
  "lien-mach": [],
- "play": [],
+ "play": [
+  {
+   "ngay": "2026-12-28T05:23:07Z",
+   "noi_dung": "- Bản thử nghiệm đầu tiên phát hành công khai cho Windows và Android, có thể còn lỗi.\n- Ứng dụng đổi tên thành Vivuzo Play, có biểu tượng mới. Nhạc vẫn nằm ở thư mục Trong Veo như trước.\n- Nghe nhạc lossless trên máy, NAS và thư mục Google Drive công khai trong một thư viện.\n- Tải nhạc từ liên kết, tự giải nén, tạm dừng rồi tải tiếp.\n- Lời bài hát chạy theo nhạc, cân âm 10 dải, hẹn giờ tắt, radio các nước, 9 kiểu màn hình Đang phát.\n\nTải về và cài:\n\n- Windows 10, 11 (64 bit): tải `TrongVeo-0.2.1-setup.exe`. Bộ cài chưa ký số nên Windows sẽ cảnh báo: bấm Thông tin thêm, rồi Vẫn chạy.\n- Android 8 trở lên: tải `TrongVeo-0.2.1.apk`, mở tệp và cho phép cài từ nguồn này.\n- Đang dùng bản thử cũ trên Android: gỡ ra rồi cài lại một lần, vì khóa ký đã đổi. Gỡ ứng dụng sẽ mất danh sách phát, yêu thích và thiết lập lưu trong ứng dụng.\n\nVivuzo Play là ứng dụng độc lập, không liên kết với Telegram. Người dùng chịu trách nhiệm về bản quyền của nhạc mình tải.\n\nMã SHA-256:\n\n```\n1faad4e4d0ec80db66fce09fd89fe7c5ec94b042eeddfe7c0acffa56805a2a5c  TrongVeo-0.2.1-setup.exe\nfb7fcb503400c27562b5f84e3d58adea7860e00c1765fe94e3884f8ab439161e  TrongVeo-0.2.1.apk\n```\n",
+   "tep": [
+    {
+     "co": 166654643,
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1-setup.exe",
+     "ten": "TrongVeo-0.2.1-setup.exe"
+    },
+    {
+     "co": 176,
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1-SHA256.txt",
+     "ten": "TrongVeo-0.2.1-SHA256.txt"
+    },
+    {
+     "co": 12586618,
+     "link": "https://github.com/vivuzo/play/releases/download/v0.2.1/TrongVeo-0.2.1.apk",
+     "ten": "TrongVeo-0.2.1.apk"
+    }
+   ],
+   "the": "v0.2.1"
+  }
+ ],
  "stamp": [
   {
    "ngay": "2026-12-26T04:13:58Z",
