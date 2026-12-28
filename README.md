@@ -37,6 +37,9 @@ Bản web Cú Học Giỏi, do `core/build.py` của ứng dụng chép sang. Kh
 | `mo_web` | `{"nhan":"Học trên web","link":"https://..."}` |
 | `logo`, `anh` | Đường dẫn ảnh trong kho ứng dụng (png, jpg, webp). `anh` là danh sách `{"tep":"...","ta":"..."}` |
 
+## Trang chia sẻ cho fanpage Vivuzo
+`vivuzo/bai/<duong>/` (tiếng Việt) và `vivuzo/id/bai/<duong>/` (tiếng Indonesia), dựng từ `nguon/vivuzo/bai.json`. Mỗi bài cần ảnh 1200x630 tại `vivuzo/anh/bai/<duong>-<ngôn ngữ>.jpg`; Facebook lấy ảnh này làm ảnh xem trước của liên kết.
+
 ## Dựng thử trên máy
 `pip install segno==1.6.6`, rồi `python3 nguon/tao-trang.py --tai-cho`. Giao diện ở `ung-dung/trang.css`, `ung-dung/trang.js`. Thêm `?tv` vào địa chỉ để xem kiểu tivi.
 

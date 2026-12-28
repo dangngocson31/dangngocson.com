@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Dựng web Vivuzo (vivuzo/) bằng 3 thứ tiếng. tao-trang.py gọi tệp này sau khi lấy bản phát hành.
-Chữ ở chu.json; bản tải lấy từ nguon/phat-hanh.json. Không sửa tay vivuzo/**/index.html.
+Chữ ở chu.json, bài chia sẻ cho fanpage ở bai.json; bản tải lấy từ nguon/phat-hanh.json. Không sửa tay vivuzo/**/index.html.
 Chuyển sang tên miền riêng: đổi GOC_WEB rồi chép cả thư mục vivuzo/ sang."""
 import html, json, os, re
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import hinh as H
@@ -31,11 +31,11 @@ def ban_tai(a, ph):
             if f: kq.append((t['may'], (re.search(r'\d+(\.\d+)*', r['the']) or [r['the']])[0], f['link'])); break
     return kq
 
-def khung(C, nn, duoi, sau, tieu_de, mo_ta, than):
+def khung(C, nn, duoi, sau, tieu_de, mo_ta, than, anh='chia-se.jpg', cac_nn=NN):
     """duoi: đường dẫn trang trong một ngôn ngữ ('' hoặc 'play/'); sau: số cấp để về gốc vivuzo/."""
     g = '../' * sau or './'; t = C[nn]
     url = lambda n: GOC_WEB + ('' if n == 'vi' else n + '/') + duoi
-    doi = ''.join(f'<a href="{g}{"" if n == "vi" else n + "/"}{duoi}" lang="{n}" hreflang="{n}"{" aria-current=true" if n == nn else ""}>{n.upper()}<span class="an"> {C[n]["ten_nn"]}</span></a>' for n in NN)
+    doi = ''.join(f'<a href="{g}{"" if n == "vi" else n + "/"}{duoi}" lang="{n}" hreflang="{n}"{" aria-current=true" if n == nn else ""}>{n.upper()}<span class="an"> {C[n]["ten_nn"]}</span></a>' for n in cac_nn)
     nha = g + ('' if nn == 'vi' else nn + '/')
     chuyen = ''.join(f'<a href="{nha}{d}/"{" aria-current=page" if duoi == d + "/" else ""}><img src="{g}anh/{d}.svg" alt="" width="24" height="24">{ten.split()[-1]}</a>' for d, ten, _, _ in APP.values())
     return f'''<!DOCTYPE html>
@@ -47,8 +47,8 @@ def khung(C, nn, duoi, sau, tieu_de, mo_ta, than):
 <meta name="description" content="{e(mo_ta)}">
 <meta name="theme-color" content="#BDEBFF">
 <link rel="canonical" href="{url(nn)}">
-{''.join(f'<link rel="alternate" hreflang="{n}" href="{url(n)}">' for n in NN)}
-<meta property="og:title" content="{e(tieu_de)}"><meta property="og:description" content="{e(mo_ta)}"><meta property="og:url" content="{url(nn)}"><meta property="og:image" content="{GOC_WEB}anh/chia-se.jpg">
+{''.join(f'<link rel="alternate" hreflang="{n}" href="{url(n)}">' for n in cac_nn)}
+<meta property="og:title" content="{e(tieu_de)}"><meta property="og:description" content="{e(mo_ta)}"><meta property="og:url" content="{url(nn)}"><meta property="og:image" content="{GOC_WEB}anh/{anh}">
 <link rel="icon" type="image/svg+xml" href="{g}anh/vivuzo.svg">
 <link rel="stylesheet" href="{g}trang.css">
 </head>
@@ -84,6 +84,15 @@ def day_anh(i, ten, g):
     if not ds: return ''
     return f'<div class="man{" ngang" if ds[0][1][0] > ds[0][1][1] else ""}" tabindex="0" role="region" aria-label="{e(ten)}">' + ''.join(f'<img src="{g}../ung-dung/anh/{i}/{x}.webp" alt="{e(ten)} {n}" width="{w}" height="{h}" loading="lazy">' for n, (x, (w, h)) in enumerate(ds, 1)) + '</div>'
 
+def trang_bai(C, A, ph, b):
+    """Trang cho từng bài đăng fanpage. Ảnh 1200x630 ở vivuzo/anh/bai/, Facebook lấy làm ảnh xem trước."""
+    i = b['app']; d, ten, *_ = APP[i]; cac_nn = [n for n in NN if n in b]
+    for nn in cac_nn:
+        t, c = C[nn], b[nn]; goc_nn = '' if nn == 'vi' else nn + '/'; s = 2 if nn == 'vi' else 3; g = '../' * s
+        anh = f'bai/{b["duong"]}-{nn}.jpg'
+        than = f'<section class="mo {d}"><div class="hai"><div><h1>{e(c["ten"])}</h1><p>{e(c["mo_ta"])}</p>{nut(t, A[i], ban_tai(A[i], ph))}<p class="may">{e(C["app"][i][nn]["may"])}</p></div><img class="ve" src="{g}anh/{anh}" alt="" width="1200" height="630"></div></section><div class="trong chi-tiet {d}"><section><h2>{ten}</h2><ul>' + ''.join(f'<li>{e(x)}</li>' for x in c['y']) + f'</ul></section><p><a href="{g}{goc_nn}{d}/">{t["xem"]}: {ten} →</a></p></div>'
+        ghi(f'vivuzo/{goc_nn}bai/{b["duong"]}/index.html', khung(C, nn, f'bai/{b["duong"]}/', s, f'{c["ten"]} · {ten}', c['mo_ta'], than, anh, cac_nn))
+
 def main():
     C = json.load(open('nguon/vivuzo/chu.json', encoding='utf-8'))
     ph = json.load(open('nguon/phat-hanh.json'))
@@ -106,7 +115,9 @@ def main():
             hd = f'<p><a href="{g}../ung-dung/{i}/#huong-dan">{t["huong_dan"]} →</a></p>' if nn == 'vi' else ''
             than = f'<section class="mo {d}"><div class="hai"><div><h1><img src="{g}anh/{d}.svg" alt="" width="56" height="56">{ten}</h1><p class="viec">{e(c["viec"])}</p><p>{e(c["mo_ta"])}</p>{nut(t, a, ban_tai(a, ph))}<p class="may">{e(c["may"])}</p>{iphone}{cu}{hd}</div><img class="ve" src="{g}anh/canh-{d}.svg" alt="" width="400" height="300"></div></section><div class="trong chi-tiet {d}">{day_anh(i, ten, g)}{ds("chuc_nang")}{ds("hop_voi")}{ds("luu_y")}<p><a href="{g}{goc_nn}">← {t["ve"]}</a></p></div>'
             ghi(f'vivuzo/{goc_nn}{d}/index.html', khung(C, nn, d + '/', s, f'{ten} · {c["viec"]}', c['mo_ta'], than))
-    print(f'Vivuzo: {len(NN) * (1 + len(APP))} trang, {len(NN)} ngôn ngữ')
+    bai = json.load(open('nguon/vivuzo/bai.json', encoding='utf-8'))
+    for b in bai: trang_bai(C, A, ph, b)
+    print(f'Vivuzo: {len(NN) * (1 + len(APP))} trang, {len(NN)} ngôn ngữ, {len(bai)} bài chia sẻ')
 
 if __name__ == '__main__':
     os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))); main()
