@@ -1,11 +1,14 @@
 """Mở mọi trang ở khổ điện thoại và máy tính, nền sáng và tối: không lỗi JavaScript, không tràn ngang, không thiếu ảnh."""
-import functools, http.server, pathlib, sys, threading
+import atexit, functools, http.server, pathlib, shutil, subprocess, sys, tempfile, threading
 from playwright.sync_api import sync_playwright
 G = pathlib.Path(__file__).resolve().parent.parent
+# vivuzo/ ở kho này chỉ là trang chuyển hướng: dựng trang thật của vivuzo.com ra thư mục tạm để mở thử cùng
+V = pathlib.Path(tempfile.mkdtemp(prefix="thu-vivuzo-", dir=G)); atexit.register(shutil.rmtree, V, True)
+subprocess.run([sys.executable, str(G / "nguon/vivuzo/xuat.py"), str(V)], check=True)
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(G))); threading.Thread(target=s.serve_forever, daemon=True).start()
-U = f"http://127.0.0.1:{s.server_port}/"; loi = []; TR = ["ung-dung/"] + sorted(f"ung-dung/{x.parent.name}/" for x in G.glob("ung-dung/*/index.html")) + ["vibe-code/", "bevuihoc/"] + sorted(x.parent.relative_to(G).as_posix() + "/" for x in G.glob("vivuzo/**/index.html"))
+U = f"http://127.0.0.1:{s.server_port}/"; loi = []; TR = ["ung-dung/"] + sorted(f"ung-dung/{x.parent.name}/" for x in G.glob("ung-dung/*/index.html")) + ["vibe-code/", "bevuihoc/"] + sorted(x.parent.relative_to(G).as_posix() + "/" for x in G.glob("vivuzo/**/index.html")) + sorted(x.parent.relative_to(G).as_posix() + "/" for x in V.glob("**/index.html"))
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
     for w in (360, 1280):
