@@ -187,6 +187,18 @@
    "the": "pc-v2.1.1"
   },
   {
+   "ngay": "2026-12-28T07:57:00Z",
+   "noi_dung": "Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.\nChuyển địa chỉ cập nhật sang kho mới của Vivuzo.\n\nSHA-256 `NheTenh.apk`: `1c9c24b11f47291db56af097fd376b0e4d9cc0a61b1cc47de0a60c34ccb5d1c2`",
+   "tep": [
+    {
+     "co": 1281017,
+     "link": "https://github.com/vivuzo/clean/releases/download/mobile-v0.4.2/NheTenh.apk",
+     "ten": "NheTenh.apk"
+    }
+   ],
+   "the": "mobile-v0.4.2"
+  },
+  {
    "ngay": "2026-12-28T03:19:08Z",
    "noi_dung": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.\n\nSHA-256 `NheTenh.apk`: `e31b652bad33876c8d66c137fde805011ab6492f8bec3983dae635656aa504b7`",
    "tep": [
