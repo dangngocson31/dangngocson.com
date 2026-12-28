@@ -44,12 +44,13 @@ def kiem(a, nguon):
     w = a.get('mo_web')
     if w and not str(w.get('link', '')).startswith('https://'): raise ValueError(f'{nguon}: mo_web phải là https')
     return a
+def chu(a): return a.get('chu', CHU)  # kho đã chuyển sang tổ chức khác thì khai "chu"
 def anh_ve(a, kho, nhanh):
     """Chép logo và ảnh màn hình từ kho ứng dụng về web."""
     def mot(p, ten, tran):
         duoi = os.path.splitext(p)[1].lower()
         if duoi not in ('.png', '.jpg', '.jpeg', '.webp'): raise ValueError(f'{kho}: ảnh {p} phải là png, jpg hoặc webp')
-        d = tai(f'https://raw.githubusercontent.com/{CHU}/{kho}/{nhanh}/{urllib.parse.quote(p)}', tran); r = f'anh/{ten}{duoi}'
+        d = tai(f'https://raw.githubusercontent.com/{chu(a)}/{kho}/{nhanh}/{urllib.parse.quote(p)}', tran); r = f'anh/{ten}{duoi}'
         os.makedirs(os.path.dirname('ung-dung/' + r), exist_ok=True); open('ung-dung/' + r, 'wb').write(d); return r
     if a.get('logo'): a['logo'] = mot(a['logo'], a['id'], 600_000)
     for c in a.get('cai_dat', []):
@@ -73,8 +74,8 @@ def cap_nhat():
     noi.update(theo_kho); moi = {}
     for a in noi.values():
         k = a.get('kho')
-        if k not in nhanh: moi[k] = cu.get(k, []); continue
-        ds = json.loads(tai(f'https://api.github.com/repos/{CHU}/{k}/releases?per_page=30'))
+        if chu(a) == CHU and k not in nhanh: moi[k] = cu.get(k, []); continue
+        ds = json.loads(tai(f'https://api.github.com/repos/{chu(a)}/{k}/releases?per_page=30'))
         moi[k] = [dict(the=r['tag_name'], ngay=r['published_at'], noi_dung=(r['body'] or '')[:6000], tep=[dict(ten=x['name'], co=x['size'], link=x['browser_download_url']) for x in r['assets']]) for r in ds if not r['draft'] and not r['prerelease']]
     json.dump(moi, open(LUU, 'w'), ensure_ascii=False, indent=1, sort_keys=True)
 
@@ -94,7 +95,7 @@ def ban_tai(a, ph):
     for t in a.get('tai') or MAC_DINH:
         for r in sorted(ph.get(a.get('kho'), []), key=lambda r: r['ngay'], reverse=True):
             if not re.search(t.get('the', ''), r['the']): continue
-            f = next((x for x in r['tep'] if re.search(t['tep'], x['ten'], re.I) and x['link'].startswith(f'https://github.com/{CHU}/')), None)
+            f = next((x for x in r['tep'] if re.search(t['tep'], x['ten'], re.I) and x['link'].startswith(f'https://github.com/{chu(a)}/')), None)
             if f: kq.append(dict(luc=r['ngay'], may=t['may'], so=so(r['the']), ngay=ngay(r['ngay']), nang=nang(f['co']), link=f['link'], moi=co_gi_moi(r['noi_dung']))); break
     return kq
 
@@ -245,5 +246,6 @@ def main():
     ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/bevuihoc/</loc></url><url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
     for p, t in ra.items(): os.makedirs(os.path.dirname(p) or '.', exist_ok=True); open(p, 'w').write(t)
     for a in A: print(a['ten'], '|', ', '.join(f'{x["may"]} {x["so"]}' for x in B[a['id']]) or 'chưa phát hành')
+    import runpy; runpy.run_path('nguon/vivuzo/tao.py')['main']()
     if LOI: print('Có kho khai sai gioi-thieu.json: ' + ', '.join(LOI)); sys.exit(3)
 main()
