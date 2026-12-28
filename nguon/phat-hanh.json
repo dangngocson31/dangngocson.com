@@ -163,6 +163,18 @@
  ],
  "clean": [
   {
+   "ngay": "2026-12-28T07:05:44Z",
+   "noi_dung": "Dọn mô hình AI của LM Studio: chỉ xóa mô hình, giữ lại cuộc trò chuyện và cài đặt.\n\nSHA-256 `NheTenhPC.zip`: `b4c0b37b141edc78c819138acefbb72775dcb6342c1a4587b31b155d23f0302d`",
+   "tep": [
+    {
+     "co": 137747,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.2/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.2"
+  },
+  {
    "ngay": "2026-12-28T03:19:11Z",
    "noi_dung": "Chuyển địa chỉ cập nhật sang kho mới của Vivuzo.\n\nSHA-256 `NheTenhPC.zip`: `b4310d5ca55f619b4f558be99e1e72a738ab8fdd75d5aa150b64e79e326da0ed`",
    "tep": [
