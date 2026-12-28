@@ -1,10 +1,9 @@
 {
  "id": "trong-veo",
  "thu_tu": 4,
- "kho": "trongveo",
  "ten": "Trong Veo",
  "viec": "Gom nhạc lossless về một chỗ",
- "mo_ta": "Nghe nhạc trên máy, ổ mạng và Drive trong một thư viện. Có lời bài hát, cân âm, radio các nước.",
+ "mo_ta": "Bản thử nghiệm. Nghe nhạc trên máy, ổ mạng và Drive trong một thư viện. Có lời bài hát, cân âm, radio các nước.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
   "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
@@ -37,7 +36,7 @@
    "muc": [
     "Chuyển đổi định dạng, sửa thông tin và ảnh bìa",
     "Tìm bài trùng, xem phổ âm để tham khảo chất lượng tệp",
-    "Phát YouTube, trình phát thu nhỏ"
+    "Trình phát thu nhỏ"
    ]
   }
  ],
@@ -52,8 +51,11 @@
   }
  ],
  "luu_y": [
-  "Mong bạn chỉ tải nội dung mình có quyền sử dụng. Với YouTube, ứng dụng phát trực tuyến chứ không tải về.",
-  "Mở liên kết Telegram cần mã kết nối riêng, bạn lấy tại my.telegram.org. Trong Veo là ứng dụng độc lập, không thuộc Telegram.",
+  "Đây là bản thử nghiệm, có thể còn lỗi.",
+  "Windows sẽ cảnh báo khi mở bộ cài vì tệp chưa ký số. Nếu bạn tải từ đúng trang này, bấm Thông tin thêm rồi chọn Vẫn chạy.",
+  "Ai đang dùng bản thử cũ trên Android phải gỡ ra rồi cài lại một lần, vì khóa ký đã đổi. Gỡ ứng dụng sẽ mất danh sách phát, yêu thích và thiết lập lưu trong ứng dụng.",
+  "Bạn chịu trách nhiệm về bản quyền của nhạc mình tải. Mong bạn chỉ tải nội dung mình có quyền sử dụng.",
+  "Mở liên kết Telegram cần mã kết nối riêng, bạn lấy tại my.telegram.org. Trong Veo là ứng dụng độc lập, không liên kết với Telegram.",
   "Một số liên kết có thể chưa tải được, tùy nơi lưu tệp."
  ],
  "tai": [
@@ -72,16 +74,17 @@
  "ghi_chu_anh": "Tên bài và nghệ sĩ trong ảnh là minh họa.",
  "anh": [
   {
-   "tep": "anh/trong-veo/thu-vien.webp",
+   "tep": "anh/trong-veo/kho-1.webp",
    "ta": "Thư viện xếp theo album"
   },
   {
-   "tep": "anh/trong-veo/can-am.webp",
+   "tep": "anh/trong-veo/kho-2.webp",
    "ta": "Mở album và cân âm 10 dải"
   },
   {
-   "tep": "anh/trong-veo/tai-ve.webp",
+   "tep": "anh/trong-veo/kho-3.webp",
    "ta": "Trang tải nhạc từ liên kết"
   }
- ]
+ ],
+ "kho": "trongveo"
 }
