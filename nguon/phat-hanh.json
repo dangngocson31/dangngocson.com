@@ -163,6 +163,18 @@
  ],
  "clean": [
   {
+   "ngay": "2026-12-28T08:35:53Z",
+   "noi_dung": "Ứng dụng đổi tên thành Vivuzo Clean, có biểu tượng mới.\n\nSHA-256 `NheTenhPC.zip`: `9b3e37b87d60d01a889b8eff7dffa92823881b2dcfcc06e32069149f2e227875`",
+   "tep": [
+    {
+     "co": 129566,
+     "link": "https://github.com/vivuzo/clean/releases/download/pc-v2.1.3/NheTenhPC.zip",
+     "ten": "NheTenhPC.zip"
+    }
+   ],
+   "the": "pc-v2.1.3"
+  },
+  {
    "ngay": "2026-12-28T07:05:44Z",
    "noi_dung": "Dọn mô hình AI của LM Studio: chỉ xóa mô hình, giữ lại cuộc trò chuyện và cài đặt.\n\nSHA-256 `NheTenhPC.zip`: `b4c0b37b141edc78c819138acefbb72775dcb6342c1a4587b31b155d23f0302d`",
    "tep": [
