@@ -36,7 +36,7 @@ nav.ds a{display:flex;align-items:center;justify-content:center;gap:6px;padding:
 .chu h2{display:flex;align-items:center;gap:10px;margin:0;font-size:25px}.chu h2 a{text-decoration:none;min-height:44px;display:flex;align-items:center}
 .viec{font-weight:700;color:var(--m)}
 .may{font-size:16px;opacity:.85}
-.play{--m:#5A36D6}.cut{--m:#B93A18}.stamp{--m:#0A6F6C}.clean{--m:#1A7A3D}
+.play{--m:#5A36D6}.cut{--m:#B23714}.stamp{--m:#0A6F6C}.clean{--m:#1A7A3D}
 .the li.play,.the li.cut,.the li.stamp,.the li.clean{border-bottom:8px solid var(--m)}
 .cac-nut{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .nut{display:inline-flex;align-items:center;gap:6px;background:var(--m,#5A36D6);color:#fff;font-weight:700;text-decoration:none;border-radius:24px;padding:8px 20px;min-height:48px}
