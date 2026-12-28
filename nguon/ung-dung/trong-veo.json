@@ -1,14 +1,14 @@
 {
  "id": "trong-veo",
  "thu_tu": 4,
- "ten": "Trong Veo",
+ "ten": "Vivuzo Play",
  "viec": "Gom nhạc lossless về một chỗ",
  "mo_ta": "Bản thử nghiệm. Nghe nhạc trên máy, ổ mạng và Drive trong một thư viện. Có lời bài hát, cân âm, radio các nước.",
  "may": "Windows và Android 8 trở lên",
  "dang_lam": {
   "iPhone": "Bản này đang được xây dựng. Mời bạn ghé lại xem sau."
  },
- "gioi_thieu": "Nhạc chất lượng cao thường nằm rải rác trên ổ cứng, Drive và nhiều liên kết khác nhau. Trong Veo gom về một thư viện có ảnh bìa, có lời, tìm được cả khi gõ không dấu.",
+ "gioi_thieu": "Nhạc chất lượng cao thường nằm rải rác trên ổ cứng, Drive và nhiều liên kết khác nhau. Vivuzo Play gom về một thư viện có ảnh bìa, có lời, tìm được cả khi gõ không dấu.",
  "hop_voi": [
   "Người nghe nhạc lossless, có bộ sưu tập riêng",
   "Người hay nhận nhạc qua liên kết",
@@ -55,7 +55,7 @@
   "Windows sẽ cảnh báo khi mở bộ cài vì tệp chưa ký số. Nếu bạn tải từ đúng trang này, bấm Thông tin thêm rồi chọn Vẫn chạy.",
   "Ai đang dùng bản thử cũ trên Android phải gỡ ra rồi cài lại một lần, vì khóa ký đã đổi. Gỡ ứng dụng sẽ mất danh sách phát, yêu thích và thiết lập lưu trong ứng dụng.",
   "Bạn chịu trách nhiệm về bản quyền của nhạc mình tải. Mong bạn chỉ tải nội dung mình có quyền sử dụng.",
-  "Mở liên kết Telegram cần mã kết nối riêng, bạn lấy tại my.telegram.org. Trong Veo là ứng dụng độc lập, không liên kết với Telegram.",
+  "Mở liên kết Telegram cần mã kết nối riêng, bạn lấy tại my.telegram.org. Vivuzo Play là ứng dụng độc lập, không liên kết với Telegram.",
   "Một số liên kết có thể chưa tải được, tùy nơi lưu tệp."
  ],
  "tai": [
