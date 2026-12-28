@@ -60,17 +60,22 @@ def anh_ve(a, kho, nhanh):
 
 def cap_nhat():
     noi = {json.load(open(f))['id']: json.load(open(f)) for f in glob.glob('nguon/ung-dung/*.json')}
-    kho = json.loads(tai(f'https://api.github.com/users/{CHU}/repos?per_page=100'))
-    nhanh = {k['name']: k['default_branch'] for k in kho if not k['private'] and not k.get('archived')}
     cu = json.load(open(LUU)) if os.path.exists(LUU) else {}
-    theo_kho = {}
-    for k, b in nhanh.items():
-        t = tai_hoac_khong(f'https://raw.githubusercontent.com/{CHU}/{k}/{b}/gioi-thieu.json', toi_da=200_000)
-        if not t: continue
-        try: a = kiem(json.loads(t), k); a['kho'] = k; anh_ve(a, k, b)
-        except Exception as x: print(f'::error::{k}/gioi-thieu.json: {x}'); LOI.append(k); continue
-        theo_kho[a['id']] = a; os.makedirs('nguon/ung-dung', exist_ok=True)
-        json.dump(a, open(f"nguon/ung-dung/{a['id']}.json", 'w'), ensure_ascii=False, indent=1)
+    theo_kho = {}; nhanh = {}
+    for so_huu in (CHU, 'vivuzo'):
+        for r in json.loads(tai(f'https://api.github.com/users/{so_huu}/repos?per_page=100')):
+            if r['private'] or r.get('archived'): continue
+            k, b = r['name'], r['default_branch']
+            if so_huu == CHU: nhanh[k] = b
+            t = tai_hoac_khong(f'https://raw.githubusercontent.com/{so_huu}/{k}/{b}/gioi-thieu.json', toi_da=200_000)
+            if not t: continue
+            try:
+                a = kiem(json.loads(t), k); a['kho'] = k
+                if so_huu != CHU: a['chu'] = so_huu
+                anh_ve(a, k, b)
+            except Exception as x: print(f'::error::{k}/gioi-thieu.json: {x}'); LOI.append(k); continue
+            theo_kho[a['id']] = a; os.makedirs('nguon/ung-dung', exist_ok=True)
+            json.dump(a, open(f"nguon/ung-dung/{a['id']}.json", 'w'), ensure_ascii=False, indent=1)
     noi.update(theo_kho); moi = {}
     for a in noi.values():
         k = a.get('kho')
@@ -148,7 +153,7 @@ def nut_tai(a, b, ngan=False):
     n = ''.join(f'<a class="chinh" data-may="{e(x["may"])}" data-luc="{x["luc"]}" href="{e(x["link"])}">{chu}{e(x["may"])}</a>' for x in b)
     if a.get('mo_web'): n += f'<a class="{"chinh" if not b else "phu"}" href="{e(a["mo_web"]["link"])}">{e(a["mo_web"]["nhan"])}</a>'
     d = json.dumps([[t['may'], t.get('the', ''), t['tep']] for t in a.get('tai') or MAC_DINH], ensure_ascii=False)
-    return f'<div class="nut" data-kho="{e(a.get("kho", ""))}" data-tai="{e(d)}" data-chu="{chu}">{n or "<span class=cho>Đang thử nghiệm</span>"}</div>'
+    return f'<div class="nut" data-kho="{e(a.get("kho", ""))}" data-so-huu="{e(a.get('chu', CHU))}" data-tai="{e(d)}" data-chu="{chu}">{n or "<span class=cho>Đang thử nghiệm</span>"}</div>'
 def ds(l, the='ul'): return f'<{the}>' + ''.join(f'<li>{e(x)}</li>' for x in l) + f'</{the}>'
 def o(l, k): return f'<div class="cot c{len(l)}">' + ''.join(f'<div class="o"><h3>{e(x["ten"])}</h3>{ds(x[k], "ul" if k == "muc" else "ol")}</div>' for x in l) + '</div>'
 def muc(t, n, them='', id='', nut=''): return f'<section class="muc le"{f" id={id}" if id else ""}><div class="bo"><div class="dong"><h2>{t}</h2>{nut}</div>{n}{them}</div></section>\n'

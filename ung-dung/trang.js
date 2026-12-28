@@ -14,10 +14,10 @@
   function hai(n) { return (n < 10 ? '0' : '') + n; }
   function ngay(s) { var d = new Date(luc(s) + 7 * 36e5); return hai(d.getUTCDate()) + '/' + hai(d.getUTCMonth() + 1) + '/' + d.getUTCFullYear(); }
   function nang(b) { return b >= 1e6 ? (b / 1e6).toFixed(1).replace('.', ',') + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB'; }
-  function hoi(kho, xong) {
+  function hoi(chu, kho, xong) {
     var k = 'ph-' + kho, c; try { c = JSON.parse(sessionStorage.getItem(k)); } catch (e) {}
     if (c && new Date().getTime() - c.t < 6e5) return xong(c.d);
-    var x = new XMLHttpRequest(); x.open('GET', 'https://api.github.com/repos/' + CHU + '/' + kho + '/releases?per_page=15'); x.timeout = 8000;
+    var x = new XMLHttpRequest(); x.open('GET', 'https://api.github.com/repos/' + chu + '/' + kho + '/releases?per_page=15'); x.timeout = 8000;
     x.onload = function () {
       if (x.status !== 200) return; var l, d = [], i, a, n;
       try { l = JSON.parse(x.responseText); } catch (e) { return; }
@@ -30,8 +30,9 @@
   function moi(t) { var o = [], i, l = t.split('\n'), b = 0; for (i = 0; i < l.length; i++) { if (/^\s*[-*] /.test(l[i]) && !/SHA-256/.test(l[i])) { b = 1; o.push(l[i].replace(/^\s*[-*] /, '').replace(/[`*]/g, '')); } else if (b && l[i].trim()) break; } return o.slice(0, 12); }
   function sua(nut) {
     var tai; try { tai = JSON.parse(nut.getAttribute('data-tai')); } catch (e) { return; }
-    hoi(nut.getAttribute('data-kho'), function (d) {
-      var kq = [], doi = 0, i, n, m, a, cu, r1, g = 'https://github.com/' + CHU + '/';
+    var chu = nut.getAttribute('data-so-huu') || CHU;
+    hoi(chu, nut.getAttribute('data-kho'), function (d) {
+      var kq = [], doi = 0, i, n, m, a, cu, r1, g = 'https://github.com/' + chu + '/';
       d.sort(function (p, q) { return luc(q[1]) - luc(p[1]); });
       for (i = 0; i < tai.length; i++) { m = null;
         for (n = 0; n < d.length && !m; n++) if (new RegExp(tai[i][1]).test(d[n][0])) for (a = 0; a < d[n][2].length && !m; a++) if (new RegExp(tai[i][2], 'i').test(d[n][2][a][0]) && d[n][2][a][2].indexOf(g) === 0) m = { may: tai[i][0], so: (/\d+(\.\d+)*/.exec(d[n][0]) || [d[n][0]])[0], luc: d[n][1], co: d[n][2][a][1], link: d[n][2][a][2], moi: moi(d[n][3]) };
