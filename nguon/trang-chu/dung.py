@@ -10,21 +10,25 @@ NHOM = {n['ma']: n for n in D['nhom']}
 CC = D['cong_cu']
 for c in CC:
     assert c['nhom'] in NHOM and c['link'].startswith(('https://', 'http://')) and all(c.get(k) for k in ('ten', 'mo_ta', 'may')), 'thiếu mục: ' + c.get('ten', '?')
-hinh = lambda ma: f'<span class="ico {ma}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{NHOM[ma]["hinh"]}</svg></span>'
-nhom = ''.join(f'<button type="button" class="tile" data-nhom="{m}" data-ten="{e(n["ten"])}" aria-pressed="false">{hinh(m)}<span style="display:flex;flex-direction:column;text-align:left"><strong style="font-weight:600">{e(n["ten"])}</strong><span class="mut" style="font-size:14px">{sum(c["nhom"] == m for c in CC)} công cụ</span></span></button>' for m, n in NHOM.items())
+svg = lambda d, s=24: f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
 def the(c):
     ten_nhom = NHOM[c['nhom']]['ten']
-    tim = ' '.join([c['ten'], c['mo_ta'], c['may'], ten_nhom])
-    thu = '<span class="badge">Đã thử</span>' if c['da_thu'] else '<span class="badge">Chưa thử</span>'
-    return (f'<article class="card" data-nhom="{c["nhom"]}" data-tim="{e(tim)}"><div class="dau">{hinh(c["nhom"])}<div><h3>{e(c["ten"])}</h3><p class="mut nho">{e(ten_nhom)}</p></div></div>'
-            f'<p class="mo">{e(c["mo_ta"])}</p><p class="mut nho">Chạy trên: {e(c["may"])}</p>'
-            f'<div class="chan">{thu}<a class="open" href="{e(c["link"])}" target="_blank" rel="noopener" aria-label="Mở công cụ {e(c["ten"])}">Mở công cụ</a></div></article>\n')
+    thu = '<span class="badge">Đã thử</span>' if c['da_thu'] else ''
+    return (f'<a class="chon" href="{e(c["link"])}" target="_blank" rel="noopener"><span class="ico {c["nhom"]}">{svg(NHOM[c["nhom"]]["hinh"])}</span>'
+            f'<span class="chu"><strong>{e(c["ten"])}</strong>{thu}<span>{e(c["mo_ta"])}</span><small>{e(ten_nhom)} · {e(c["may"])}</small></span></a>\n')
 cac_the = ''.join(map(the, CC))
 chua = sum(not c['da_thu'] for c in CC)
-ghi = ('Hiện chưa công cụ nào tôi tự chạy thử.' if chua == len(CC) else f'Còn {chua} công cụ tôi chưa tự chạy thử.')
+ghi = 'Chọn theo giới thiệu của từng dự án, tôi chưa tự chạy thử.' if chua == len(CC) else f'Công cụ không ghi "Đã thử" là tôi chưa tự chạy.'
+kho = json.load(open('vibe-code/du-lieu.json', encoding='utf-8'))
+def dem():
+    m = {}
+    for r in [r for c in kho['cats'] for r in c['repos']] + kho['vn']['repos']:
+        if r.get('dv'): m[r['id']] = 1
+    return len(m)
+so_du_an = dem() // 50 * 50
 v = hashlib.sha256(b''.join(open(f, 'rb').read() for f in ('trang-chu/trang.css', 'trang-chu/trang.js'))).hexdigest()[:8]
-TIEU_DE = 'Đặng Ngọc Sơn: công cụ theo việc cần làm'
-MO_TA = 'Công cụ có dấu hiệu làm bằng AI, xếp theo việc cần làm: hóa đơn, PDF, ảnh, video, học tập, thói quen.'
+TIEU_DE = 'Đặng Ngọc Sơn: tìm công cụ theo việc cần làm'
+MO_TA = 'Tìm công cụ, ứng dụng trên GitHub theo việc cần làm, mô tả bằng tiếng Việt.'
 pathlib.Path('index.html').write_text(f'''<!DOCTYPE html>
 <html lang="vi" data-theme="light">
 <head>
@@ -45,18 +49,21 @@ if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'da
 </head>
 <body>
 <header><div class="wrap"><a class="hieu" href="/"><img src="/tu-sach/anh/son.webp" width="40" height="40" alt="">Đặng Ngọc Sơn</a>
-<nav aria-label="Chính"><a class="nav" href="#cong-cu">Công cụ</a><a class="nav" href="/vibe-code/">Kho quét</a>
+<nav aria-label="Chính"><a class="nav" href="#chon">Chọn sẵn</a><a class="nav" href="#kho">Khám phá</a><a class="nav" href="/vibe-code/">Vibe code</a>
 <button id="den" type="button" class="btn theme chi-js"><span class="sang">Nền tối</span><span class="toi">Nền sáng</span></button></nav></div></header>
-<section class="wrap hero"><h1>Bạn muốn làm việc gì?</h1>
-<p class="mut" style="margin:0;max-width:600px;font-size:18px">Công cụ có dấu hiệu làm bằng AI, chọn theo việc cần làm.</p>
-<label class="tim chi-js">Tìm công cụ<input id="q" type="search" placeholder="Ví dụ: hóa đơn, video, PDF" autocomplete="off"></label></section>
-<section class="wrap chi-js" aria-label="Nhóm việc"><div class="cats">{nhom}</div></section>
-<main id="cong-cu" class="wrap">
-<div class="dau-muc"><h2 id="ten-muc">{len(CC)} công cụ chọn lọc</h2><div class="chi-js" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><span id="so" class="mut" role="status">Đang hiện {len(CC)} công cụ</span><button type="button" id="bo-loc" class="btn" hidden>Xem tất cả</button></div></div>
-<div class="grid">
-{cac_the}</div>
-<p id="trong" class="card" style="margin:0" hidden>Chưa có công cụ phù hợp. Bạn thử từ “hóa đơn”, “video”, “PDF”, hoặc tìm trong <a href="/vibe-code/">kho quét tự động</a>.</p>
-<div class="card ghi"><h2>Cách đọc thẻ công cụ</h2><p>Mô tả lấy theo giới thiệu của từng dự án. {ghi}</p></div>
+<section class="hero"><div class="wrap"><h1>Bạn muốn làm việc gì?</h1>
+<p>Tìm công cụ, ứng dụng trên GitHub theo việc cần làm, đọc mô tả bằng tiếng Việt.</p>
+<form id="tim" class="tim chi-js" role="search"><label for="q" class="an">Tìm công cụ</label><input id="q" type="search" placeholder="Ví dụ: hóa đơn, chấm công, ghép video" autocomplete="off"><button type="submit">Tìm</button></form>
+<p class="goi chi-js">Gợi ý: <button type="button" data-q="pdf">PDF</button><button type="button" data-q="video">Video</button><button type="button" data-q="chi tiêu">Chi tiêu</button><button type="button" data-q="quản lý tòa nhà">Tòa nhà</button><button type="button" data-q="học">Học tập</button></p>
+<dl class="so chi-js"><div><dt>Dự án có mô tả tiếng Việt</dt><dd id="s1">{so_du_an}+</dd></div><div><dt>Lĩnh vực</dt><dd>{len(kho['cats'])}</dd></div><div><dt>Của tác giả Việt Nam</dt><dd id="s3">–</dd></div><div><dt>Dữ liệu ngày</dt><dd id="s4">–</dd></div></dl></div></section>
+<main class="wrap">
+<section id="chon"><div class="dau-muc"><h2>Chọn sẵn cho việc hằng ngày</h2><p class="mut">{ghi}</p></div><div class="luoi-chon">
+{cac_the}</div><button type="button" id="xem-du" class="btn chi-js" style="margin-top:12px;width:100%">Xem đủ {len(CC)} công cụ</button></section>
+<section id="kho" class="chi-js" aria-label="Khám phá kho dự án"><aside><h2>Lĩnh vực</h2><div id="lv" role="group" aria-label="Lĩnh vực"></div></aside>
+<div class="kq"><div class="dau-muc"><h2 id="ten-muc">Khám phá</h2><span id="so" class="mut" role="status">Đang tải…</span></div>
+<div class="loc"><label>Xếp theo <select id="xep"><option value="q">Đánh giá cao</option><option value="s">Nhiều sao</option><option value="p">Mới cập nhật</option></select></label><label class="o"><input type="checkbox" id="thu"> Có trang dùng thử</label><button type="button" id="bo-loc" class="btn" hidden>Xóa bộ lọc</button></div>
+<div id="ds" class="grid"></div><p id="trong" class="card" hidden></p><button type="button" id="them" class="btn" hidden>Xem thêm</button>
+<p class="mut nho">Điểm và thông tin lấy tự động từ GitHub, tôi chưa chạy thử từng dự án. Bạn xem kỹ mã nguồn trước khi cài. <a href="/vibe-code/">Cách chấm điểm và kho đầy đủ</a>.</p></div></section>
 </main>
 <section class="cu"><div class="wrap"><div><h2>Cú Học Giỏi</h2><p>Ứng dụng tôi làm, ôn Toán, Tiếng Việt, Tiếng Anh cho học sinh lớp 1 đến lớp 5.</p></div>
 <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="nut" href="/bevuihoc/">Học trên web</a><a class="open" href="/ung-dung/cu-hoc-gioi/">Xem và tải ứng dụng</a></p></div></section>
@@ -65,4 +72,4 @@ if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'da
 </body>
 </html>
 ''', encoding='utf-8')
-print(f'Trang chủ: {len(CC)} công cụ, {len(NHOM)} nhóm, {chua} chưa thử')
+print(f'Trang chủ: {len(CC)} công cụ chọn sẵn, khoảng {so_du_an} dự án trong kho, {chua} chưa thử')
