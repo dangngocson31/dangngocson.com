@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dựng trang chủ Tủ sách (index.html) từ nguon/tu-sach/sach.json.
+"""Dựng trang Tủ sách (tu-sach/index.html) từ nguon/tu-sach/sach.json.
   python3 nguon/tu-sach/dung.py
 Thêm sách: thêm một mục vào sach.json, chạy nhap-sach.py rồi chạy lại tệp này.
 Bản dịch: tu-sach/sach/<id>/vi-<số chương>.html (chỉ gồm p, h2, h3, ol, li, strong, em, blockquote)."""
@@ -59,7 +59,7 @@ MO_TA = 'Đọc và nghe miễn phí sách kinh điển về tâm lý, kỹ năn
 v = lambda *f: hashlib.sha256(b''.join(open(x, 'rb').read() for x in f)).hexdigest()[:8]
 v1 = v('tu-sach/trang.css', 'tu-sach/trang.js')
 
-open('index.html', 'w', encoding='utf-8').write(f'''<!DOCTYPE html>
+open('tu-sach/index.html', 'w', encoding='utf-8').write(f'''<!DOCTYPE html>
 <html lang="vi" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -67,10 +67,10 @@ open('index.html', 'w', encoding='utf-8').write(f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="{MO_TA}">
 <meta name="theme-color" content="#e4ece7">
-<link rel="canonical" href="https://dangngocson.com/">
+<link rel="canonical" href="https://dangngocson.com/tu-sach/">
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="Đặng Ngọc Sơn: tủ sách"><meta property="og:description" content="{MO_TA}">
-<meta property="og:url" content="https://dangngocson.com/">
+<meta property="og:url" content="https://dangngocson.com/tu-sach/">
 <meta property="og:image" content="https://dangngocson.com/tu-sach/anh/chia-se.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Đặng Ngọc Sơn"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/tu-sach/bieu-tuong.svg">

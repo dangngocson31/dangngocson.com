@@ -1,0 +1,132 @@
+{
+ "nhom": [
+  {
+   "ma": "hd",
+   "ten": "Hóa đơn, chi tiêu",
+   "hinh": "<path d=\"M6 3h12v18l-3-2-3 2-3-2-3 2z\"/><path d=\"M9 8h6M9 12h6\"/>"
+  },
+  {
+   "ma": "gt",
+   "ten": "Giấy tờ, PDF",
+   "hinh": "<path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4M10 13h5M10 17h5\"/>"
+  },
+  {
+   "ma": "anh",
+   "ten": "Ảnh, thiết kế",
+   "hinh": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.6\"/><path d=\"M4 18l5-5 4 4 3-3 4 4\"/>"
+  },
+  {
+   "ma": "vd",
+   "ten": "Video, màn hình",
+   "hinh": "<rect x=\"3\" y=\"5\" width=\"13\" height=\"14\" rx=\"2\"/><path d=\"M16 10l5-3v10l-5-3\"/>"
+  },
+  {
+   "ma": "ht",
+   "ten": "Học tập",
+   "hinh": "<path d=\"M3 8l9-4 9 4-9 4z\"/><path d=\"M7 10v5c3 2.5 7 2.5 10 0v-5\"/>"
+  },
+  {
+   "ma": "tq",
+   "ten": "Thói quen, gia đình",
+   "hinh": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12l3 3 5-6\"/>"
+  }
+ ],
+ "cong_cu": [
+  {
+   "nhom": "hd",
+   "ten": "Invoi",
+   "mo_ta": "Tạo, xem trước và tải hóa đơn PDF.",
+   "may": "Trình duyệt",
+   "link": "https://invoi.xyz",
+   "da_thu": false
+  },
+  {
+   "nhom": "hd",
+   "ten": "Outlayr",
+   "mo_ta": "Ghi chi tiêu, ngân sách, thuê bao và khoản nợ.",
+   "may": "iPhone, Android, web",
+   "link": "https://tryoutlayr.com",
+   "da_thu": false
+  },
+  {
+   "nhom": "gt",
+   "ten": "PDF Craft",
+   "mo_ta": "Chuyển PDF scan sang EPUB hoặc Markdown, có thể dịch cả cuốn sách.",
+   "may": "Web",
+   "link": "https://pdfcraft.ai",
+   "da_thu": false
+  },
+  {
+   "nhom": "gt",
+   "ten": "Folio-OCR",
+   "mo_ta": "Đọc chữ hàng loạt từ bản scan, xuất Word, EPUB hoặc Markdown.",
+   "may": "Máy tính, cần cài Ollama hoặc Docker",
+   "link": "https://vorojar.github.io/Folio-OCR/",
+   "da_thu": false
+  },
+  {
+   "nhom": "anh",
+   "ten": "Canvix",
+   "mo_ta": "Kéo thả để làm ảnh đăng bài, áp phích, bài trình chiếu.",
+   "may": "Trình duyệt trên máy tính, máy tính bảng, điện thoại",
+   "link": "https://canvix.app",
+   "da_thu": false
+  },
+  {
+   "nhom": "anh",
+   "ten": "RapidRAW",
+   "mo_ta": "Chỉnh ảnh RAW, có chọn vùng bằng AI và xử lý hàng loạt.",
+   "may": "Windows, macOS, Linux, Android",
+   "link": "https://getrapidraw.com",
+   "da_thu": false
+  },
+  {
+   "nhom": "vd",
+   "ten": "FreeCut",
+   "mo_ta": "Cắt ghép video nhiều lớp. Trang ghi đang thử nghiệm, có thể còn lỗi.",
+   "may": "Chrome, Edge",
+   "link": "https://www.freecut.net",
+   "da_thu": false
+  },
+  {
+   "nhom": "vd",
+   "ten": "Snow Shot",
+   "mo_ta": "Chụp và quay màn hình, chú thích, đọc chữ trong ảnh.",
+   "may": "Windows, macOS",
+   "link": "https://snowshot.top",
+   "da_thu": false
+  },
+  {
+   "nhom": "ht",
+   "ten": "Read Frog",
+   "mo_ta": "Tiện ích học ngoại ngữ ngay khi đọc trang web, có thẻ ghi nhớ.",
+   "may": "Chrome, Firefox",
+   "link": "https://www.readfrog.app",
+   "da_thu": false
+  },
+  {
+   "nhom": "ht",
+   "ten": "Nibomo",
+   "mo_ta": "Thẻ ghi nhớ để ôn thi, học từ vựng và thuật ngữ.",
+   "may": "iPhone, Android, Mac, web",
+   "link": "https://nibomo.com",
+   "da_thu": false
+  },
+  {
+   "nhom": "tq",
+   "ten": "Kado",
+   "mo_ta": "Theo dõi thói quen bằng điểm, lỡ một ngày không phải làm lại từ đầu.",
+   "may": "iPhone, iPad (iOS 18 trở lên)",
+   "link": "http://getkado.app/",
+   "da_thu": false
+  },
+  {
+   "nhom": "tq",
+   "ten": "PlugBrain",
+   "mo_ta": "Khóa ứng dụng gây xao nhãng, giải toán nhanh mới mở được.",
+   "may": "Android 9 trở lên",
+   "link": "https://plugbrain.app",
+   "da_thu": false
+  }
+ ]
+}
