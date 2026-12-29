@@ -39,6 +39,8 @@ open('index.html', 'w', encoding='utf-8').write(f'''<!DOCTYPE html>
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="Đặng Ngọc Sơn: tủ sách"><meta property="og:description" content="{MO_TA}">
 <meta property="og:url" content="https://dangngocson.com/">
+<meta property="og:image" content="https://dangngocson.com/tu-sach/anh/chia-se.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đặng Ngọc Sơn"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/tu-sach/bieu-tuong.svg">
 <link rel="stylesheet" href="/tu-sach/trang.css?v={v}">
 <script>(function(){{var r=document.documentElement,v;try{{v=localStorage.getItem('pho-nen')}}catch(e){{}}
@@ -50,8 +52,8 @@ if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'da
 <nav aria-label="Chính"><a href="#tu-sach">Tủ sách</a><a href="/bevuihoc/">Cú Học Giỏi</a><a href="/vibe-code/">Vibe code</a>
 <button id="den" type="button"><span class="sang">Bản tối</span><span class="toi">Bản sáng</span></button></nav></header>
 <main id="noi-dung" class="bo">
-<section class="mo-dau"><h1>Mỗi cuốn sách, một điều mang về dùng.</h1>
-<p>Sách gợi ý về tâm lý, kỹ năng sống, kinh tế và quản trị.<span class="chi-js"> Rút một cuốn xuống xem thử.</span></p></section>
+<section class="mo-dau"><img class="chan-dung" src="/tu-sach/anh/son.webp" width="480" height="480" alt="Đặng Ngọc Sơn"><div><h1>Mỗi cuốn sách, một điều mang về dùng.</h1>
+<p>Sách gợi ý về tâm lý, kỹ năng sống, kinh tế và quản trị.<span class="chi-js"> Rút một cuốn xuống xem thử.</span></p></div></section>
 <section class="chi-js" aria-label="Kệ sách">
 <div class="ke">{ke}</div>
 <div class="dang-mo" id="dang-mo" aria-live="polite"><div><p class="cd">{e(TEN_CD[dau["cd"]])}</p><h2>{e(dau["ten"])}</h2><p class="tg">{e(dau["tg"])}</p></div>
