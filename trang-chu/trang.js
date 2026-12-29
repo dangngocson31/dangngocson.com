@@ -26,7 +26,7 @@
     });
     DS = Object.keys(m).map(function (k) { var x = m[k]; var goc = [x.id, x.dv, x.d, x.l, TEN[x.cat]].join(' '); x.tim = tach(bo(goc)); x.dau = tach(goc.toLowerCase().normalize('NFC')); return x; });
     var dem = function (f) { return DS.filter(f).length; };
-    LV = [['', 'Tất cả', DS.length], ['vn', 'Tác giả Việt Nam', vn]].concat(d.cats.map(function (c) {
+    LV = [['', 'Tất cả', DS.length], ['vn', 'Người Việt làm', vn]].concat(d.cats.map(function (c) {
       return [c.k, c.n, dem(function (x) { return x.cat === c.k; })];
     }));
     $('s1').textContent = nf(DS.length); $('s3').textContent = nf(vn); $('s4').textContent = ngay(d.date);
@@ -36,11 +36,11 @@
   function the(x) {
     var p = x.id.split('/'), web = x.h ? (/^https?:\/\//i.test(x.h) ? x.h : 'https://' + x.h) : '';
     var moi = ' target="_blank" rel="noopener nofollow"';
-    return '<article class="card" style="--h:' + (HUE[x.cat] || 0) + '"><span class="nhan">' + esc(TEN[x.cat] || 'Khác') + (x.vn ? ' · Tác giả Việt' : '') + '</span>' +
+    return '<article class="card" style="--h:' + (HUE[x.cat] || 0) + '"><span class="nhan">' + esc(TEN[x.cat] || 'Khác') + (x.vn ? ' · Người Việt làm' : '') + '</span>' +
       '<h3>' + esc(p[1]) + '</h3><p class="mo-ta">' + esc(x.dv) + '</p>' +
-      '<p class="meta"><span>★ ' + nf(x.s) + '</span><span>Cập nhật ' + ngay(x.p) + '</span>' + (x.r.indexOf('Không có license') >= 0 ? '<span>Chưa có giấy phép</span>' : '') + '</p>' +
+      '<p class="meta"><span>★ ' + nf(x.s) + '</span><span>Cập nhật ' + ngay(x.p) + '</span>' + (x.r.indexOf('Không có license') >= 0 ? '<span>Chưa ghi giấy phép</span>' : '') + '</p>' +
       '<div class="nut-the">' + (web ? '<a class="open chinh" href="' + esc(web) + '"' + moi + ' aria-label="Dùng thử ' + esc(p[1]) + ' (mở thẻ mới)">Dùng thử</a>' : '') +
-      '<a class="open" href="https://github.com/' + esc(x.id) + '"' + moi + ' aria-label="Mã nguồn ' + esc(p[1]) + ' (mở thẻ mới)">Mã nguồn</a></div></article>';
+      '<a class="open" href="https://github.com/' + esc(x.id) + '"' + moi + ' aria-label="Xem trên GitHub: ' + esc(p[1]) + ' (mở thẻ mới)">Xem trên GitHub</a></div></article>';
   }
 
   function ve() {
@@ -61,13 +61,13 @@
     $('lv').innerHTML = LV.map(function (l) {
       return '<button type="button" data-k="' + l[0] + '" aria-pressed="' + (l[0] === muc) + '">' + esc(l[1]) + '<small>' + l[2] + '</small></button>';
     }).join('');
-    $('ten-muc').textContent = tu.length ? 'Kết quả cho "' + $('q').value.trim() + '"' : muc === 'vn' ? 'Tác giả Việt Nam' : muc ? TEN[muc] : 'Khám phá';
-    $('so').textContent = nf(ds.length) + ' dự án';
+    $('ten-muc').textContent = tu.length ? 'Kết quả cho "' + $('q').value.trim() + '"' : muc === 'vn' ? 'Người Việt làm' : muc ? TEN[muc] : 'Xem thêm nhiều nữa';
+    $('so').textContent = nf(ds.length) + ' công cụ';
     $('ds').innerHTML = ds.slice(0, gioiHan).map(the).join('');
     $('them').hidden = ds.length <= gioiHan;
     $('bo-loc').hidden = !muc && !tu.length && !web;
     $('trong').hidden = ds.length > 0;
-    $('trong').textContent = 'Chưa có dự án khớp. Bạn thử từ ngắn hơn, ví dụ "hóa đơn", "video", "PDF".';
+    $('trong').textContent = 'Chưa thấy cái nào khớp. Bạn thử từ ngắn hơn xem, ví dụ "hóa đơn", "video" hay "PDF".';
     $('chon').hidden = tu.length > 0;
   }
   function lamLai() { gioiHan = BUOC; ve(); }
@@ -102,5 +102,5 @@
 
   var co = window.DU_LIEU ? Promise.resolve(window.DU_LIEU) : fetch('/vibe-code/du-lieu.json').then(function (a) { if (!a.ok) throw 0; return a.json(); });
   co.then(function (d) { nap(d); theoDiaChi(); if (/^#nhom=/.test(location.hash)) toiKho(); })
-    .catch(function () { $('so').textContent = 'Không tải được kho dự án. Bạn tải lại trang giúp tôi.'; });
+    .catch(function () { $('so').textContent = 'Danh sách chưa tải được. Bạn tải lại trang giúp mình nhé.'; });
 })();

@@ -18,7 +18,7 @@ def the(c):
             f'<span class="chu"><strong>{e(c["ten"])}</strong>{thu}<span>{e(c["mo_ta"])}</span><small>{e(ten_nhom)} · {e(c["may"])}</small></span></a>\n')
 cac_the = ''.join(map(the, CC))
 chua = sum(not c['da_thu'] for c in CC)
-ghi = 'Chọn theo giới thiệu của từng dự án, tôi chưa tự chạy thử.' if chua == len(CC) else f'Công cụ không ghi "Đã thử" là tôi chưa tự chạy.'
+ghi = 'Mình chọn theo lời giới thiệu của từng công cụ, chưa tự dùng thử.' if chua == len(CC) else f'Cái nào chưa ghi "Đã thử" là mình chưa tự dùng.'
 kho = json.load(open('vibe-code/du-lieu.json', encoding='utf-8'))
 def dem():
     m = {}
@@ -27,8 +27,8 @@ def dem():
     return len(m)
 so_du_an = dem() // 50 * 50
 v = hashlib.sha256(b''.join(open(f, 'rb').read() for f in ('trang-chu/trang.css', 'trang-chu/trang.js'))).hexdigest()[:8]
-TIEU_DE = 'Đặng Ngọc Sơn: tìm công cụ theo việc cần làm'
-MO_TA = 'Tìm công cụ, ứng dụng trên GitHub theo việc cần làm, mô tả bằng tiếng Việt.'
+TIEU_DE = 'Đặng Ngọc Sơn: tìm công cụ, ứng dụng bạn cần'
+MO_TA = 'Tìm công cụ, ứng dụng mà bạn cần làm, có mô tả tiếng Việt dễ đọc.'
 pathlib.Path('index.html').write_text(f'''<!DOCTYPE html>
 <html lang="vi" data-theme="light">
 <head>
@@ -49,24 +49,24 @@ if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'da
 </head>
 <body>
 <header><div class="wrap"><a class="hieu" href="/"><img src="/tu-sach/anh/son.webp" width="40" height="40" alt="">Đặng Ngọc Sơn</a>
-<nav aria-label="Chính"><a class="nav" href="#chon">Chọn sẵn</a><a class="nav" href="#kho">Khám phá</a><a class="nav" href="/vibe-code/">Vibe code</a>
+<nav aria-label="Chính"><a class="nav" href="#chon">Gợi ý</a><a class="nav" href="#kho">Xem thêm</a><a class="nav" href="/vibe-code/">Vibe code</a>
 <button id="den" type="button" class="btn theme chi-js"><span class="sang">Nền tối</span><span class="toi">Nền sáng</span></button></nav></div></header>
 <section class="hero"><div class="wrap"><h1>Bạn muốn làm việc gì?</h1>
-<p>Tìm công cụ, ứng dụng trên GitHub theo việc cần làm, đọc mô tả bằng tiếng Việt.</p>
-<form id="tim" class="tim chi-js" role="search"><label for="q" class="an">Tìm công cụ</label><input id="q" type="search" placeholder="Ví dụ: hóa đơn, chấm công, ghép video" autocomplete="off"><button type="submit">Tìm</button></form>
-<p class="goi chi-js">Gợi ý: <button type="button" data-q="pdf">PDF</button><button type="button" data-q="video">Video</button><button type="button" data-q="chi tiêu">Chi tiêu</button><button type="button" data-q="quản lý tòa nhà">Tòa nhà</button><button type="button" data-q="học">Học tập</button></p>
-<dl class="so chi-js"><div><dt>Dự án có mô tả tiếng Việt</dt><dd id="s1">{so_du_an}+</dd></div><div><dt>Lĩnh vực</dt><dd>{len(kho['cats'])}</dd></div><div><dt>Của tác giả Việt Nam</dt><dd id="s3">–</dd></div><div><dt>Dữ liệu ngày</dt><dd id="s4">–</dd></div></dl></div></section>
+<p>Tìm công cụ, ứng dụng mà bạn cần làm.</p>
+<form id="tim" class="tim chi-js" role="search"><label for="q" class="an">Tìm công cụ</label><input id="q" type="search" placeholder="Thử gõ: hóa đơn, chấm công, ghép video" autocomplete="off"><button type="submit">Tìm</button></form>
+<p class="goi chi-js">Hoặc chọn nhanh: <button type="button" data-q="pdf">PDF</button><button type="button" data-q="video">Video</button><button type="button" data-q="chi tiêu">Chi tiêu</button><button type="button" data-q="quản lý tòa nhà">Tòa nhà</button><button type="button" data-q="học">Học tập</button></p>
+<dl class="so chi-js"><div><dt>Công cụ để bạn chọn</dt><dd id="s1">{so_du_an}+</dd></div><div><dt>Lĩnh vực</dt><dd>{len(kho['cats'])}</dd></div><div><dt>Do người Việt làm</dt><dd id="s3">–</dd></div><div><dt>Cập nhật ngày</dt><dd id="s4">–</dd></div></dl></div></section>
 <main class="wrap">
-<section id="chon"><div class="dau-muc"><h2>Chọn sẵn cho việc hằng ngày</h2><p class="mut">{ghi}</p></div><div class="luoi-chon">
-{cac_the}</div><button type="button" id="xem-du" class="btn chi-js" style="margin-top:12px;width:100%">Xem đủ {len(CC)} công cụ</button></section>
-<section id="kho" class="chi-js" aria-label="Khám phá kho dự án"><aside><h2>Lĩnh vực</h2><div id="lv" role="group" aria-label="Lĩnh vực"></div></aside>
-<div class="kq"><div class="dau-muc"><h2 id="ten-muc">Khám phá</h2><span id="so" class="mut" role="status">Đang tải…</span></div>
-<div class="loc"><label>Xếp theo <select id="xep"><option value="q">Đánh giá cao</option><option value="s">Nhiều sao</option><option value="p">Mới cập nhật</option></select></label><label class="o"><input type="checkbox" id="thu"> Có trang dùng thử</label><button type="button" id="bo-loc" class="btn" hidden>Xóa bộ lọc</button></div>
+<section id="chon"><div class="dau-muc"><h2>Mấy việc hay gặp, xem thử nhé</h2><p class="mut">{ghi}</p></div><div class="luoi-chon">
+{cac_the}</div><button type="button" id="xem-du" class="btn chi-js" style="margin-top:12px;width:100%">Xem cả {len(CC)} gợi ý</button></section>
+<section id="kho" class="chi-js" aria-label="Khám phá kho dự án"><aside><h2>Bạn quan tâm mảng nào?</h2><div id="lv" role="group" aria-label="Lĩnh vực"></div></aside>
+<div class="kq"><div class="dau-muc"><h2 id="ten-muc">Xem thêm nhiều nữa</h2><span id="so" class="mut" role="status">Đang tải…</span></div>
+<div class="loc"><label>Xếp theo <select id="xep"><option value="q">Điểm cao</option><option value="s">Nhiều người thích</option><option value="p">Mới cập nhật</option></select></label><label class="o"><input type="checkbox" id="thu"> Mở dùng thử được</label><button type="button" id="bo-loc" class="btn" hidden>Xóa bộ lọc</button></div>
 <div id="ds" class="grid"></div><p id="trong" class="card" hidden></p><button type="button" id="them" class="btn" hidden>Xem thêm</button>
-<p class="mut nho">Điểm và thông tin lấy tự động từ GitHub, tôi chưa chạy thử từng dự án. Bạn xem kỹ mã nguồn trước khi cài. <a href="/vibe-code/">Cách chấm điểm và kho đầy đủ</a>.</p></div></section>
+<p class="mut nho">Thông tin và điểm được lấy tự động từ GitHub, mình chưa dùng thử hết. Trước khi cài, bạn nhớ xem kỹ cho yên tâm nhé. <a href="/vibe-code/">Xem cách chấm điểm và cả kho</a>.</p></div></section>
 </main>
-<section class="cu"><div class="wrap"><div><h2>Cú Học Giỏi</h2><p>Ứng dụng tôi làm, ôn Toán, Tiếng Việt, Tiếng Anh cho học sinh lớp 1 đến lớp 5.</p></div>
-<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="nut" href="/bevuihoc/">Học trên web</a><a class="open" href="/ung-dung/cu-hoc-gioi/">Xem và tải ứng dụng</a></p></div></section>
+<section class="cu"><div class="wrap"><div><h2>Cú Học Giỏi</h2><p>Ứng dụng mình làm để các con lớp 1 đến lớp 5 ôn Toán, Tiếng Việt và Tiếng Anh.</p></div>
+<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="nut" href="/bevuihoc/">Vào học trên web</a><a class="open" href="/ung-dung/cu-hoc-gioi/">Xem và tải về</a></p></div></section>
 <footer class="wrap"><span class="mut">Đặng Ngọc Sơn</span><a class="nav" href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a class="nav" href="https://github.com/dangngocson31">github.com/dangngocson31</a></footer>
 <script src="/trang-chu/trang.js?v={v}"></script>
 </body>

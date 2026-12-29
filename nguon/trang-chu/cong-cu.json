@@ -35,7 +35,7 @@
   {
    "nhom": "hd",
    "ten": "Invoi",
-   "mo_ta": "Tạo, xem trước và tải hóa đơn PDF.",
+   "mo_ta": "Điền vài dòng, xem trước rồi tải hóa đơn PDF.",
    "may": "Trình duyệt",
    "link": "https://invoi.xyz",
    "da_thu": false
@@ -43,7 +43,7 @@
   {
    "nhom": "hd",
    "ten": "Outlayr",
-   "mo_ta": "Ghi chi tiêu, ngân sách, thuê bao và khoản nợ.",
+   "mo_ta": "Ghi lại tiền chi, ngân sách, phí thuê bao và các khoản nợ.",
    "may": "iPhone, Android, web",
    "link": "https://tryoutlayr.com",
    "da_thu": false
@@ -51,7 +51,7 @@
   {
    "nhom": "gt",
    "ten": "PDF Craft",
-   "mo_ta": "Chuyển PDF scan sang EPUB hoặc Markdown, có thể dịch cả cuốn sách.",
+   "mo_ta": "Biến bản PDF chụp quét thành sách EPUB hoặc Markdown, dịch được cả cuốn.",
    "may": "Web",
    "link": "https://pdfcraft.ai",
    "da_thu": false
@@ -59,7 +59,7 @@
   {
    "nhom": "gt",
    "ten": "Folio-OCR",
-   "mo_ta": "Đọc chữ hàng loạt từ bản scan, xuất Word, EPUB hoặc Markdown.",
+   "mo_ta": "Lấy chữ từ nhiều bản quét một lúc, lưu ra Word, EPUB hoặc Markdown.",
    "may": "Máy tính, cần cài Ollama hoặc Docker",
    "link": "https://vorojar.github.io/Folio-OCR/",
    "da_thu": false
@@ -67,7 +67,7 @@
   {
    "nhom": "anh",
    "ten": "Canvix",
-   "mo_ta": "Kéo thả để làm ảnh đăng bài, áp phích, bài trình chiếu.",
+   "mo_ta": "Kéo thả là làm được ảnh đăng bài, áp phích hay trang trình chiếu.",
    "may": "Trình duyệt trên máy tính, máy tính bảng, điện thoại",
    "link": "https://canvix.app",
    "da_thu": false
@@ -75,7 +75,7 @@
   {
    "nhom": "anh",
    "ten": "RapidRAW",
-   "mo_ta": "Chỉnh ảnh RAW, có chọn vùng bằng AI và xử lý hàng loạt.",
+   "mo_ta": "Chỉnh ảnh RAW, có AI giúp chọn vùng, làm được nhiều ảnh một lượt.",
    "may": "Windows, macOS, Linux, Android",
    "link": "https://getrapidraw.com",
    "da_thu": false
@@ -83,7 +83,7 @@
   {
    "nhom": "vd",
    "ten": "FreeCut",
-   "mo_ta": "Cắt ghép video nhiều lớp. Trang ghi đang thử nghiệm, có thể còn lỗi.",
+   "mo_ta": "Cắt ghép video nhiều lớp ngay trên trình duyệt. Đang thử nghiệm nên có thể còn lỗi.",
    "may": "Chrome, Edge",
    "link": "https://www.freecut.net",
    "da_thu": false
@@ -91,7 +91,7 @@
   {
    "nhom": "vd",
    "ten": "Snow Shot",
-   "mo_ta": "Chụp và quay màn hình, chú thích, đọc chữ trong ảnh.",
+   "mo_ta": "Chụp, quay màn hình, ghi chú lên ảnh và lấy chữ trong ảnh.",
    "may": "Windows, macOS",
    "link": "https://snowshot.top",
    "da_thu": false
@@ -99,7 +99,7 @@
   {
    "nhom": "ht",
    "ten": "Read Frog",
-   "mo_ta": "Tiện ích học ngoại ngữ ngay khi đọc trang web, có thẻ ghi nhớ.",
+   "mo_ta": "Vừa đọc web vừa học ngoại ngữ, từ mới lưu thành thẻ để ôn.",
    "may": "Chrome, Firefox",
    "link": "https://www.readfrog.app",
    "da_thu": false
@@ -107,7 +107,7 @@
   {
    "nhom": "ht",
    "ten": "Nibomo",
-   "mo_ta": "Thẻ ghi nhớ để ôn thi, học từ vựng và thuật ngữ.",
+   "mo_ta": "Làm thẻ ghi nhớ để ôn thi, học từ mới và thuật ngữ.",
    "may": "iPhone, Android, Mac, web",
    "link": "https://nibomo.com",
    "da_thu": false
@@ -115,7 +115,7 @@
   {
    "nhom": "tq",
    "ten": "Kado",
-   "mo_ta": "Theo dõi thói quen bằng điểm, lỡ một ngày không phải làm lại từ đầu.",
+   "mo_ta": "Giữ thói quen bằng cách tính điểm, lỡ một ngày cũng không mất công từ đầu.",
    "may": "iPhone, iPad (iOS 18 trở lên)",
    "link": "http://getkado.app/",
    "da_thu": false
@@ -123,7 +123,7 @@
   {
    "nhom": "tq",
    "ten": "PlugBrain",
-   "mo_ta": "Khóa ứng dụng gây xao nhãng, giải toán nhanh mới mở được.",
+   "mo_ta": "Muốn mở ứng dụng hay làm mất tập trung thì phải giải toán trước đã.",
    "may": "Android 9 trở lên",
    "link": "https://plugbrain.app",
    "da_thu": false
