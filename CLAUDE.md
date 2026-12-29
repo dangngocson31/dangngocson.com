@@ -1,6 +1,6 @@
 # dangngocson.com: chỉ dẫn cho agent
 
-Trang giới thiệu ứng dụng (`/ung-dung/`), Tổng hợp vibe code (`/vibe-code/`), bản web Cú Học Giỏi (`/bevuihoc/`). GitHub Pages. Đọc `README.md` trước.
+Trang cá nhân Tủ sách (`/`), trang giới thiệu Cú Học Giỏi (`/ung-dung/cu-hoc-gioi/`), Tổng hợp vibe code (`/vibe-code/`), bản web Cú Học Giỏi (`/bevuihoc/`). GitHub Pages. Đọc `README.md` trước.
 
 ## Kiểm thử
 `bash nguon/kiem-thu.sh` (khoảng nửa phút): dựng lại trang, mở mọi trang ở khổ điện thoại và máy tính, nền sáng và tối.
@@ -8,7 +8,9 @@ Trang giới thiệu ứng dụng (`/ung-dung/`), Tổng hợp vibe code (`/vibe
 ## Riêng của dự án
 - **Gộp vào `main` là lên web ngay.** Agent chỉ được tự gộp khi trang đang hỏng (lỗi JavaScript, liên kết chết, tràn ngang). Đổi câu chữ, nội dung, bố cục: để ở nhánh, ghi "Cần anh quyết".
 - Không sửa tay `index.html` trong `ung-dung/`, `vibe-code/`, `bevuihoc/`: đều do công cụ sinh ra.
-- Giữ kiểu Phố nhỏ, phông Phudu và Be Vietnam Pro, màu đã chốt.
+- Trang chủ theo kiểu Kệ sách (anh Sơn chốt 29/12/2026): phông Bricolage Grotesque và Be Vietnam Pro, bốn màu theo chủ đề. Các trang con giữ kiểu cũ tới khi anh yêu cầu đổi.
+- `index.html` ở gốc do `nguon/tu-sach/dung.py` sinh ra. Sách trong tủ là sách gợi ý, không ghi là anh đã đọc khi anh chưa xác nhận.
+- Không liên kết sang vivuzo.com, không nhắc công việc ở nơi làm.
 
 ## Khi anh Sơn báo lỗi trong đoạn chat
 Anh báo lỗi ngay trong chat của từng ứng dụng, không tự điền bảng việc. Phiên chat nhận lỗi phải:

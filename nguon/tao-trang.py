@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dựng trang Phố Ứng Dụng từ nội dung (nguon/ung-dung/*.json) và bản phát hành trên GitHub.
+"""Dựng trang giới thiệu từng ứng dụng từ nội dung (nguon/ung-dung/*.json) và bản phát hành trên GitHub.
   python3 nguon/tao-trang.py              lấy dữ liệu mới rồi dựng
   python3 nguon/tao-trang.py --tai-cho    dựng từ dữ liệu đã lưu, không cần mạng
 Nội dung lấy theo thứ tự: tệp gioi-thieu.json trong kho ứng dụng, không có thì dùng tệp trong nguon/ung-dung/."""
@@ -138,11 +138,11 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <body class="{lop}">
 <a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
 '''
-NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="{g}">Phố Ứng Dụng</a>
-<a href="{g}#ung-dung" aria-current="true">Ứng dụng</a><a href="{g}#cach-lam">Đôi lời</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
+NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="/">Đặng Ngọc Sơn</a>
+<a href="/#tu-sach">Tủ sách</a><a href="/vibe-code/">Vibe code</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
-CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Phố Ứng Dụng</strong><span class="giua">Phát triển: Đặng Ngọc Sơn</span>
+CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Đặng Ngọc Sơn</strong>
 <a href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a href="https://github.com/{chu}">github.com/{chu}</a></div></footer>
 <script src="{g}trang.js?v={v}"></script>
 </body>
@@ -179,7 +179,7 @@ def chi_tiet(a, b, tat_ca, v):
     logo = f'<img src="{g}{e(a["logo"])}" alt="">' if a.get('logo') else ''
     kt = [(x, kich('ung-dung/' + x['tep'])) for x in a.get('anh', [])]; ngang = sum(w > c for _, (w, c) in kt) * 2 > len(kt)
     ngo = f'<img class="ngo" src="{g}{e(kt[0][0]["tep"])}" width="{kt[0][1][0]}" height="{kt[0][1][1]}" alt="">' if kt and not ngang else ''
-    h += f'''<main id="noi-dung"><section class="mat le"><div class="bo"><a class="lui" href="{g}#{a['id']}">‹ Về phố</a><div class="hai"><div class="tom">
+    h += f'''<main id="noi-dung"><section class="mat le"><div class="bo"><a class="lui" href="/">‹ Trang chủ</a><div class="hai"><div class="tom">
 <div class="ten">{logo}<h1>{e(a['ten'])}</h1></div><p class="viec">{e(a['viec'])}</p><p>{e(a.get('gioi_thieu') or a['mo_ta'])}</p><div id="tai">{nut_tai(a, b)}
 <p class="ban">{e(a['may'])}{them_may}<span class="bm" data-dai="1">{'<br>Bản mới nhất: ' + e(ban) if ban else ''}</span></p>{dang_lam(a, True)}</div></div>{ngo}{qr}</div></div></section>
 '''
@@ -215,31 +215,7 @@ def kich(p):
         i += 2 + int.from_bytes(d[i + 2:i + 4], 'big')
     raise ValueError('không đọc được ảnh ' + p)
 
-def trang_chu(A, B, v):
-    ta = 'Những ứng dụng nhỏ cho gia đình, giao diện tiếng Việt.'
-    nha = ''
-    for i, a in enumerate(A):
-        if i and i % 3 == 0: nha += '<i class="via" aria-hidden="true"></i>'
-        t = open(f'nguon/nha/{i % 5 + 1}.html').read().replace('{{LINK}}', a['id'] + '/').replace('{{TEN}}', e(a['ten']))
-        nha += t.replace('{{LOGO}}', e(a['logo'])) if a.get('logo') else re.sub(r'<image .*?</image>', '', t)
-    den = ''.join(f'<span style="background:{c};box-shadow:0 0 1.4rem {c}"></span>' for c in ['#ff6a4d', '#ffd06b'] * 5)
-    the = ''
-    for i, a in enumerate(A):
-        b = B[a['id']]; n, c = MAU[i % 5]; bn = ' · '.join(f'{x["may"]} {x["so"]}' for x in b)
-        the += f'''<article class="uv" id="{a['id']}"><h3 style="background:{n};color:{c}">{e(a['ten'])}{f'<img src="{e(a["logo"])}" alt="" width="48" height="48">' if a.get('logo') else ''}</h3>
-<div class="ruot"><p><strong>{e(a['viec'])}</strong></p><p>{e(a['mo_ta'])}</p><p class="may">{e(a['may'])}<span class="bm">{'<br>Bản mới nhất: ' + e(bn) if bn else ''}</span>{dang_lam(a)}</p>{nut_tai(a, b, True)}</div><a class="xem" href="{a['id']}/" aria-label="Xem thêm về {e(a['ten'])}: chức năng, hướng dẫn"><span>Xem thêm chức năng, hướng dẫn</span><span aria-hidden="true">›</span></a></article>
-'''
-    lop = 'the' + {1: ' du1', 2: ' du2'}.get(len(A) % 3, '') + (' le2' if len(A) % 2 else '')
-    return DAU.format(tieu_de='Phố Ứng Dụng', mo_ta=e(ta), link=WEB, web=WEB, g='', v=v, lop='') + NAV.format(g='./') + f'''<main id="noi-dung"><section class="pho">{open('nguon/nha/troi.html').read()}
-<div class="loi le"><h1>Ứng dụng nhỏ cho việc hằng ngày</h1><p>Giao diện tiếng Việt, dùng được ngay. Mời bạn ghé chơi.</p></div>
-<div class="den toi" aria-hidden="true">{den}</div><div class="cuon"><div class="day">{nha}</div><div class="he"></div></div><div class="duong"></div></section>
-<section id="ung-dung" class="muc le"><div class="bo"><h2>Mỗi nhà một nghề</h2><div class="{lop}">
-{the}</div></div></section>
-<section id="cach-lam" class="ba le"><div class="bo"><h2>Đôi lời với bạn</h2>
-<div><h3>Mời bạn dùng thử</h3><p>Những ứng dụng đã có nút tải, bạn cứ tải về dùng thử, thấy hợp thì giữ lại.</p></div>
-<div><h3>Vẫn đang hoàn thiện</h3><p>Ứng dụng do một người làm nên khó tránh thiếu sót. Dữ liệu quan trọng, bạn nhớ sao lưu trước cho yên tâm.</p></div>
-<div><h3>Rất mong bạn góp ý</h3><p>Gặp lỗi hay muốn có thêm chức năng, bạn nhắn cho Đặng Ngọc Sơn qua email ở cuối trang.</p></div></div></section></main>
-''' + CUOI.format(g='', v=v, chu=CHU)
+CHUYEN = '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đặng Ngọc Sơn</title><meta name="viewport" content="width=device-width"><meta http-equiv="refresh" content="0;url=/"><link rel="canonical" href="https://dangngocson.com/"></head><body><p><a href="/">Về trang chủ</a></p></body></html>\n'
 
 LOI = []
 def main():
@@ -247,8 +223,8 @@ def main():
     A = sorted((tam_dung(kiem(json.load(open(f)), f)) for f in glob.glob('nguon/ung-dung/*.json')), key=lambda a: (a.get('thu_tu', 99), a['ten']))
     ph = json.load(open(LUU)); B = {a['id']: ban_tai(a, ph) for a in A}
     import hashlib; v = hashlib.sha256(open('ung-dung/trang.css', 'rb').read() + open('ung-dung/trang.js', 'rb').read()).hexdigest()[:8]
-    ra = {'ung-dung/index.html': trang_chu(A, B, v), **{f'ung-dung/{a["id"]}/index.html': chi_tiet(a, B[a['id']], A, v) for a in A}}
-    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{WEB}{x}</loc></url>' for x in [''] + [a['id'] + '/' for a in A]) + '<url><loc>https://dangngocson.com/bevuihoc/</loc></url><url><loc>https://dangngocson.com/vibe-code/</loc></url></urlset>\n'
+    ra = {'ung-dung/index.html': CHUYEN, **{f'ung-dung/{a["id"]}/index.html': chi_tiet(a, B[a['id']], A, v) for a in A}}
+    ra['sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://dangngocson.com/{x}</loc></url>' for x in [''] + [f'ung-dung/{a["id"]}/' for a in A] + ['bevuihoc/', 'vibe-code/']) + '</urlset>\n'
     for p, t in ra.items(): os.makedirs(os.path.dirname(p) or '.', exist_ok=True); open(p, 'w').write(t)
     for a in A: print(a['ten'], '|', ', '.join(f'{x["may"]} {x["so"]}' for x in B[a['id']]) or 'chưa phát hành')
     if LOI: print('Có kho khai sai gioi-thieu.json: ' + ', '.join(LOI)); sys.exit(3)

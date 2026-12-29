@@ -1,0 +1,22 @@
+{
+ "chu_de": [
+  {"ma": "tam-ly", "ten": "Tâm lý"},
+  {"ma": "ky-nang", "ten": "Kỹ năng sống"},
+  {"ma": "kinh-te", "ten": "Kinh tế"},
+  {"ma": "quan-tri", "ten": "Quản trị"}
+ ],
+ "sach": [
+  {"id": "tu-duy-nhanh-va-cham", "cd": "tam-ly", "ten": "Tư duy nhanh và chậm", "tg": "Daniel Kahneman", "y": "Câu trả lời đến quá nhanh và quá trơn tru là lúc nên chậm lại, xem mình đang biết hay đang đoán.", "thu": "Trước một quyết định lớn, viết ra một thông tin mình còn thiếu."},
+  {"id": "di-tim-le-song", "cd": "tam-ly", "ten": "Đi tìm lẽ sống", "tg": "Viktor E. Frankl", "y": "Hoàn cảnh có thể lấy đi rất nhiều, nhưng con người vẫn còn quyền chọn thái độ đối diện.", "thu": "Gặp chuyện không đổi được, hỏi: phần nào vẫn do mình quyết?"},
+  {"id": "nhung-don-tam-ly-trong-thuyet-phuc", "cd": "tam-ly", "ten": "Những đòn tâm lý trong thuyết phục", "gay": "Đòn tâm lý thuyết phục", "tg": "Robert B. Cialdini", "y": "Được tặng trước, thấy nhiều người làm, nghe nói sắp hết: những tín hiệu khiến ta dễ gật đầu hơn mình nghĩ.", "thu": "Thấy bị thúc phải chốt ngay, hẹn lại hôm sau rồi mới trả lời."},
+  {"id": "thoi-quen-nguyen-tu", "cd": "ky-nang", "ten": "Thói quen nguyên tử", "tg": "James Clear", "y": "Thay đổi bền đến từ việc nhỏ lặp lại đều. Làm cho việc tốt dễ bắt đầu thì không phải gồng ý chí.", "thu": "Gắn một việc hai phút vào ngay sau một việc đã làm hằng ngày."},
+  {"id": "7-thoi-quen-hieu-qua", "cd": "ky-nang", "ten": "7 thói quen hiệu quả", "tg": "Stephen R. Covey", "y": "Việc quan trọng mà chưa gấp dễ bị bỏ quên nhất, và đó là việc đáng giữ chỗ trong lịch.", "thu": "Đầu tuần, đặt giờ cho một việc quan trọng trước khi lịch bị lấp đầy."},
+  {"id": "dac-nhan-tam", "cd": "ky-nang", "ten": "Đắc nhân tâm", "tg": "Dale Carnegie", "y": "Người ta mở lòng khi thấy mình được chú ý thật. Chê vội thường chỉ làm người nghe tự vệ.", "thu": "Trong cuộc nói chuyện tới, hỏi thêm một câu trước khi nêu ý mình."},
+  {"id": "tam-ly-hoc-ve-tien", "cd": "kinh-te", "ten": "Tâm lý học về tiền", "tg": "Morgan Housel", "y": "Giữ được tiền phụ thuộc vào cách cư xử nhiều hơn là vào độ giỏi tính toán.", "thu": "Chọn một khoản để dành đều đặn, không cần chờ có mục đích cụ thể."},
+  {"id": "kinh-te-hoc-hai-huoc", "cd": "kinh-te", "ten": "Kinh tế học hài hước", "tg": "Steven D. Levitt, Stephen J. Dubner", "y": "Người ta phản ứng theo động lực. Gặp một hành vi lạ, hãy tìm xem ai được gì và mất gì.", "thu": "Trước khi đặt ra một mức thưởng hay phạt, đoán xem người ta sẽ lách thế nào."},
+  {"id": "cu-hich", "cd": "kinh-te", "ten": "Cú hích", "tg": "Richard H. Thaler, Cass R. Sunstein", "y": "Cách bày lựa chọn ảnh hưởng tới điều người ta chọn. Đặt phương án tốt làm mặc định, vẫn để họ đổi được.", "thu": "Sửa một biểu mẫu để lựa chọn nên làm cũng là lựa chọn dễ nhất."},
+  {"id": "nha-quan-tri-hieu-qua", "cd": "quan-tri", "ten": "Nhà quản trị hiệu quả", "tg": "Peter F. Drucker", "y": "Muốn làm đúng việc, trước hết phải biết thời gian của mình thật sự đi đâu.", "thu": "Ghi lại giờ làm trong ba ngày, rồi bỏ hoặc giao bớt một việc."},
+  {"id": "tu-tot-den-vi-dai", "cd": "quan-tri", "ten": "Từ tốt đến vĩ đại", "tg": "Jim Collins", "y": "Chọn đúng người và đặt đúng chỗ trước, rồi mới bàn đi hướng nào.", "thu": "Với một việc đang tắc, hỏi ai nên làm trước khi hỏi làm cách gì."},
+  {"id": "the-checklist-manifesto", "cd": "quan-tri", "ten": "The Checklist Manifesto", "gay": "Checklist", "tg": "Atul Gawande", "y": "Người giỏi vẫn bỏ sót bước đơn giản. Một danh sách kiểm ngắn giữ cho những bước đó không bị quên.", "thu": "Chọn một việc hay sai sót, viết năm dòng kiểm và dùng thử một tuần."}
+ ]
+}

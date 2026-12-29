@@ -1,6 +1,11 @@
 # dangngocson.com
 
-Trang tĩnh trên GitHub Pages. Trang ứng dụng: https://dangngocson.com/ung-dung/
+Trang cá nhân, tĩnh, trên GitHub Pages.
+
+## Trang chủ Tủ sách
+Sách nằm trong `nguon/tu-sach/sach.json`. Thêm hoặc sửa xong chạy `python3 nguon/tu-sach/dung.py` để dựng lại `index.html` (không sửa tay). Giao diện ở `tu-sach/`.
+
+`/ung-dung/` chỉ chuyển về trang chủ, giữ địa chỉ vì nút trong ứng dụng Cú Học Giỏi còn trỏ tới.
 
 **Không sửa tay** `ung-dung/index.html` và `ung-dung/<ứng dụng>/index.html`: hai loại tệp này do `nguon/tao-trang.py` dựng ra.
 
