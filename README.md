@@ -3,7 +3,12 @@
 Trang cá nhân, tĩnh, trên GitHub Pages.
 
 ## Trang chủ Tủ sách
-Sách nằm trong `nguon/tu-sach/sach.json`. Thêm hoặc sửa xong chạy `python3 nguon/tu-sach/dung.py` để dựng lại `index.html` (không sửa tay). Giao diện ở `tu-sach/`.
+Sách nằm trong `nguon/tu-sach/sach.json`. Chỉ đưa vào sách **đã hết bản quyền** (tác giả và người dịch mất đủ 50 năm) hoặc có giấy phép cho đăng lại.
+
+- Toàn văn: `tu-sach/sach/<id>/<số>.html`, sinh bằng `python3 -I nguon/tu-sach/nhap-sach.py <thư mục chứa các kho nguồn đã clone>` (xem đầu tệp).
+- Bản dịch tiếng Việt: `tu-sach/sach/<id>/vi-<số>.html`, viết tay, ghi trên trang là bản dịch máy.
+- Sửa xong chạy `python3 nguon/tu-sach/dung.py` để dựng lại `index.html` và `tu-sach/sach/danh-muc.json` (không sửa tay hai tệp này).
+- Trang đọc: `tu-sach/doc/`. Sách nói phát bằng trình phát của archive.org, chỉ tải khi người đọc bấm. Giao diện trang chủ ở `tu-sach/`.
 
 `/ung-dung/` chỉ chuyển về trang chủ, giữ địa chỉ vì nút trong ứng dụng Cú Học Giỏi còn trỏ tới.
 

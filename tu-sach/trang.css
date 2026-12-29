@@ -82,3 +82,14 @@ h1{font-size:clamp(2.1rem,6vw,4.2rem);max-width:48rem;letter-spacing:-.02em;text
 .mo-dau{display:flex;align-items:center;justify-content:space-between;gap:2.5rem}
 .chan-dung{order:2;flex:none;width:clamp(150px,19vw,220px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--the);box-shadow:0 8px 24px rgba(10,30,22,.18)}
 @media(max-width:720px){.mo-dau{flex-direction:column;align-items:flex-start;gap:1.1rem}.chan-dung{order:0;width:112px;border-width:4px}}
+.mo{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.mo a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border:2px solid var(--vien);border-radius:99px;font-weight:500;font-size:.95rem;text-decoration:none}
+.mo a.doc{background:var(--chu);border-color:var(--chu);color:var(--nen)}
+.the .mo{margin-top:auto;padding-top:1rem}
+.goc{color:var(--phu);font-style:italic;font-size:.95rem;margin-top:.2rem}
+.nhan,.luot{font-size:.85rem;color:var(--phu);margin-top:.6rem}.luot{margin-top:.2rem}
+.cong-cu .loc{flex:1 1 100%}
+.nho-loc button{min-height:2.75rem;font-size:.9rem}
+.dem{flex:1 1 100%;color:var(--phu);font-size:.95rem}
+#bo-loc{min-height:2.75rem;margin-left:.6rem;border:0;background:none;text-decoration:underline}
+.gay span{overflow:hidden;text-overflow:ellipsis;max-height:100%}

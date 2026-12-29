@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi" data-nen="sang">
+<head>
+<meta charset="utf-8">
+<title>Đọc sách: tủ sách Đặng Ngọc Sơn</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Đọc và nghe sách kinh điển đã hết bản quyền.">
+<link rel="icon" type="image/svg+xml" href="/tu-sach/bieu-tuong.svg">
+<link rel="stylesheet" href="/tu-sach/doc/doc.css">
+</head>
+<body>
+<header class="thanh">
+<a href="/#tu-sach">&larr; Kho sách</a>
+<div class="nut">
+<button type="button" id="b-muc" aria-expanded="false" aria-controls="muc">Mục lục</button>
+<button type="button" id="b-nghe" aria-expanded="false" aria-controls="nghe">Nghe</button>
+<button type="button" id="b-caidat" aria-expanded="false" aria-controls="caidat">Chữ và nền</button>
+</div>
+</header>
+<div class="ngan" id="caidat" hidden>
+<div class="hang" role="group" aria-label="Màu nền"><span>Nền</span>
+<button type="button" data-k="nen" data-v="sang">Sáng</button><button type="button" data-k="nen" data-v="nga">Giấy ngà</button><button type="button" data-k="nen" data-v="xanh">Xanh dịu</button><button type="button" data-k="nen" data-v="toi">Tối</button><button type="button" data-k="nen" data-v="den">Đen</button></div>
+<div class="hang" role="group" aria-label="Cỡ chữ"><span>Cỡ chữ</span><button type="button" id="nho" aria-label="Chữ nhỏ hơn">A&minus;</button><output id="co"></output><button type="button" id="to" aria-label="Chữ to hơn">A+</button></div>
+<div class="hang" role="group" aria-label="Kiểu chữ"><span>Kiểu chữ</span><button type="button" data-k="phong" data-v="thang">Không chân</button><button type="button" data-k="phong" data-v="chan">Có chân</button></div>
+<div class="hang" role="group" aria-label="Giãn dòng"><span>Giãn dòng</span><button type="button" data-k="dong" data-v="1.5">Vừa</button><button type="button" data-k="dong" data-v="1.75">Thoáng</button><button type="button" data-k="dong" data-v="2">Rộng</button></div>
+<div class="hang" role="group" aria-label="Bề rộng trang"><span>Bề rộng</span><button type="button" data-k="rong" data-v="32">Hẹp</button><button type="button" data-k="rong" data-v="38">Vừa</button><button type="button" data-k="rong" data-v="48">Rộng</button></div>
+<div class="hang" role="group" aria-label="Nhắc nghỉ mắt"><span>Nhắc nghỉ mắt</span><button type="button" data-k="nghi" data-v="tat">Tắt</button><button type="button" data-k="nghi" data-v="bat">20 phút một lần</button></div>
+</div>
+<nav class="ngan" id="muc" hidden aria-label="Mục lục"><ol></ol></nav>
+<div class="ngan" id="nghe" hidden>
+<div id="may-doc"><p>Giọng đọc của máy bạn đọc chương đang mở.</p><button type="button" id="doc-to">Đọc to chương này</button><p id="khong-giong" hidden>Máy này chưa có giọng đọc cho ngôn ngữ của chương.</p></div>
+<div id="sach-noi" hidden><p>Sách nói tiếng Anh của LibriVox (người đọc tình nguyện, phát từ Internet Archive). Bản đọc có thể khác bản chữ đôi chút.</p><p id="tap"></p><div id="khung"></div></div>
+</div>
+<p id="nghi" role="status" hidden>Đã đọc 20 phút. Nhìn ra xa chừng 6 mét trong 20 giây cho mắt nghỉ. <button type="button" id="nghi-xong">Đọc tiếp</button></p>
+<main>
+<p class="dau-sach"></p>
+<h1>Đang mở sách…</h1>
+<div class="chuyen" role="group" aria-label="Ngôn ngữ" hidden><button type="button" data-n="vi">Tiếng Việt</button><button type="button" data-n="en">Bản tiếng Anh</button></div>
+<p class="ghi" hidden></p>
+<article></article>
+<div class="lat"><a id="truoc" hidden>&larr; Chương trước</a><a id="sau" hidden>Chương sau &rarr;</a></div>
+<p class="nguon"></p>
+<noscript><p>Trang đọc cần bật JavaScript.</p></noscript>
+</main>
+<script src="/tu-sach/doc/doc.js"></script>
+</body>
+</html>

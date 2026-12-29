@@ -1,22 +1,681 @@
 {
  "chu_de": [
-  {"ma": "tam-ly", "ten": "Tâm lý"},
-  {"ma": "ky-nang", "ten": "Kỹ năng sống"},
-  {"ma": "kinh-te", "ten": "Kinh tế"},
-  {"ma": "quan-tri", "ten": "Quản trị"}
+  {
+   "ma": "tam-ly",
+   "ten": "Tâm lý"
+  },
+  {
+   "ma": "ky-nang",
+   "ten": "Kỹ năng sống"
+  },
+  {
+   "ma": "kinh-te",
+   "ten": "Kinh tế"
+  },
+  {
+   "ma": "quan-tri",
+   "ten": "Quản trị"
+  }
  ],
  "sach": [
-  {"id": "tu-duy-nhanh-va-cham", "cd": "tam-ly", "ten": "Tư duy nhanh và chậm", "tg": "Daniel Kahneman", "y": "Câu trả lời đến quá nhanh và quá trơn tru là lúc nên chậm lại, xem mình đang biết hay đang đoán.", "thu": "Trước một quyết định lớn, viết ra một thông tin mình còn thiếu."},
-  {"id": "di-tim-le-song", "cd": "tam-ly", "ten": "Đi tìm lẽ sống", "tg": "Viktor E. Frankl", "y": "Hoàn cảnh có thể lấy đi rất nhiều, nhưng con người vẫn còn quyền chọn thái độ đối diện.", "thu": "Gặp chuyện không đổi được, hỏi: phần nào vẫn do mình quyết?"},
-  {"id": "nhung-don-tam-ly-trong-thuyet-phuc", "cd": "tam-ly", "ten": "Những đòn tâm lý trong thuyết phục", "gay": "Đòn tâm lý thuyết phục", "tg": "Robert B. Cialdini", "y": "Được tặng trước, thấy nhiều người làm, nghe nói sắp hết: những tín hiệu khiến ta dễ gật đầu hơn mình nghĩ.", "thu": "Thấy bị thúc phải chốt ngay, hẹn lại hôm sau rồi mới trả lời."},
-  {"id": "thoi-quen-nguyen-tu", "cd": "ky-nang", "ten": "Thói quen nguyên tử", "tg": "James Clear", "y": "Thay đổi bền đến từ việc nhỏ lặp lại đều. Làm cho việc tốt dễ bắt đầu thì không phải gồng ý chí.", "thu": "Gắn một việc hai phút vào ngay sau một việc đã làm hằng ngày."},
-  {"id": "7-thoi-quen-hieu-qua", "cd": "ky-nang", "ten": "7 thói quen hiệu quả", "tg": "Stephen R. Covey", "y": "Việc quan trọng mà chưa gấp dễ bị bỏ quên nhất, và đó là việc đáng giữ chỗ trong lịch.", "thu": "Đầu tuần, đặt giờ cho một việc quan trọng trước khi lịch bị lấp đầy."},
-  {"id": "dac-nhan-tam", "cd": "ky-nang", "ten": "Đắc nhân tâm", "tg": "Dale Carnegie", "y": "Người ta mở lòng khi thấy mình được chú ý thật. Chê vội thường chỉ làm người nghe tự vệ.", "thu": "Trong cuộc nói chuyện tới, hỏi thêm một câu trước khi nêu ý mình."},
-  {"id": "tam-ly-hoc-ve-tien", "cd": "kinh-te", "ten": "Tâm lý học về tiền", "tg": "Morgan Housel", "y": "Giữ được tiền phụ thuộc vào cách cư xử nhiều hơn là vào độ giỏi tính toán.", "thu": "Chọn một khoản để dành đều đặn, không cần chờ có mục đích cụ thể."},
-  {"id": "kinh-te-hoc-hai-huoc", "cd": "kinh-te", "ten": "Kinh tế học hài hước", "tg": "Steven D. Levitt, Stephen J. Dubner", "y": "Người ta phản ứng theo động lực. Gặp một hành vi lạ, hãy tìm xem ai được gì và mất gì.", "thu": "Trước khi đặt ra một mức thưởng hay phạt, đoán xem người ta sẽ lách thế nào."},
-  {"id": "cu-hich", "cd": "kinh-te", "ten": "Cú hích", "tg": "Richard H. Thaler, Cass R. Sunstein", "y": "Cách bày lựa chọn ảnh hưởng tới điều người ta chọn. Đặt phương án tốt làm mặc định, vẫn để họ đổi được.", "thu": "Sửa một biểu mẫu để lựa chọn nên làm cũng là lựa chọn dễ nhất."},
-  {"id": "nha-quan-tri-hieu-qua", "cd": "quan-tri", "ten": "Nhà quản trị hiệu quả", "tg": "Peter F. Drucker", "y": "Muốn làm đúng việc, trước hết phải biết thời gian của mình thật sự đi đâu.", "thu": "Ghi lại giờ làm trong ba ngày, rồi bỏ hoặc giao bớt một việc."},
-  {"id": "tu-tot-den-vi-dai", "cd": "quan-tri", "ten": "Từ tốt đến vĩ đại", "tg": "Jim Collins", "y": "Chọn đúng người và đặt đúng chỗ trước, rồi mới bàn đi hướng nào.", "thu": "Với một việc đang tắc, hỏi ai nên làm trước khi hỏi làm cách gì."},
-  {"id": "the-checklist-manifesto", "cd": "quan-tri", "ten": "The Checklist Manifesto", "gay": "Checklist", "tg": "Atul Gawande", "y": "Người giỏi vẫn bỏ sót bước đơn giản. Một danh sách kiểm ngắn giữ cho những bước đó không bị quên.", "thu": "Chọn một việc hay sai sót, viết năm dòng kiểm và dùng thử một tuần."}
+  {
+   "id": "talks-to-teachers",
+   "cd": "tam-ly",
+   "ten": "Nói chuyện tâm lý với thầy cô",
+   "goc": "Talks to Teachers on Psychology",
+   "tg": "William James",
+   "y": "Một nhà tâm lý học giảng cho giáo viên về thói quen, chú ý, trí nhớ và ý chí.",
+   "the": [
+    "Thói quen",
+    "Giáo dục",
+    "Trí nhớ"
+   ],
+   "nhap": {
+    "kieu": "txt",
+    "kho": "Talks-To-Teachers-On-Psychology--And-To-Students-On-Some-Of-Life-s-Ideals_16287",
+    "tep": "16287.txt",
+    "chuong": [
+     [
+      267,
+      "Psychology and the Teaching Art"
+     ],
+     [
+      498,
+      "The Stream of Consciousness"
+     ],
+     [
+      671,
+      "The Child as a Behaving Organism"
+     ],
+     [
+      812,
+      "Education and Behavior"
+     ],
+     [
+      889,
+      "The Necessity of Reactions"
+     ],
+     [
+      996,
+      "Native and Acquired Reactions"
+     ],
+     [
+      1116,
+      "What the Native Reactions Are"
+     ],
+     [
+      1471,
+      "The Laws of Habit"
+     ],
+     [
+      1776,
+      "The Association of Ideas"
+     ],
+     [
+      2010,
+      "Interest"
+     ],
+     [
+      2191,
+      "Attention"
+     ],
+     [
+      2490,
+      "Memory"
+     ],
+     [
+      3037,
+      "The Acquisition of Ideas"
+     ],
+     [
+      3245,
+      "Apperception"
+     ],
+     [
+      3518,
+      "The Will"
+     ],
+     [
+      4069,
+      "The Gospel of Relaxation"
+     ],
+     [
+      4639,
+      "On a Certain Blindness in Human Beings"
+     ],
+     [
+      5387,
+      "What Makes a Life Significant?"
+     ]
+    ]
+   },
+   "nghe": [],
+   "luot": 0,
+   "ke": true,
+   "gay": "Tâm lý cho thầy cô"
+  },
+  {
+   "id": "on-the-shortness-of-life",
+   "cd": "tam-ly",
+   "ten": "Đời ngắn, và những bài đối thoại khác",
+   "goc": "Dialogues",
+   "tg": "Seneca",
+   "y": "Thư và đối thoại về thời gian, cơn giận, nỗi buồn và sự bình thản.",
+   "the": [
+    "Khắc kỷ",
+    "Thời gian",
+    "Cảm xúc"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "seneca_dialogues_aubrey-stewart"
+   },
+   "nghe": [
+    "shortness_of_life_2305_librivox"
+   ],
+   "luot": 44376,
+   "ke": true,
+   "gay": "Bàn về đời ngắn"
+  },
+  {
+   "id": "as-a-man-thinketh",
+   "cd": "ky-nang",
+   "ten": "Người nghĩ sao thì thành vậy",
+   "goc": "As a Man Thinketh",
+   "tg": "James Allen",
+   "y": "Cuốn sách mỏng về việc suy nghĩ hằng ngày dần thành tính cách và hoàn cảnh.",
+   "the": [
+    "Thói quen",
+    "Cảm xúc"
+   ],
+   "nhap": {
+    "kieu": "txt",
+    "kho": "As-a-Man-Thinketh_4507",
+    "tep": "4507.txt",
+    "chuong": [
+     [
+      122,
+      "Thought and Character"
+     ],
+     [
+      207,
+      "Effect of Thought on Circumstances"
+     ],
+     [
+      529,
+      "Effect of Thought on Health and the Body"
+     ],
+     [
+      604,
+      "Thought and Purpose"
+     ],
+     [
+      685,
+      "The Thought-Factor in Achievement"
+     ],
+     [
+      793,
+      "Visions and Ideals"
+     ],
+     [
+      913,
+      "Serenity"
+     ]
+    ]
+   },
+   "nghe": [
+    "as_a_man_thinketh_mc_librivox"
+   ],
+   "luot": 2335870,
+   "ke": true,
+   "gay": "Nghĩ sao thành vậy"
+  },
+  {
+   "id": "how-to-live-on-24-hours",
+   "cd": "ky-nang",
+   "ten": "Sống trọn 24 giờ mỗi ngày",
+   "goc": "How to Live on 24 Hours a Day",
+   "tg": "Arnold Bennett",
+   "y": "Cách dành ra những khoảng giờ ngoài việc làm để bồi đắp chính mình.",
+   "the": [
+    "Thời gian",
+    "Năng suất",
+    "Thói quen"
+   ],
+   "nhap": {
+    "kieu": "txt",
+    "kho": "How-to-Live-on-24-Hours-a-Day_2274",
+    "tep": "2274.txt",
+    "chuong": [
+     [
+      213,
+      "The Daily Miracle"
+     ],
+     [
+      311,
+      "The Desire to Exceed One's Programme"
+     ],
+     [
+      405,
+      "Precautions Before Beginning"
+     ],
+     [
+      505,
+      "The Cause of the Troubles"
+     ],
+     [
+      608,
+      "Tennis and the Immortal Soul"
+     ],
+     [
+      704,
+      "Remember Human Nature"
+     ],
+     [
+      794,
+      "Controlling the Mind"
+     ],
+     [
+      891,
+      "The Reflective Mood"
+     ],
+     [
+      993,
+      "Interest in the Arts"
+     ],
+     [
+      1092,
+      "Nothing in Life is Humdrum"
+     ],
+     [
+      1191,
+      "Serious Reading"
+     ],
+     [
+      1292,
+      "Dangers to Avoid"
+     ]
+    ]
+   },
+   "nghe": [
+    "twenty-four_hours_a_day_librivox"
+   ],
+   "luot": 474310,
+   "ke": true,
+   "gay": "Sống trọn 24 giờ"
+  },
+  {
+   "id": "meditations",
+   "cd": "ky-nang",
+   "ten": "Suy tưởng",
+   "goc": "Meditations",
+   "tg": "Marcus Aurelius",
+   "y": "Ghi chép riêng của một hoàng đế La Mã để giữ mình bình tĩnh và ngay thẳng.",
+   "the": [
+    "Khắc kỷ",
+    "Triết học",
+    "Cảm xúc"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "marcus-aurelius_meditations_george-long"
+   },
+   "nghe": [
+    "meditations_0708_librivox"
+   ],
+   "luot": 1509576,
+   "ke": true,
+   "gay": "Suy tưởng"
+  },
+  {
+   "id": "franklin-autobiography",
+   "cd": "ky-nang",
+   "ten": "Tự truyện Benjamin Franklin",
+   "goc": "The Autobiography of Benjamin Franklin",
+   "tg": "Benjamin Franklin",
+   "y": "Đời tự học, làm nghề in và bảng rèn mười ba đức tính.",
+   "the": [
+    "Tiểu sử",
+    "Thói quen",
+    "Năng suất"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "benjamin-franklin_the-autobiography-of-benjamin-franklin"
+   },
+   "nghe": [
+    "franklin_autobio_gg_librivox"
+   ],
+   "luot": 2022995,
+   "ke": true,
+   "gay": "Tự truyện Franklin"
+  },
+  {
+   "id": "wealth-of-nations",
+   "cd": "kinh-te",
+   "ten": "Của cải của các quốc gia",
+   "goc": "The Wealth of Nations",
+   "tg": "Adam Smith",
+   "y": "Phân công lao động, thị trường và nguồn gốc sự giàu có.",
+   "the": [
+    "Tiền bạc",
+    "Thị trường"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "adam-smith_the-wealth-of-nations"
+   },
+   "nghe": [
+    "wealth_nations01_se",
+    "wealth_nations02-03_smith_se_librivox",
+    "wealth_nations04_1001_librivox",
+    "wealth_of_nations_1104_librivox"
+   ],
+   "luot": 640448,
+   "ke": true,
+   "gay": "Của cải quốc gia"
+  },
+  {
+   "id": "leisure-class",
+   "cd": "kinh-te",
+   "ten": "Lý thuyết về giai cấp nhàn hạ",
+   "goc": "The Theory of the Leisure Class",
+   "tg": "Thorstein Veblen",
+   "y": "Vì sao người ta tiêu dùng để được người khác nhìn thấy.",
+   "the": [
+    "Tiền bạc",
+    "Xã hội"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "thorstein-veblen_the-theory-of-the-leisure-class"
+   },
+   "nghe": [
+    "theory_leisureclass_0911_librivox"
+   ],
+   "luot": 61796,
+   "ke": true,
+   "gay": "Giai cấp nhàn hạ"
+  },
+  {
+   "id": "popular-delusions",
+   "cd": "kinh-te",
+   "ten": "Những cơn mê của đám đông",
+   "goc": "Extraordinary Popular Delusions and the Madness of Crowds",
+   "tg": "Charles Mackay",
+   "y": "Bong bóng hoa tulip, công ty Biển Nam và những lần cả xã hội cùng mất tỉnh táo.",
+   "the": [
+    "Đám đông",
+    "Tiền bạc",
+    "Lịch sử"
+   ],
+   "nhap": {
+    "kieu": "html",
+    "kho": "Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518",
+    "tep": "24518-h/24518-h.htm",
+    "bo": [
+     "contents",
+     "list of",
+     "footnotes",
+     "index"
+    ]
+   },
+   "nghe": [
+    "memoirs_popular_delusions_0810_librivox",
+    "populardelusion_vol2_1805_librivox"
+   ],
+   "luot": 161448,
+   "ke": true,
+   "gay": "Cơn mê đám đông"
+  },
+  {
+   "id": "scientific-management",
+   "cd": "quan-tri",
+   "ten": "Nguyên tắc quản lý khoa học",
+   "goc": "The Principles of Scientific Management",
+   "tg": "Frederick W. Taylor",
+   "y": "Đo đạc công việc, chọn người, huấn luyện và chia trách nhiệm giữa quản lý với thợ.",
+   "the": [
+    "Năng suất",
+    "Lãnh đạo"
+   ],
+   "nhap": {
+    "kieu": "txt",
+    "kho": "The-Principles-of-Scientific-Management_6435",
+    "tep": "6435.txt",
+    "chuong": [
+     [
+      46,
+      "Introduction"
+     ],
+     [
+      138,
+      "Fundamentals of Scientific Management"
+     ],
+     [
+      671,
+      "The Principles of Scientific Management"
+     ]
+    ]
+   },
+   "nghe": [
+    "principlesofscientificmanagement_2610_librivox"
+   ],
+   "luot": 17578,
+   "ke": true,
+   "gay": "Quản lý khoa học"
+  },
+  {
+   "id": "art-of-war",
+   "cd": "quan-tri",
+   "ten": "Binh pháp Tôn Tử",
+   "goc": "The Art of War",
+   "tg": "Tôn Tử (bản Anh ngữ của Lionel Giles)",
+   "y": "Biết mình, biết người, và thắng khi chưa cần giao chiến.",
+   "the": [
+    "Chiến lược",
+    "Lãnh đạo"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "sun-tzu_the-art-of-war_lionel-giles"
+   },
+   "nghe": [
+    "art_of_war_librivox"
+   ],
+   "luot": 24498068,
+   "ke": true,
+   "gay": "Binh pháp Tôn Tử"
+  },
+  {
+   "id": "the-prince",
+   "cd": "quan-tri",
+   "ten": "Quân vương",
+   "goc": "The Prince",
+   "tg": "Niccolò Machiavelli",
+   "y": "Cách giành và giữ quyền lực, nhìn thẳng vào con người như họ vốn có.",
+   "the": [
+    "Chiến lược",
+    "Lãnh đạo",
+    "Lịch sử"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "niccolo-machiavelli_the-prince_w-k-marriott"
+   },
+   "nghe": [
+    "prince_librivox"
+   ],
+   "luot": 2317822,
+   "ke": true,
+   "gay": "Quân vương"
+  },
+  {
+   "id": "enchiridion",
+   "cd": "tam-ly",
+   "ten": "Cẩm nang Epictetus",
+   "goc": "Short Works",
+   "tg": "Epictetus",
+   "y": "Phân biệt điều trong tầm tay với điều ngoài tầm tay.",
+   "the": [
+    "Khắc kỷ",
+    "Cảm xúc"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "epictetus_short-works_george-long"
+   },
+   "nghe": [
+    "enchiridion_librivox"
+   ],
+   "luot": 298966,
+   "ke": false
+  },
+  {
+   "id": "pragmatism",
+   "cd": "tam-ly",
+   "ten": "Chủ nghĩa thực dụng",
+   "goc": "Pragmatism",
+   "tg": "William James",
+   "y": "Xét một ý tưởng qua khác biệt nó tạo ra khi đem dùng.",
+   "the": [
+    "Triết học"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "william-james_pragmatism"
+   },
+   "nghe": [
+    "pragmatism_1006_librivox"
+   ],
+   "luot": 66274,
+   "ke": false
+  },
+  {
+   "id": "essays-emerson",
+   "cd": "ky-nang",
+   "ten": "Tiểu luận Emerson",
+   "goc": "Essays",
+   "tg": "Ralph Waldo Emerson",
+   "y": "Tự lực, tình bạn, sự thận trọng và lòng can đảm.",
+   "the": [
+    "Triết học",
+    "Thói quen"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "ralph-waldo-emerson_essays"
+   },
+   "nghe": [],
+   "luot": 0,
+   "ke": false
+  },
+  {
+   "id": "walden",
+   "cd": "ky-nang",
+   "ten": "Walden: sống trong rừng",
+   "goc": "Walden",
+   "tg": "Henry David Thoreau",
+   "y": "Hai năm sống giản dị bên hồ để xem mình thật sự cần gì.",
+   "the": [
+    "Thời gian",
+    "Triết học",
+    "Tiểu sử"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "henry-david-thoreau_walden"
+   },
+   "nghe": [
+    "walden_librivox"
+   ],
+   "luot": 3602708,
+   "ke": false
+  },
+  {
+   "id": "analects",
+   "cd": "ky-nang",
+   "ten": "Luận ngữ",
+   "goc": "The Analects",
+   "tg": "Khổng Tử (bản Anh ngữ của James Legge)",
+   "y": "Lời dạy về học, làm người và cư xử.",
+   "the": [
+    "Triết học",
+    "Giáo dục"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "confucius_analects_james-legge"
+   },
+   "nghe": [
+    "confucian_analects_1207_librivox"
+   ],
+   "luot": 94396,
+   "ke": false
+  },
+  {
+   "id": "consolation-of-philosophy",
+   "cd": "tam-ly",
+   "ten": "Triết học an ủi",
+   "goc": "The Consolation of Philosophy",
+   "tg": "Boethius",
+   "y": "Một người trong ngục đối thoại với Triết học về vận may và hạnh phúc.",
+   "the": [
+    "Triết học",
+    "Cảm xúc"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "boethius_the-consolation-of-philosophy_h-r-james"
+   },
+   "nghe": [
+    "the_consolation_of_philosophy_librivox"
+   ],
+   "luot": 1109130,
+   "ke": false
+  },
+  {
+   "id": "nicomachean-ethics",
+   "cd": "ky-nang",
+   "ten": "Đạo đức học Nicomachus",
+   "goc": "Nicomachean Ethics",
+   "tg": "Aristotle",
+   "y": "Đức hạnh là thói quen, hạnh phúc là sống cho đúng.",
+   "the": [
+    "Triết học",
+    "Thói quen"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "aristotle_nicomachean-ethics_f-h-peters"
+   },
+   "nghe": [
+    "nicomachean_ethics_ge_librivox"
+   ],
+   "luot": 248130,
+   "ke": false
+  },
+  {
+   "id": "problems-of-philosophy",
+   "cd": "tam-ly",
+   "ten": "Những vấn đề của triết học",
+   "goc": "The Problems of Philosophy",
+   "tg": "Bertrand Russell",
+   "y": "Ta biết được gì chắc chắn, và biết bằng cách nào.",
+   "the": [
+    "Triết học"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "bertrand-russell_the-problems-of-philosophy"
+   },
+   "nghe": [
+    "problems_of_philosophy_librivox"
+   ],
+   "luot": 458474,
+   "ke": false
+  },
+  {
+   "id": "on-liberty",
+   "cd": "quan-tri",
+   "ten": "Bàn về tự do",
+   "goc": "On Liberty",
+   "tg": "John Stuart Mill",
+   "y": "Giới hạn của quyền lực xã hội đối với mỗi người.",
+   "the": [
+    "Tự do",
+    "Xã hội"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "john-stuart-mill_on-liberty"
+   },
+   "nghe": [
+    "on_liberty_librivox"
+   ],
+   "luot": 407544,
+   "ke": false
+  },
+  {
+   "id": "consequences-of-the-peace",
+   "cd": "kinh-te",
+   "ten": "Hậu quả kinh tế của hòa ước",
+   "goc": "The Economic Consequences of the Peace",
+   "tg": "John Maynard Keynes",
+   "y": "Vì sao điều khoản bồi thường quá nặng sau Thế chiến I đe dọa cả châu Âu.",
+   "the": [
+    "Lịch sử",
+    "Thị trường"
+   ],
+   "nhap": {
+    "kieu": "se",
+    "kho": "john-maynard-keynes_the-economic-consequences-of-the-peace"
+   },
+   "nghe": [
+    "economic_consequences_ofthe_peace_gm_librivox"
+   ],
+   "luot": 49796,
+   "ke": false
+  }
  ]
 }
