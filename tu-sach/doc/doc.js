@@ -7,6 +7,7 @@
   // ---- Chữ và nền
   var toi = window.matchMedia && matchMedia('(prefers-color-scheme:dark)').matches;
   var cd = Object.assign({ nen: toi ? 'toi' : 'nga', co: 19, phong: 'thang', dong: '1.75', rong: '38', nghi: 'tat' }, doc('doc-cai-dat'));
+  cd.co = Math.min(30, Math.max(15, parseInt(cd.co, 10) || 19));
   function ap() {
     r.setAttribute('data-nen', cd.nen); r.setAttribute('data-phong', cd.phong);
     r.style.setProperty('--co', cd.co + 'px'); r.style.setProperty('--dong', cd.dong); r.style.setProperty('--rong', cd.rong + 'rem');
@@ -33,23 +34,26 @@
       var mo_ = x[1] === id && mot(x[1]).hidden;
       mot(x[1]).hidden = !mo_; mot(x[0]).setAttribute('aria-expanded', mo_);
     });
-    if (id && !mot(id).hidden) window.scrollTo(0, 0);
+    r.style.setProperty('--cao', mot('.thanh').offsetHeight + 'px');
   }
   nutNgan.forEach(function (x) { mot(x[0]).onclick = function () { mo(x[1]); }; });
+  // chạm ra ngoài hoặc bấm Esc thì đóng ngăn
+  document.addEventListener('click', function (e) { if (!e.target.closest('.ngan, .thanh')) mo(null); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') mo(null); });
 
   // ---- Đọc to bằng giọng có sẵn trên máy
   var may = window.speechSynthesis, dangDoc = 0, nn = 'en';
   function ngung() {
     dangDoc = 0; if (may) may.cancel();
-    mot('#doc-to').textContent = 'Đọc to chương này';
+    mot('#doc-to').textContent = 'Đọc to chương này'; mot('#ngung-doc').hidden = true;
     ds('.dang-doc').forEach(function (x) { x.classList.remove('dang-doc'); });
   }
   function docTo() {
     if (dangDoc) return ngung();
     var giong = may.getVoices().filter(function (g) { return g.lang.toLowerCase().indexOf(nn) === 0; })[0];
     if (!giong && may.getVoices().length) { mot('#khong-giong').hidden = false; return; }
-    var muc = ds('article p, article li, article h2, article h3'), lan = dangDoc = Date.now(), i = 0;
-    mot('#doc-to').textContent = 'Ngừng đọc';
+    var muc = ds('article p, article li, article h2, article h3').filter(function (x) { return !x.querySelector('p'); }), lan = dangDoc = Date.now(), i = 0;
+    mot('#doc-to').textContent = 'Ngừng đọc'; mot('#ngung-doc').hidden = false; mo(null);
     (function tiep() {
       if (dangDoc !== lan) return;
       ds('.dang-doc').forEach(function (x) { x.classList.remove('dang-doc'); });
@@ -67,6 +71,7 @@
       })();
     })();
   }
+  mot('#ngung-doc').onclick = ngung;
   if (may) mot('#doc-to').onclick = docTo; else mot('#may-doc').hidden = true;
   window.addEventListener('pagehide', ngung);
 
@@ -81,9 +86,9 @@
   }).then(function (m) {
     ml = m;
     var nho = doc('doc-vi-tri')[hoi.get('s')];
-    c = parseInt(hoi.get('c'), 10) || (nho && nho.c) || sach.vi[0] || 1;
+    c = parseInt(hoi.get('c'), 10) || parseInt(nho && nho.c, 10) || (hoi.get('n') === 'en' ? 1 : sach.vi[0]) || 1;
     c = Math.min(Math.max(c, 1), ml.length);
-    nn = sach.vi.indexOf(c) >= 0 && (hoi.get('n') === 'vi' || !hoi.get('c')) ? 'vi' : 'en';
+    nn = sach.vi.indexOf(c) >= 0 && hoi.get('n') !== 'en' && (hoi.get('n') === 'vi' || !hoi.get('c')) ? 'vi' : 'en';
     ngheSach();
     mot('#muc ol').innerHTML = '';
     ml.forEach(function (x, i) {
@@ -91,6 +96,7 @@
       a.href = diaChi(i + 1, sach.vi.indexOf(i + 1) >= 0 ? 'vi' : 'en'); a.lang = 'en';
       a.textContent = x.t + (sach.vi.indexOf(i + 1) >= 0 ? ' (có tiếng Việt)' : '');
       if (i + 1 === c) a.setAttribute('aria-current', 'page');
+      a.onclick = function () { luu(i + 1); };
       li.appendChild(a); mot('#muc ol').appendChild(li);
     });
     return chuong();
@@ -100,6 +106,12 @@
     mot('h1').textContent = 'Chưa mở được sách này';
     mot('article').textContent = 'Bạn về Kho sách chọn lại, hoặc tải lại trang khi có mạng.';
   });
+
+  // Chỗ đang đọc dở chỉ đổi khi người đọc chuyển chương hoặc thực sự đọc tiếp,
+  // mở thử một chương từ trang chủ thì không ghi đè
+  function luu(so) { var vt = doc('doc-vi-tri'); vt[sach.id] = { c: so }; ghi('doc-vi-tri', vt); }
+  window.addEventListener('scroll', function () { if (sach && ml && window.scrollY > 800 && (doc('doc-vi-tri')[sach.id] || {}).c !== c) luu(c); }, { passive: true });
+  ['#truoc', '#sau'].forEach(function (s) { mot(s).onclick = function () { luu(c + (s === '#sau' ? 1 : -1)); }; });
 
   function chuong() {
     ngung(); mot('#khong-giong').hidden = true;
@@ -123,7 +135,7 @@
       });
       var ng = mot('.nguon'), a2 = document.createElement('a');
       ng.textContent = 'Sách đã hết bản quyền. Toàn văn lấy từ '; a2.href = 'https://' + sach.nguon; a2.textContent = sach.nguon; ng.appendChild(a2);
-      var vt = doc('doc-vi-tri'); vt[sach.id] = { c: c }; ghi('doc-vi-tri', vt);
+      if (!doc('doc-vi-tri')[sach.id]) luu(c);
     });
   }
   ds('[data-n]').forEach(function (b) {

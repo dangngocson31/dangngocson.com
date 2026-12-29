@@ -29,7 +29,7 @@ doc = lambda s: f'/tu-sach/doc/?s={s["id"]}' + (f'&c={s["vi"][0]}&n=vi' if s['vi
 def nut(s):
     ra = f'<a class="doc" href="{doc(s)}">{"Đọc tiếng Việt" if s["vi"] else "Đọc"}</a>'
     if s['vi']:
-        ra += f'<a href="/tu-sach/doc/?s={s["id"]}&amp;c=1">Bản tiếng Anh</a>'
+        ra += f'<a href="/tu-sach/doc/?s={s["id"]}&amp;n=en">Bản tiếng Anh</a>'
     if s['nghe']:
         ra += f'<a href="/tu-sach/doc/?s={s["id"]}&amp;nghe=1">Nghe</a>'
     return f'<p class="mo">{ra}</p>'

@@ -54,13 +54,28 @@ def doc_se(kho):
             continue
         ra.append((t, cho + h))
         cho = ''
+    if cho and ra:             # trang cuối ngắn (lời bạt): nối vào chương cuối
+        ra[-1] = (ra[-1][0], ra[-1][1] + cho)
     return ra
 
 
 def doan_van(dong):
     ra = []
-    for khoi in re.split(r'\n\s*\n', '\n'.join(dong)):
+    van = '\n'.join(dong)
+    # chú thích chen giữa bài: tách thành khối riêng, ghi rõ là chú thích
+    van = re.sub(r'\[\*?Footnote:(.*?)\]', lambda m: f'\n\n@@CHU {m.group(1)}\n\n', van, flags=re.S)
+    van = re.sub(r'\[Illustration:\s*(FIGURE \d+)[^\]]*\]', lambda m: f'({m.group(1).capitalize()} is not shown here.)', van)
+    for khoi in re.split(r'\n\s*\n', van):
+        if len(re.findall(r'(?m)^.*\S {3,}[$\d]', khoi)) >= 3:      # bảng số canh cột: giữ nguyên khoảng trắng
+            ra.append(f'<pre>{html.escape(khoi.strip(chr(10)), quote=False)}</pre>')
+            continue
         khoi = ' '.join(khoi.split())
+        if re.fullmatch(r'#TALKS TO (STUDENTS|TEACHERS)#', khoi):
+            continue
+        khoi = re.sub(r'#([^#]+)#', r'\1', khoi)
+        if khoi.startswith('@@CHU '):
+            ra.append(f'<blockquote><p>Note: {html.escape(khoi[6:], quote=False)}</p></blockquote>')
+            continue
         if not khoi or re.fullmatch(r'[IVXL]+\.?|\*( ?\*)*|CHAPTER [IVX]+', khoi):
             continue
         h = re.sub(r'_([^_]+)_', r'<em>\1</em>', html.escape(khoi, quote=False))
@@ -87,8 +102,8 @@ def doc_html(kho, tep, bo):
     def chot():
         if ten and not any(ten.lower().startswith(b) for b in bo) and than:
             ra.append((ten, '\n'.join(than)))
-    for x in s.body.find_all(['h2', 'h3', 'p', 'blockquote']):
-        if x.find_parent(['p', 'blockquote']):
+    for x in s.body.find_all(['h2', 'h3', 'p', 'blockquote', 'ul', 'ol', 'table']):
+        if x.find_parent(['p', 'blockquote', 'ul', 'ol', 'table']):
             continue
         if x.name == 'h2':
             chot()

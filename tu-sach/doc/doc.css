@@ -11,7 +11,10 @@ body{background:var(--g);color:var(--c);overflow-x:clip}
 .nut{display:flex;flex-wrap:wrap;gap:.4rem}
 button,.lat a{min-height:2.75rem;padding:0 .9rem;border:2px solid var(--v);border-radius:99px;background:none;color:inherit}
 button[aria-pressed=true],button[aria-expanded=true]{background:var(--c);border-color:var(--c);color:var(--g)}
-.ngan{max-width:44rem;margin:0 auto;padding:1rem}
+.ngan{position:fixed;top:var(--cao,4rem);left:0;right:0;z-index:2;box-sizing:border-box;max-width:44rem;max-height:calc(100dvh - var(--cao,4rem));overflow:auto;overscroll-behavior:contain;margin:0 auto;padding:1rem;background:var(--g);border:1px solid var(--v);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 12px 24px rgb(0 0 0/.2)}
+.ngan[hidden]{display:none}
+#ngung-doc{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1rem + env(safe-area-inset-bottom));z-index:3;background:var(--c);border-color:var(--c);color:var(--g)}
+article pre{overflow-x:auto;font-size:.72em;line-height:1.5;margin:0 0 1em}
 .hang{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:.6rem}
 .hang>span{flex:0 0 8rem;color:var(--p)}
 output{min-width:3rem;text-align:center}
