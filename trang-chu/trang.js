@@ -129,5 +129,5 @@
 
   var co = window.DU_LIEU ? Promise.resolve(window.DU_LIEU) : fetch('/vibe-code/du-lieu.json').then(function (a) { if (!a.ok) throw 0; return a.json(); });
   co.then(function (d) { nap(d); theoDiaChi(); if (/^#nhom=/.test(location.hash)) $('kho').scrollIntoView(); })
-    .catch(function () { $('so').textContent = 'Danh sách chưa tải được. Bạn tải lại trang giúp mình nhé.'; });
+    .catch(function () { $('so').textContent = 'Danh sách chưa tải được. Mời bạn tải lại trang.'; });
 })();

@@ -48,10 +48,10 @@ if(!v)v=window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'da
 <div class="cong-cu"><h2 id="ten-muc">Nổi bật trong kho</h2><span id="so" class="mut" role="status">Đang tải…</span>
 <div class="loc"><label><span class="an">Xếp theo</span><select id="xep"><option value="q">Điểm cao</option><option value="s">Nhiều người thích</option><option value="p">Mới cập nhật</option></select></label><label class="o"><input type="checkbox" id="thu"> Mở dùng thử được</label><button type="button" id="bo-loc" class="btn" hidden>Xóa bộ lọc</button></div></div>
 <div id="ds" class="grid"></div><p id="trong" class="card" hidden></p><button type="button" id="them" class="btn" hidden>Xem thêm</button>
-<p class="mut nho">Thông tin được lấy tự động từ GitHub, cập nhật ngày <span id="s4">…</span>. Mình chưa dùng thử hết, trước khi cài bạn nhớ xem kỹ cho yên tâm nhé.</p></section>
+<p class="mut nho">Thông tin được lấy tự động từ GitHub, cập nhật ngày <span id="s4">…</span>. Các công cụ chưa được kiểm tra hết, bạn nên xem kỹ trước khi cài.</p></section>
 <noscript><p class="card">Bạn bật JavaScript để tìm công cụ, hoặc xem <a href="/vibe-code/">kho công cụ</a>.</p></noscript>
 </main>
-<section class="cu"><div class="wrap"><div><h2>Cú Học Giỏi</h2><p>Ứng dụng mình làm để các con lớp 1 đến lớp 5 ôn Toán, Tiếng Việt và Tiếng Anh.</p></div>
+<section class="cu"><div class="wrap"><div><h2>Cú Học Giỏi</h2><p>Ứng dụng giúp học sinh lớp 1 đến lớp 5 ôn Toán, Tiếng Việt và Tiếng Anh.</p></div>
 <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="nut" href="/bevuihoc/">Vào học trên web</a><a class="open" href="/ung-dung/cu-hoc-gioi/">Xem và tải về</a></p></div></section>
 <footer class="wrap"><span class="mut">Đặng Ngọc Sơn</span><a class="nav" href="mailto:sondn3105@gmail.com">sondn3105@gmail.com</a><a class="nav" href="https://github.com/dangngocson31">github.com/dangngocson31</a></footer>
 <script src="/trang-chu/trang.js?v={v}"></script>
