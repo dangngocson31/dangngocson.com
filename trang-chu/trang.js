@@ -40,7 +40,7 @@
       '<h3>' + esc(p[1]) + '</h3><p class="mo-ta">' + esc(x.dv) + '</p>' +
       '<p class="meta"><span>★ ' + nf(x.s) + '</span><span>Cập nhật ' + ngay(x.p) + '</span>' + (x.r.indexOf('Không có license') >= 0 ? '<span>Chưa ghi giấy phép</span>' : '') + '</p>' +
       '<div class="nut-the">' + (web ? '<a class="open chinh" href="' + esc(web) + '"' + moi + ' aria-label="Dùng thử ' + esc(p[1]) + ' (mở thẻ mới)">Dùng thử</a>' : '') +
-      '<a class="open" href="https://github.com/' + esc(x.id) + '"' + moi + ' aria-label="Xem trên GitHub: ' + esc(p[1]) + ' (mở thẻ mới)">Xem trên GitHub</a></div></article>';
+      '<a class="open" href="https://github.com/' + esc(x.id) + '"' + moi + ' aria-label="Xem thêm: ' + esc(p[1]) + ' (mở thẻ mới)">Xem thêm</a></div></article>';
   }
 
   function ve() {
