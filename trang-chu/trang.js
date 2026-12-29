@@ -9,7 +9,7 @@
   var BUOC = 12, gioiHan = BUOC, muc = '', DS = [], TEN = {}, HUE = {}, LV = [], xong = false;
 
   // Liên kết cũ tới kệ sách ở trang chủ: chuyển sang /tu-sach/
-  if (location.hash && !/^#(nhom=|kho$|chon$)/.test(location.hash)) { location.replace('/tu-sach/' + location.hash); return; }
+  if (location.hash && !/^#(nhom=|kho$|chon$|cong-cu$)/.test(location.hash)) { location.replace('/tu-sach/' + location.hash); return; }
 
   var H = {
     '': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
@@ -80,7 +80,7 @@
     $('lv').innerHTML = LV.map(function (l) {
       return '<button type="button" data-k="' + l[0] + '" aria-pressed="' + (l[0] === muc) + '" style="--h:' + (HUE[l[0]] || (l[0] === 'vn' ? 0 : 220)) + '"><span class="hinh">' + hinh(l[0]) + '</span><span class="ten">' + esc(l[1]) + '</span><small>' + l[2] + '</small></button>';
     }).join('');
-    $('ten-muc').textContent = tu.length ? 'Kết quả cho "' + $('q').value.trim() + '"' : muc === 'vn' ? 'Người Việt làm' : muc ? TEN[muc] : 'Nổi bật trong kho';
+    $('ten-muc').textContent = tu.length ? 'Kết quả cho "' + $('q').value.trim() + '"' + (muc ? ' trong ' + (muc === 'vn' ? 'Người Việt làm' : TEN[muc]) : '') : muc === 'vn' ? 'Người Việt làm' : muc ? TEN[muc] : 'Nổi bật trong kho';
     $('so').textContent = nf(ds.length) + ' công cụ';
     $('ds').innerHTML = ds.slice(0, gioiHan).map(the).join('');
     $('them').hidden = ds.length <= gioiHan;

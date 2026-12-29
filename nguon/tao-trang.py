@@ -139,7 +139,7 @@ if(/TV|BRAVIA|Tizen.*(TV|Large)|Web0S|webOS|NetCast|HbbTV|VIDAA|AFT[A-Z]|MiTV|MI
 <a class="bo-qua" href="#noi-dung">Tới nội dung chính</a>
 '''
 NAV = '''<header class="dau le"><nav class="bo" aria-label="Chính"><a class="hieu" href="/">Đặng Ngọc Sơn</a>
-<a href="/#cong-cu">Công cụ</a><a href="/vibe-code/">Kho công cụ</a><a href="#lien-he">Liên hệ</a>
+<a href="/">Trang chủ</a><a href="/vibe-code/">Kho công cụ</a><a href="#lien-he">Liên hệ</a>
 <button id="den" type="button"><span class="sang">Lên đèn</span><span class="toi">Trời sáng</span></button></nav></header>
 '''
 CUOI = '''<footer id="lien-he" class="chan le"><div class="bo"><strong class="hieu">Đặng Ngọc Sơn</strong>

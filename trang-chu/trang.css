@@ -94,5 +94,5 @@ article.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgb(15 23 42
 @media(max-width:1000px){#lv{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){#lv{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}#lv button{min-height:44px;padding:4px 12px 4px 6px;border-radius:99px;gap:8px}#lv .hinh{width:30px;height:30px;border-radius:50%}.o-tim kbd{display:none}.cong-cu .loc{margin-left:0;width:100%}.mo{padding-top:28px}}
 #mo-lv{display:none}
-@media(max-width:560px){#lv:not(.du) button:nth-child(n+7):not([aria-pressed=true]){display:none}#mo-lv{display:block;margin:10px auto 0}}
+@media(max-width:560px){main #lv:not(.du) button:nth-child(n+7):not([aria-pressed=true]){display:none}#mo-lv{display:block;margin:10px auto 0}}
 @media(prefers-reduced-motion:reduce){article.card{transition:none}article.card:hover{transform:none}}

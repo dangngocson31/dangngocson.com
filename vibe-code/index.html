@@ -137,7 +137,6 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(notes))}catch(e){}};
 let D=null,cat='all',limit=24,vc='';
 const ST=[['ok','Dùng được'],['err','Lỗi'],['skip','Bỏ qua'],['none','Chưa thử']];
 const STL=Object.fromEntries(ST);
-const VL={cao:'Rõ dấu hiệu AI',tb:'Có dấu hiệu AI',thap:'Chưa rõ dấu hiệu AI'};
 const RK={'Không có license':'thiếu giấy phép','Đã lưu trữ (archived)':'ngừng phát triển','Không cập nhật > 6 tháng':'hơn 6 tháng không cập nhật','Không có README':'thiếu tệp giới thiệu','Không thấy test':'chưa thấy kiểm thử'};
 const TL={'Agent (AGENTS.md)':'AGENTS.md'};
 const vd=s=>s.split('-').reverse().join('/');
