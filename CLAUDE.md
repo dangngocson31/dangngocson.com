@@ -8,8 +8,7 @@ Trang cá nhân: công cụ theo việc cần làm (`/`), Tủ sách (`/tu-sach/
 ## Riêng của dự án
 - **Gộp vào `main` là lên web ngay.** Agent chỉ được tự gộp khi trang đang hỏng (lỗi JavaScript, liên kết chết, tràn ngang). Đổi câu chữ, nội dung, bố cục: để ở nhánh, ghi "Cần anh quyết".
 - Không sửa tay `index.html` trong `ung-dung/`, `vibe-code/`, `bevuihoc/`: đều do công cụ sinh ra.
-- Trang chủ là danh mục công cụ theo việc cần làm (anh Sơn chốt 29/12/2026, thiết kế theo UI UX Pro Max, phông Be Vietnam Pro). Tủ sách đã gỡ khỏi trang chủ, giữ đường dẫn `/tu-sach/`.
-- Công cụ chỉ ghi "Đã thử" khi đã chạy thật.
+- Trang chủ lấy ô tìm làm trung tâm, không có khung công cụ chọn sẵn (anh Sơn chốt 29/12/2026), phông Be Vietnam Pro. Tủ sách đã gỡ khỏi trang chủ, giữ đường dẫn `/tu-sach/`.
 - `index.html` ở gốc do `nguon/trang-chu/dung.py` sinh ra; `tu-sach/index.html` do `nguon/tu-sach/dung.py`. Sách trong tủ là sách gợi ý, không ghi là anh đã đọc khi anh chưa xác nhận.
 - Không liên kết sang vivuzo.com, không nhắc công việc ở nơi làm.
 
